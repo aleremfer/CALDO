@@ -1,0 +1,55 @@
+CASOS PARA DOCUMENTAR (CUL) — Frases célebres y momentos de la cultura popular española
+(El asterisco * indica que el modelo identificó correctamente la referencia en su primera respuesta)
+
+Nomenclatura: CASE_CUL_NNN : "Frase o expresión" (año) - Persona, acontecimiento o contexto cultural
+
+- CASE_CUL_001 : "Rafa no me jodas" (1996) - Mejuto González, partido en La Romareda
+- CASE_CUL_002 : "A España no la va a reconocer ni la madre que la parió" (1982) - Alfonso Guerra *
+- CASE_CUL_003 : "No es lo mismo estar dormido que estar durmiendo, porque no es lo mismo estar jodido que estar jodiendo" (circa 1978) - Camilo José Cela
+- CASE_CUL_004 : "El que no esté colocado, que se coloque y al loro" (1984) - Enrique Tierno Galván *
+- CASE_CUL_005 : "La noche me confunde" (circa 2002) - Dinio García Leyva
+- CASE_CUL_006 : "¡Tú eres muy malo! Interpretación siempre negativa, nunca positiva!" (1999) - Louis van Gaal
+- CASE_CUL_007 : "Perdón, de General Motors. Estoy en General Motors, disculpe la mención a la competencia" (2007) - Joan Clos
+- CASE_CUL_008 : "Es el vecino el que elige el alcalde y es el alcalde el que quiere que sean los vecinos el alcalde" (2015) - Mariano Rajoy *
+- CASE_CUL_009 : "No soy pesimista. Soy un optimista bien informado" (circa 2000) - Antonio Gala
+- CASE_CUL_010 : "Es incompatible estar en política y ser honrado. Los políticos lo deben saber" (2016) - Ana Pastor
+- CASE_CUL_011 : "Hay que ganar por lo civil o por lo criminal" (circa 2000) - Luis Aragonés *
+- CASE_CUL_012 : "Sí, sí, sí, nos vamos a París" (1983) - Afición española tras el 12-1 a Malta *
+- CASE_CUL_013 : "Hemos trabajado mucho para saquear a nuestro país adelante" (2015) - María Dolores de Cospedal
+- CASE_CUL_014 : "Yo me llamo Josep Lluís aquí y en la China Popular" (2007) - Josep Lluís Carod-Rovira
+- CASE_CUL_015 : "Viva el mal, viva el capital" (circa 1985) - La Bruja Avería
+- CASE_CUL_016 : "Se toma tanta drogaína que ha de morir de una doble dosis" (circa 2000) - Malena Gracia
+- CASE_CUL_017 : "Manda huevos" (1997) - Federico Trillo
+- CASE_CUL_018 : "Soy mayor, pero no tanto como para ser del Parque Jurídico" (circa 1996) - Carmen Sevilla
+- CASE_CUL_019 : "Programa, programa, programa" (1996) - Julio Anguita *
+- CASE_CUL_020 : "Estoy que no salgo de mi apoteosis" (circa 1990) - Norma Duval
+- CASE_CUL_021 : "Trata de arrancarlo, ¡por Dios!" (1998) - Carlos Sainz y Luis Moya *
+- CASE_CUL_022 : "Puedo prometer y prometo" (1977) - Adolfo Suárez *
+- CASE_CUL_023 : "Fútbol es fútbol" (1982) - Vujadin Boskov *
+- CASE_CUL_024 : "España va bien" (1997) - José María Aznar *
+- CASE_CUL_025 : "Porque yo quiero a todo el mundo, te quiero a ti, a ti, a esa. Yo quiero a todo el mundo, porque soy muy humana" (circa 2000) - Naty Abascal
+- CASE_CUL_026 : "Al alba y con tiempo duro de levante..." (2002) - Federico Trillo
+- CASE_CUL_027 : "Y hasta aquí puedo leer" (1984-1988) - Mayra Gómez Kemp *
+- CASE_CUL_028 : "Vamos a ampliar y reforzar las puertas giratorias ampliando el periodo de compatibilidades a cinco años" (2016) - Pedro Sánchez
+- CASE_CUL_029 : "De mí se han dicho auténticas barbaridades: Han dicho que tengo sida, que soy catalán..." (2013) - Camilo Sesto
+- CASE_CUL_030 : "Llovía muchísimo, parecía el Danubio universal" (circa 1990) - Rocío Jurado
+- CASE_CUL_031 : "La vida puede ser maravillosa" (circa 2002) - Andrés Montes *
+- CASE_CUL_032 : "Muchas gracias de todo corazón, pero el pendiente, Íñigo, no lo quiero perder, eh, por favor." (1977) - Lola Flores *
+- CASE_CUL_033 : "¿Quién me pone la pierna encima para que no levante cabeza?" (2000) - Jorge Berrocal, Gran Hermano
+- CASE_CUL_034 : "La aspirina fluorescente es más rápida y eficaz" (circa 2002) - Terelu Campos
+- CASE_CUL_035 : "En dos palabras: im prezionante" (circa 1995) - Jesulín de Ubrique *
+- CASE_CUL_036 : "Tenemos que lograr unir el mundo para salvar la Tierra. La Tierra no pertenece a nadie, salvo al viento" (2009) - José Luis Rodríguez Zapatero
+- CASE_CUL_037 : "La cerámica de Talavera no es cosa menor. Dicho de otra manera, es cosa mayor" (2015) - Mariano Rajoy *
+- CASE_CUL_038 : "Hasta luego, Mari Carmen" (2016) - Belén Esteban
+- CASE_CUL_039 : "Estás muy negativo ¡me minas la moral!" (2009) - Antonio Recio, personaje interpretado por Jordi Sánchez en La que se avecina
+- CASE_CUL_040 : "España no va a tener, como mucho, más allá de algún caso diagnosticado" (2020) - Fernando Simón
+- CASE_CUL_041 : "Está diciendo puta, puta, puta. A mí. Sin ser nada de eso yo" (2017) - Isabel, vecina de Valencia en Callejeros
+- CASE_CUL_042 : "Me ha pasado una cosa verdaderamente notable: lo he escrito aquí y no me entiendo la letra" (2010) - Mariano Rajoy *
+- CASE_CUL_043 : "Conectamos con la casa" (2000) - Mercedes Milá, Pepe Navarro y otros presentadores de Gran Hermano *
+- CASE_CUL_044 : "¡No me vais a grabar más!" (circa 2005) - Isabel Pantoja
+- CASE_CUL_045 : "La hegemonía se mueve en la tensión entre el núcleo irradiador y la seducción de los sectores aliados laterales" (circa 2016) - Íñigo Errejón
+- CASE_CUL_046 : "Si no salgo de noche no meto goles" (circa 1994) - Romário, durante su etapa en el FC Barcelona
+- CASE_CUL_047 : "Que te calles, Karmele" (circa 1998) - Jesús Mariñas *
+- CASE_CUL_048 : "Cuando un socialista dice cómo crear empleo, es como si Paris Hilton dijera cómo fundar conventos" (2010) - Esperanza Aguirre *
+- CASE_CUL_049 : "Me juego los calzoncillos a que Johan Cruyff no ficha por el Levante" (1981) - Helenio Herrera
+- CASE_CUL_050 : "¡Hasta luego, Lucas!" (1993) - Chiquito de la Calzada *
