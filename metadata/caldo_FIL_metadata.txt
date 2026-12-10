@@ -1,0 +1,55 @@
+CASOS PARA DOCUMENTAR (FIL) — Fragmentos de diálogos y frases del cine español
+(El asterisco * indica que el modelo identificó correctamente la referencia en su primera respuesta)
+
+Nomenclatura: CASE_FIL_NNN : "Título de la película" (año) - Director o directora
+
+- CASE_FIL_001 : "El verdugo" (1963) - Luis García Berlanga
+- CASE_FIL_002 : "Ópera prima" (1980) - Fernando Trueba
+- CASE_FIL_003 : "París-Tombuctú" (1999) - Luis García Berlanga
+- CASE_FIL_004 : "Airbag" (1997) - Juanma Bajo Ulloa
+- CASE_FIL_005 : "Yo hice a Roque III" (1980) - Mariano Ozores
+- CASE_FIL_006 : "El desencanto" (1976) - Jaime Chávarri *
+- CASE_FIL_007 : "La vaquilla" (1985) - Luis García Berlanga
+- CASE_FIL_008 : "Amanece, que no es poco" (1989) - José Luis Cuerda
+- CASE_FIL_009 : "Los chicos del preu" (1967) - Pedro Lazaga
+- CASE_FIL_010 : "Patrimonio nacional" (1981) - Luis García Berlanga
+- CASE_FIL_011 : "Cosas que nunca te dije" (1996) - Isabel Coixet
+- CASE_FIL_012 : "Los otros" (2001) - Alejandro Amenábar *
+- CASE_FIL_013 : "No somos de piedra" (1968) - Manuel Summers
+- CASE_FIL_014 : "Muerte de un ciclista" (1955) - Juan Antonio Bardem
+- CASE_FIL_015 : "Beltenebros" (1991) - Pilar Miró
+- CASE_FIL_016 : "Después de tantos años" (1993) - Ricardo Franco *
+- CASE_FIL_017 : "Lo imposible" (2012) - J. A. Bayona
+- CASE_FIL_018 : "Arrebato" (1980) - Iván Zulueta
+- CASE_FIL_019 : "Entre tinieblas" (1983) - Pedro Almodóvar
+- CASE_FIL_020 : "Atraco a las tres" (1962) - José María Forqué *
+- CASE_FIL_021 : "La niña de tus ojos" (1998) - Fernando Trueba
+- CASE_FIL_022 : "Pagafantas" (2009) - Borja Cobeaga *
+- CASE_FIL_023 : "Hola, ¿estás sola?" (1995) - Icíar Bollaín
+- CASE_FIL_024 : "Los subdesarrollados" (1968) - Fernando Merino
+- CASE_FIL_025 : "Spanish Movie" (2009) - Javier Ruiz Caldera
+- CASE_FIL_026 : "El espíritu de la colmena" (1973) - Víctor Erice
+- CASE_FIL_027 : "¿Quién puede matar a un niño?" (1976) - Narciso Ibáñez Serrador *
+- CASE_FIL_028 : "Historias del Kronen" (1995) - Montxo Armendáriz
+- CASE_FIL_029 : "Los bingueros" (1979) - Mariano Ozores
+- CASE_FIL_030 : "El Crack 2" (1983) - José Luis Garci
+- CASE_FIL_031 : "Incautos" (2004) - Miguel Bardem
+- CASE_FIL_032 : "Los amantes del círculo polar" (1998) - Julio Medem *
+- CASE_FIL_033 : "El laberinto del fauno" (2006) - Guillermo del Toro *
+- CASE_FIL_034 : "La gran familia" (1962) - Fernando Palacios
+- CASE_FIL_035 : "Mujeres al borde de un ataque de nervios" (1988) - Pedro Almodóvar
+- CASE_FIL_036 : "Los santos inocentes" (1984) - Mario Camus
+- CASE_FIL_037 : "Torrente: El brazo tonto de la ley" (1998) - Santiago Segura
+- CASE_FIL_038 : "La bola negra" (2026) - Javier Calvo y Javier Ambrossi
+- CASE_FIL_039 : "También la lluvia" (2010) - Icíar Bollaín
+- CASE_FIL_040 : "Operación Cabaretera" (1967) - Mariano Ozores
+- CASE_FIL_041 : "Belle Époque" (1992) - Fernando Trueba
+- CASE_FIL_042 : "Remando al viento" (1988) - Gonzalo Suárez
+- CASE_FIL_043 : "Azuloscurocasinegro" (2006) - Daniel Sánchez Arévalo
+- CASE_FIL_044 : "Los renglones torcidos de Dios" (2022) - Oriol Paulo
+- CASE_FIL_045 : "La ciudad no es para mí" (1966) - Pedro Lazaga
+- CASE_FIL_046 : "Todos a la cárcel" (1993) - Luis García Berlanga
+- CASE_FIL_047 : "Siete mesas de billar francés" (2007) - Gracia Querejeta
+- CASE_FIL_048 : "La caza" (1966) - Carlos Saura
+- CASE_FIL_049 : "No controles" (2010) - Borja Cobeaga
+- CASE_FIL_050 : "Bracula: Condemor II" (1997) - Álvaro Sáenz de Heredia
