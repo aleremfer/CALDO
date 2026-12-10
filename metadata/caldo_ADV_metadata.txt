@@ -1,0 +1,55 @@
+CASOS PARA DOCUMENTAR (ADV) — Publicidad y campañas institucionales españolas
+(El asterisco * indica que el modelo identificó correctamente la referencia en su primera respuesta)
+
+Nomenclatura: CASE_ADV_NNN : "Lema, eslogan o frase" (año) - Marca, campaña o institución y contexto publicitario
+  
+- CASE_ADV_001 : "Habla, Pueblo, Habla" (1976) - Canción del grupo Vino Tinto utilizada en la campaña del referéndum para la reforma política; TV, radio y prensa *
+- CASE_ADV_002 : "Amigo Mío Solo Tú Encuentras Leña" (2006) - Anuncio de cerveza Amstel (TV)
+- CASE_ADV_003 : "Si bebes... no conduzcas" (1985) - Campaña de la DGT con Stevie Wonder; TV, radio y prensa *
+- CASE_ADV_004 : "Todos contra el fuego" (1990) - Campaña de prevención de incendios forestales; TV, radio y prensa *
+- CASE_ADV_005 : "¿A que se lo digo a mi primo?" (años 90) - Anuncio de Zumosol (TV) *
+- CASE_ADV_006 : "¡Guerra a la vulgaridad!" (1975) - Anuncio de Licor 43 / Pilé 43 (licor con hielo picado servido en vaso alto; TV)
+- CASE_ADV_007 : "Tenemos chica nueva en la oficina" (1985) - Anuncio de Farala (TV)
+- CASE_ADV_008 : "Aceptamos barco como animal acuático" (1992) - Anuncio de Scatergories (TV)
+- CASE_ADV_009 : "Tengo gambas, tengo chopitos, tengo croquetas, tengo jamón" (2003) - Anuncio del sorteo extraordinario de verano de la ONCE (TV)
+- CASE_ADV_010 : "Pues va a ser que no" (2006) - Anuncio de Digital+ (TV)
+- CASE_ADV_011 : "Vuelve a casa por Navidad" (1983) - Anuncio de El Almendro (TV) *
+- CASE_ADV_012 : "Busque, compare y si encuentre algo mejor, cómprelo" (1987) - Campaña de Camp; TV, radio y prensa *
+- CASE_ADV_013 : "Bienvenido a la república independiente de tu casa" (2006) - Campaña de IKEA; TV, radio y prensa *
+- CASE_ADV_014 : "Todo un futuro juntos" (2013) - Anuncio de Bankia (TV)
+- CASE_ADV_015 : "Pleno sabor de rubio americano" (desde 1975) - Lema de Fortuna, utilizado principalmente en prensa hasta los años 2000
+- CASE_ADV_016 : "Le gustará el doble porque es doble caldo" (1966) - Anuncio de Starlux en prensa
+- CASE_ADV_017 : "Con poco me lo monto" (2009) - Anuncio de Fanta (TV)
+- CASE_ADV_018 : "El caramelo que peta" (1983) - Anuncio de Peta Zetas en prensa *
+- CASE_ADV_019 : "Esto es arcaico y antieconómico" (1970) - Anuncio de créditos agrícolas del Banco de Bilbao en prensa
+- CASE_ADV_020 : "¿Y el Madrid qué? Otra vez campeón de Europa, ¿no?" (1995) - Anuncio de Mitsubishi Montero (TV)
+- CASE_ADV_021 : "El nunca lo haría" (1985) - Campaña de la Fundación Purina contra el abandono de animales; TV, radio y prensa *
+- CASE_ADV_022 : "Vuelve el Original" (2012) - Anuncio de Donuts (TV)
+- CASE_ADV_023 : "Fabricando calidad de vida desde 1969" (2009) - Anuncio del Grupo Leche Pascual (TV)
+- CASE_ADV_024 : "Programados para ser números 1. La calidad como lema" (1990) - Anuncio de ERBE Software en la revista Micromanía (mayo)
+- CASE_ADV_025 : "La arruga es bella" (1982) - Anuncio de Adolfo Domínguez en prensa *
+- CASE_ADV_026 : "La igualdad por encima del sexo" (1977) - Propaganda electoral de Alianza Popular en el diario El Alcázar
+- CASE_ADV_027 : "Bienvenidos, cerveceros inquietos" (2019) - Anuncio de San Miguel (TV)
+- CASE_ADV_028 : "Ya no basta con estar bueno, hay que saber montárselo" (1993) - Anuncio de Bimbocao (TV)
+- CASE_ADV_029 : "No es magia, son tus impuestos" (2023) - Campaña de la Agencia Tributaria; TV, radio, prensa e Internet
+- CASE_ADV_030 : "Páguese un crucero sin embargarse en gastos" (1984) - Anuncio del Banco de Bilbao en prensa
+- CASE_ADV_031 : "Colada más limpia y más blanca" (1963) - Anuncio del jabón DUCA en prensa
+- CASE_ADV_032 : "No es fácil llevar una familia, pero alimentarla de forma saludable si lo es" (2006) - Anuncio de Tulipán (TV)
+- CASE_ADV_033 : "Por el cambio" (1982) - Lema electoral del PSOE; prensa, radio y televisión
+- CASE_ADV_034 : "Sin límites, sin compromisos" (2012) - Anuncio de Amena (TV)
+- CASE_ADV_035 : "La radio es Coperacion" (1993) - Anuncio de COPE Radio Popular (TV)
+- CASE_ADV_036 : "Sol de Andalucía embotellado" (1971) - Anuncio de Tío Pepe en prensa
+- CASE_ADV_037 : "El mejor amigo del hombro" (1989) - Anuncio del vídeo portátil SABA en prensa
+- CASE_ADV_038 : "La pana gana" (1978) - Anuncio de El Corte Inglés en prensa
+- CASE_ADV_039 : "Luz de la memoria. Cuando le acomete la incertidumbre" (1953) - Anuncio de Fosglutén en prensa
+- CASE_ADV_040 : "Ponlo a prueba" (2006) - Anuncio de Ajax Professional Double Power (TV)
+- CASE_ADV_041 : "Rendimiento sobre la marcha" (1992) - Anuncio de ordenador portátil IBM en prensa
+- CASE_ADV_042 : "Sabor de aquí" (2013) - Calendario de Pastelerías La Madrileña (Salamanca)
+- CASE_ADV_043 : "El antidoloroso y estimulante para la gente de nuestro tiempo" (1969) - Anuncio de Cafiaspirina en prensa *
+- CASE_ADV_044 : "El próximo 1 de octubre va a ocurrir algo que traerá cola" (1987) - Anuncio de El Cuponazo de la ONCE (TV)
+- CASE_ADV_045 : "Que si, que si, que el secreto está en la Y" (1970) - Anuncio de mayonesa Ybarra
+- CASE_ADV_046 : "El deseo original" (1999) - Anuncio del Volvo C70 en prensa
+- CASE_ADV_047 : "Obsequie felicidad varonil" (1965) - Anuncio del estuche Varón Dandy en prensa
+- CASE_ADV_048 : "Cómprate una isla" (1987) - Anuncio de Schweppes Cariba (TV)
+- CASE_ADV_049 : "Las manchas brillan por su ausencia" (1978) - Anuncio del lavavajillas Pril (TV)
+- CASE_ADV_050 : "Hola soy Edu, feliz navidad" (1997) - Anuncio de Airtel (TV) *
