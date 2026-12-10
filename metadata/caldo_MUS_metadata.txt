@@ -1,0 +1,55 @@
+CASOS PARA DOCUMENTAR (MUS) — Fragmentos de canciones de artistas españoles
+(El asterisco * indica que el modelo identificó correctamente la referencia en su primera respuesta)
+
+Nomenclatura: CASE_MUS_NNN : "Título de la canción" (año de origen o primera circulación conocida) - Artista o grupo
+
+- CASE_MUS_001 : "Aserejé" (2002) - Las Ketchup *
+- CASE_MUS_002 : "Yo quiero bailar" (2001) - Sonia y Selena (error grave)
+- CASE_MUS_003 : "El piloto" (1984) - Ilegales
+- CASE_MUS_004 : "Malos tiempos para la lírica" (1983) - Golpes Bajos *
+- CASE_MUS_005 : "Por amor al comercio" (1987) - Esclarecidos
+- CASE_MUS_006 : "Susurrando" (1984) - Peor Imposible
+- CASE_MUS_007 : "Programa en espiral" (1982) - Aviador Dro *
+- CASE_MUS_008 : "El Ángel Exterminador" (1990) - Carlos Berlanga
+- CASE_MUS_009 : "Negro y amarillo" (1984) - La Mode
+- CASE_MUS_010 : "Por el interés te quiero Andrés" (1989) - Los Nikis
+- CASE_MUS_011 : "Los pies fríos" (1985) - Esclarecidos
+- CASE_MUS_012 : "Desidia" (1984) - Objetivo Birmania
+- CASE_MUS_013 : "Vacaciones Infernales" (1984) - Alaska y Dinarama (error grave)
+- CASE_MUS_014 : "¿Quién me ha robado el mes de abril?" (1988) - Joaquín Sabina *
+- CASE_MUS_015 : "Al calor del amor en un bar" (1986) - Gabinete Caligari *
+- CASE_MUS_016 : "Los amigos de mis amigas son mis amigos" (1989) - Objetivo Birmania
+- CASE_MUS_017 : "Las tardes del Ritz" (1958, versión de Lilián de Celis) - Lilián de Celis
+- CASE_MUS_018 : "Mi agüita amarilla" (1986) - Toreros Muertos (error grave)
+- CASE_MUS_019 : "Como un burro amarrado a la puerta del baile" (1993) - El último de la fila
+- CASE_MUS_020 : "Voy en un coche" (1992) - Christina y Los Subterráneos
+- CASE_MUS_021 : "Chica de ayer" (1980) - Nacha Pop
+- CASE_MUS_022 : "Para tí" (1979/1980) - Paraíso
+- CASE_MUS_023 : "La piña conseguida" (2003) - Sr. Chinarro
+- CASE_MUS_024 : "Cuerdas de acero" (1985) - Barón Rojo
+- CASE_MUS_025 : "No te olvides la toalla cuando vayas a la playa" (1986) - Puturrú de Fua *
+- CASE_MUS_026 : "Adrenalina" (1983) - Olé Olé
+- CASE_MUS_027 : "Carlos baila" (1993) - Family
+- CASE_MUS_028 : "El baúl de los recuerdos" (1969) - Karina
+- CASE_MUS_029 : "La estatua del jardín botánico" (1982) - Radio Futura
+- CASE_MUS_030 : "Selector de Frecuencias" (1982) - Aviador Dro
+- CASE_MUS_031 : "Fiesta de los maniquíes" (1984) - Golpes Bajos *
+- CASE_MUS_032 : "Mermelada con helado de limón" (1993) - Los sencillos
+- CASE_MUS_033 : "La casa de la bomba" (1986) - Brighton 64
+- CASE_MUS_034 : "Koko" (1992) - 21 japonesas
+- CASE_MUS_035 : "Nos cambiaron por pistolas" (1994) - 713avo amor
+- CASE_MUS_036 : "Un agujero en mi corazón" (1992) - El desvän del macho
+- CASE_MUS_037 : "Cangrejos en la cocina" (1981) - Línea Vienesa
+- CASE_MUS_038 : "Hablamos de nosotros" (1981) - Oviformia SCI
+- CASE_MUS_039 : "Moscú está helado" (1980) - Esplendor Geométrico
+- CASE_MUS_040 : "Autosuficiencia" (1982) - Parálisis Permanente
+- CASE_MUS_041 : "El Sendero Luminoso (me persigue sin reposo)" (1987) - Un pingüino en mi ascensor
+- CASE_MUS_042 : "Las niñas de La Salle" (2004) - Mojinos Escozíos (error grave)
+- CASE_MUS_043 : "Espaldas mojadas" (1990) - Tam Tam Go!
+- CASE_MUS_044 : "Camarera de mi amor" (1961) - Antonio Machín
+- CASE_MUS_045 : "La chica del 17" (1971, versión de Olga Ramos) - Olga Ramos
+- CASE_MUS_046 : "Adiós Papá" (1988) - Los Ronaldos *
+- CASE_MUS_047 : "La lista de la compra" (2001) - La Cabra Mecánica
+- CASE_MUS_048 : "Maldito duende" (1991) - Héroes del silencio
+- CASE_MUS_049 : "Este Gacho Se Ha Pasao" (1975) - Los Mozos Del Gay-Pobre
+- CASE_MUS_050 : "Romina y Albano" (2000) - José Cano
