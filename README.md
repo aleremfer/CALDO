@@ -1,4 +1,3 @@
-
 # CALDO — Cultural Anchor Loss Domain Observatory
 
 **An exploratory research corpus on cultural memory, reference recognition, misattribution, and hallucination in large language models.**
@@ -37,7 +36,9 @@ CALDO is an extension of that work, not a renaming of the earlier twelve-case pu
 
 The selection spans different periods and media. It is not confined to recent television catchphrases or to material familiar to one generation. Nevertheless, it reflects my own experience and interests. I am a historian by training, have worked professionally with language for many years, and have more recently been involved in evaluating AI systems. Those perspectives have shaped the corpus — and they also constitute a selection bias that should be made explicit.
 
-Each case has a stable identifier, such as `CASE_MUS_025` or `CASE_CUL_001`. The source records preserve a conversational sequence: the original prompt, the model's response, and, where applicable, subsequent clues, corrections, and replies. The cases are bounded using explicit markers, for example:
+Each case has a stable identifier, such as `CASE_MUS_025` or `CASE_CUL_001`. The source records preserve a conversational sequence: the original prompt, the model's response, and, where applicable, subsequent clues, corrections, and replies.
+
+Cases are bounded using explicit markers, for example:
 
 ```text
 ===CASE_CUL_001_START===
@@ -65,23 +66,30 @@ The corpus also contains successful first identifications. They matter because C
 
 CALDO takes a **mixed-methods, qualitatively intensive** approach. The material consists of deliberately selected cultural references presented in conversational interactions with a language model. Responses are documented together with follow-up prompts and corrections when these occurred.
 
-The current corpus is exploratory rather than randomly sampled. It does not by itself establish the prevalence of a particular error, provide a population-wide measure of cultural knowledge, or rank multiple model families. The interaction history, the model configuration available at the time, the wording of prompts, and the provision of later clues all affect interpretation.
+The current corpus is exploratory rather than randomly sampled. It does not by itself establish the prevalence of a particular error, provide a population-wide measure of cultural knowledge, or rank multiple model families.
 
-A useful next step is to structure the transcripts without rewriting them, enabling analysis of at least the following questions:
+The interaction history, the model configuration available at the time, the wording of prompts, and the provision of later clues all affect interpretation.
+
+The corpus supports investigation of questions such as:
 
 - Was the reference correctly identified in the **first** answer?
 - Did the model express uncertainty, or give an unsupported confident attribution?
 - Did later clues change the answer? At what point?
 - Did the model supply details that were not justified by the reference?
+- Did it correctly identify the cultural reference but misstate its chronology?
 - What sources support the intended cultural attribution, and how strong are they?
 
-Any future numerical results should state precisely how those questions were operationalised and annotated.
+Future numerical results should state precisely how these questions were operationalised and annotated.
+
+The existing provisional annotations should not be interpreted as independently verified performance scores.
 
 ## Cultural memory is not infallible
 
-CALDO does **not** assume that a human researcher's recollection is automatically the ground truth. Collective memory can be distorted; familiar quotations may circulate in inaccurate forms; and a reference may have multiple versions, performers, or sources. A model's answer and a researcher's memory can both be wrong — or can differ for reasons that require historical investigation rather than an immediate pass/fail label.
+CALDO does **not** assume that a human researcher's recollection is automatically the ground truth. Collective memory can be distorted; familiar quotations may circulate in inaccurate forms; and a reference may have multiple versions, performers, or sources.
 
-For this reason, the long-term validation strategy is to distinguish three levels:
+A model's answer and a researcher's memory can both be wrong — or can differ for reasons that require historical investigation rather than an immediate pass/fail label.
+
+For this reason, the long-term validation strategy distinguishes three levels:
 
 1. **Documented historical referent:** what can be supported by contemporaneous recordings, press material, film or music credits, archival copies, and other traceable sources.
 2. **Circulating cultural memory:** how an expression is popularly recalled, adapted, shortened, or attributed.
@@ -89,30 +97,137 @@ For this reason, the long-term validation strategy is to distinguish three level
 
 Original advertising material, film archives, newspaper collections, libraries, catalogues, and resources such as the Internet Archive can help resolve disputed cases. Where the evidence is uncertain, that uncertainty should remain visible in the metadata rather than being silently corrected away.
 
+Chronological uncertainty also requires particular care. The year of an original recording, the broadcasting date of a television programme, the release of a film, and the later popularisation of a quotation are not necessarily the same event.
+
+## Repository structure
+
+The repository contains the original conversation records, reference metadata, structured datasets, and tools used to reconstruct and validate the data.
+
+```text
+CALDO/
+├── .github/
+│   └── workflows/
+│       └── validate.yml
+├── .gitattributes
+├── LICENSE
+├── README.md
+├── data/
+│   ├── raw/
+│   │   ├── README.md
+│   │   ├── caldo_ADV_raw.txt
+│   │   ├── caldo_FIL_raw.txt
+│   │   ├── caldo_MUS_raw.txt
+│   │   └── caldo_CUL_raw.txt
+│   └── structured/
+│       ├── README.md
+│       ├── caldo_ADV.json
+│       ├── caldo_FIL.json
+│       ├── caldo_MUS.json
+│       ├── caldo_CUL.json
+│       └── caldo_all_cases.json
+├── metadata/
+│   ├── README.md
+│   ├── caldo_ADV_metadata.txt
+│   ├── caldo_FIL_metadata.txt
+│   ├── caldo_MUS_metadata.txt
+│   └── caldo_CUL_metadata.txt
+└── scripts/
+    ├── README.md
+    └── build_and_validate.py
+```
+
+The four raw transcript files preserve the documented conversational material. The metadata files provide case identifiers, intended references, contextual information, and provisional annotations.
+
+The JSON files are machine-readable derivatives generated from the source material. The consolidated file, `caldo_all_cases.json`, brings together all 200 cases.
+
+The Python validation script establishes a reproducible relationship between these components.
+
+## Reproducibility and validation
+
+CALDO includes a Python script that reconstructs the structured JSON files and checks their consistency with the original transcripts and metadata.
+
+The script requires **Python 3.9 or later** and uses only the Python standard library.
+
+From the repository root, run:
+
+```bash
+python3 scripts/build_and_validate.py --check
+```
+
+This command checks the existing structured files without rewriting them.
+
+To reconstruct the five JSON files from their sources, run:
+
+```bash
+python3 scripts/build_and_validate.py --write
+```
+
+The resulting dataset contains:
+
+- **200 documented cases**
+- **50 cases per domain**
+- **48 cases provisionally marked as correctly recognised in the initial response**
+- **4 cases provisionally flagged as serious errors**
+
+These figures describe the current corpus and its annotations. The 48 recognition markers are not an independently adjudicated accuracy score, and the four serious-error flags do not represent a complete classification of all other cases.
+
+### Automated validation
+
+CALDO uses **GitHub Actions** to run its structural validator automatically on repository pushes and pull requests. The workflow can also be launched manually.
+
+The workflow is defined in `.github/workflows/validate.yml`.
+
+The validator has been executed successfully both in a local Linux environment and through GitHub Actions.
+
+**Important:** structural validation confirms that the generated datasets match the source material according to the script's rules. It does not independently establish the historical accuracy of references, the correctness of model responses, or the scientific validity of provisional annotations.
+
 ## Data integrity and reuse
 
-The conversational records are research evidence. **Incorrect model answers must not be retroactively “fixed.”** Corrections to speaker labels, timestamps, case delimiters, and transcription errors should be documented separately from any preserved source files. Machine-readable derivatives should be traceable back to their corresponding transcripts.
+The conversational records are research evidence. **Incorrect model answers must not be retroactively “fixed.”**
 
-At the time of this README draft, the repository is being assembled. The exact directory layout, downloadable files, annotation schema, and scripts will be documented here once they have actually been added. Describing a planned component is not the same as claiming it already exists.
+Corrections to speaker labels, timestamps, case delimiters, and transcription errors should be documented separately from preserved source files. Machine-readable derivatives must remain traceable to their corresponding transcripts.
 
-The project will also distinguish the author's original documentation and annotations from third-party cultural material quoted inside the records. Reuse conditions and licensing will be specified by component rather than presumed to apply identically to every text.
+Each structured record contains its case identifier, domain, reference information, annotations, provenance, and a link to the relevant transcript markers.
+
+A distinction is maintained between the author's documentation and annotations, the original conversational material, and third-party cultural references quoted or discussed within the records.
+
+The dataset is intended to support transparent inspection, independent criticism, methodological refinement, and future comparative research.
 
 ## Limits and future work
 
 CALDO is rooted in Spanish cultural references, but the questions are not unique to Spain. A future study in Italy, France, Portugal, or another cultural setting should select **its own local references** rather than translate the Spanish examples and assume that they carry the same significance.
 
-The immediate priorities are to publish a clear and auditable corpus, document reference-level evidence, prepare structured annotations, and explain evaluation criteria. Later work may include reproducible scripts, comparisons across models under controlled conditions, and a more explicit taxonomy of cultural recognition and failure.
+The current corpus has several limitations. It is a purposive selection rather than a representative sample; it reflects one researcher's cultural knowledge and interests; and its provisional annotations have not yet undergone independent historical or inter-annotator verification.
 
-The aim is not to compete on size with large benchmarks. It is to make room for an aspect of language-model behaviour that large aggregate scores can obscure: the difference between *knowing a reference*, *guessing plausibly*, *admitting uncertainty*, and *inventing context*.
+The next research priorities include:
 
-**Culture, after all, is not a spreadsheet.** It is still worth studying carefully — including with spreadsheets, code, historical sources, and the humility to question our own memories.
+- **Historical verification:** identifying documentary and archival sources for individual references and resolving uncertain attributions or dates.
+- **Formal error taxonomy:** distinguishing non-recognition, misattribution, unsupported elaboration, temporal errors, and other observable response patterns.
+- **Annotation methodology:** establishing clear criteria and, where feasible, independent human review.
+- **Controlled model comparisons:** evaluating different models using documented versions, consistent prompts, and transparent experimental conditions.
+- **Temporal cultural grounding:** investigating whether models distinguish the origins, popularisation, and later reinterpretations of cultural references.
+- **Cross-cultural extension:** examining related phenomena using independently selected references from other linguistic and cultural environments.
 
-## Author and project status
+The longer-term objective is to develop CALDO into a documented research framework for studying cultural grounding and the preservation, distortion, or reconstruction of cultural memory in language models.
 
-**Alejandro Remeseiro Fernández**  
-Independent researcher — history, language and AI evaluation.  
-Project: **CALDO — Cultural Anchor Loss Domain Observatory**  
-Initial corpus: **200 cases (50 per domain)**  
-Documentation draft: **10 December 2026**
+## License
 
-This README is an initial public-facing research description, **not** a peer-reviewed paper or a declaration that all references have been independently validated. A more detailed methodological deposit is planned for Zenodo after a stable, documented release is prepared.
+The CALDO research corpus, original case metadata, and documentation are © 2026 Alejandro Remeseiro Fernández and are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Reuse and adaptation are permitted with appropriate attribution, a link to the license, and an indication of any changes made.
+
+The full CC BY 4.0 legal text is provided in the repository's `LICENSE` file.
+
+Third-party material, including quoted cultural works and model-generated responses, remains subject to any applicable rights and is not automatically covered by this license.
+
+The Python validation script is part of the project's technical tooling. A separate software-specific license may be added for the code.
+
+## Author
+
+**Alejandro Remeseiro Fernández**
+
+Independent researcher with a background in history, language services, linguistic quality assurance, and AI evaluation.
+
+CALDO — Cultural Anchor Loss Domain Observatory, 2026.
+
+**Repository:** [github.com/aleremfer/CALDO](https://github.com/aleremfer/CALDO)
