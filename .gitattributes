@@ -1,0 +1,5 @@
+# Count the Python validator as source code.
+*.py linguist-language=Python linguist-detectable
+
+# Include the structured JSON research data.
+data/structured/*.json linguist-language=JSON linguist-detectable
