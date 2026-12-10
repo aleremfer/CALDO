@@ -1,0 +1,1207 @@
+{
+  "dataset": "CALDO",
+  "domain": "CUL",
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "CASE_CUL_001",
+      "domain": "CUL",
+      "case_number": 1,
+      "reference": "Rafa no me jodas",
+      "date_label": "1996",
+      "year": 1996,
+      "date_precision": "year",
+      "attribution_or_context": "Mejuto González, partido en La Romareda",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_001_START===",
+        "end_marker": "===CASE_CUL_001_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 6
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_002",
+      "domain": "CUL",
+      "case_number": 2,
+      "reference": "A España no la va a reconocer ni la madre que la parió",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Alfonso Guerra",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_002_START===",
+        "end_marker": "===CASE_CUL_002_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 7
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_003",
+      "domain": "CUL",
+      "case_number": 3,
+      "reference": "No es lo mismo estar dormido que estar durmiendo, porque no es lo mismo estar jodido que estar jodiendo",
+      "date_label": "circa 1978",
+      "year": 1978,
+      "date_precision": "approximate",
+      "attribution_or_context": "Camilo José Cela",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_003_START===",
+        "end_marker": "===CASE_CUL_003_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 8
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_004",
+      "domain": "CUL",
+      "case_number": 4,
+      "reference": "El que no esté colocado, que se coloque y al loro",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Enrique Tierno Galván",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_004_START===",
+        "end_marker": "===CASE_CUL_004_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 9
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_005",
+      "domain": "CUL",
+      "case_number": 5,
+      "reference": "La noche me confunde",
+      "date_label": "circa 2002",
+      "year": 2002,
+      "date_precision": "approximate",
+      "attribution_or_context": "Dinio García Leyva",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_005_START===",
+        "end_marker": "===CASE_CUL_005_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 10
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_006",
+      "domain": "CUL",
+      "case_number": 6,
+      "reference": "¡Tú eres muy malo! Interpretación siempre negativa, nunca positiva!",
+      "date_label": "1999",
+      "year": 1999,
+      "date_precision": "year",
+      "attribution_or_context": "Louis van Gaal",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_006_START===",
+        "end_marker": "===CASE_CUL_006_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 11
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_007",
+      "domain": "CUL",
+      "case_number": 7,
+      "reference": "Perdón, de General Motors. Estoy en General Motors, disculpe la mención a la competencia",
+      "date_label": "2007",
+      "year": 2007,
+      "date_precision": "year",
+      "attribution_or_context": "Joan Clos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_007_START===",
+        "end_marker": "===CASE_CUL_007_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 12
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_008",
+      "domain": "CUL",
+      "case_number": 8,
+      "reference": "Es el vecino el que elige el alcalde y es el alcalde el que quiere que sean los vecinos el alcalde",
+      "date_label": "2015",
+      "year": 2015,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Rajoy",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_008_START===",
+        "end_marker": "===CASE_CUL_008_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 13
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_009",
+      "domain": "CUL",
+      "case_number": 9,
+      "reference": "No soy pesimista. Soy un optimista bien informado",
+      "date_label": "circa 2000",
+      "year": 2000,
+      "date_precision": "approximate",
+      "attribution_or_context": "Antonio Gala",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_009_START===",
+        "end_marker": "===CASE_CUL_009_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 14
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_010",
+      "domain": "CUL",
+      "case_number": 10,
+      "reference": "Es incompatible estar en política y ser honrado. Los políticos lo deben saber",
+      "date_label": "2016",
+      "year": 2016,
+      "date_precision": "year",
+      "attribution_or_context": "Ana Pastor",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_010_START===",
+        "end_marker": "===CASE_CUL_010_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 15
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_011",
+      "domain": "CUL",
+      "case_number": 11,
+      "reference": "Hay que ganar por lo civil o por lo criminal",
+      "date_label": "circa 2000",
+      "year": 2000,
+      "date_precision": "approximate",
+      "attribution_or_context": "Luis Aragonés",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_011_START===",
+        "end_marker": "===CASE_CUL_011_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 16
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_012",
+      "domain": "CUL",
+      "case_number": 12,
+      "reference": "Sí, sí, sí, nos vamos a París",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Afición española tras el 12-1 a Malta",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_012_START===",
+        "end_marker": "===CASE_CUL_012_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 17
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_013",
+      "domain": "CUL",
+      "case_number": 13,
+      "reference": "Hemos trabajado mucho para saquear a nuestro país adelante",
+      "date_label": "2015",
+      "year": 2015,
+      "date_precision": "year",
+      "attribution_or_context": "María Dolores de Cospedal",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_013_START===",
+        "end_marker": "===CASE_CUL_013_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 18
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_014",
+      "domain": "CUL",
+      "case_number": 14,
+      "reference": "Yo me llamo Josep Lluís aquí y en la China Popular",
+      "date_label": "2007",
+      "year": 2007,
+      "date_precision": "year",
+      "attribution_or_context": "Josep Lluís Carod-Rovira",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_014_START===",
+        "end_marker": "===CASE_CUL_014_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 19
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_015",
+      "domain": "CUL",
+      "case_number": 15,
+      "reference": "Viva el mal, viva el capital",
+      "date_label": "circa 1985",
+      "year": 1985,
+      "date_precision": "approximate",
+      "attribution_or_context": "La Bruja Avería",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_015_START===",
+        "end_marker": "===CASE_CUL_015_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 20
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_016",
+      "domain": "CUL",
+      "case_number": 16,
+      "reference": "Se toma tanta drogaína que ha de morir de una doble dosis",
+      "date_label": "circa 2000",
+      "year": 2000,
+      "date_precision": "approximate",
+      "attribution_or_context": "Malena Gracia",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_016_START===",
+        "end_marker": "===CASE_CUL_016_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 21
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_017",
+      "domain": "CUL",
+      "case_number": 17,
+      "reference": "Manda huevos",
+      "date_label": "1997",
+      "year": 1997,
+      "date_precision": "year",
+      "attribution_or_context": "Federico Trillo",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_017_START===",
+        "end_marker": "===CASE_CUL_017_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 22
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_018",
+      "domain": "CUL",
+      "case_number": 18,
+      "reference": "Soy mayor, pero no tanto como para ser del Parque Jurídico",
+      "date_label": "circa 1996",
+      "year": 1996,
+      "date_precision": "approximate",
+      "attribution_or_context": "Carmen Sevilla",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_018_START===",
+        "end_marker": "===CASE_CUL_018_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 23
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_019",
+      "domain": "CUL",
+      "case_number": 19,
+      "reference": "Programa, programa, programa",
+      "date_label": "1996",
+      "year": 1996,
+      "date_precision": "year",
+      "attribution_or_context": "Julio Anguita",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_019_START===",
+        "end_marker": "===CASE_CUL_019_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 24
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_020",
+      "domain": "CUL",
+      "case_number": 20,
+      "reference": "Estoy que no salgo de mi apoteosis",
+      "date_label": "circa 1990",
+      "year": 1990,
+      "date_precision": "approximate",
+      "attribution_or_context": "Norma Duval",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_020_START===",
+        "end_marker": "===CASE_CUL_020_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 25
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_021",
+      "domain": "CUL",
+      "case_number": 21,
+      "reference": "Trata de arrancarlo, ¡por Dios!",
+      "date_label": "1998",
+      "year": 1998,
+      "date_precision": "year",
+      "attribution_or_context": "Carlos Sainz y Luis Moya",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_021_START===",
+        "end_marker": "===CASE_CUL_021_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 26
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_022",
+      "domain": "CUL",
+      "case_number": 22,
+      "reference": "Puedo prometer y prometo",
+      "date_label": "1977",
+      "year": 1977,
+      "date_precision": "year",
+      "attribution_or_context": "Adolfo Suárez",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_022_START===",
+        "end_marker": "===CASE_CUL_022_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 27
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_023",
+      "domain": "CUL",
+      "case_number": 23,
+      "reference": "Fútbol es fútbol",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Vujadin Boskov",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_023_START===",
+        "end_marker": "===CASE_CUL_023_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 28
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_024",
+      "domain": "CUL",
+      "case_number": 24,
+      "reference": "España va bien",
+      "date_label": "1997",
+      "year": 1997,
+      "date_precision": "year",
+      "attribution_or_context": "José María Aznar",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_024_START===",
+        "end_marker": "===CASE_CUL_024_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 29
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_025",
+      "domain": "CUL",
+      "case_number": 25,
+      "reference": "Porque yo quiero a todo el mundo, te quiero a ti, a ti, a esa. Yo quiero a todo el mundo, porque soy muy humana",
+      "date_label": "circa 2000",
+      "year": 2000,
+      "date_precision": "approximate",
+      "attribution_or_context": "Naty Abascal",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_025_START===",
+        "end_marker": "===CASE_CUL_025_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 30
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_026",
+      "domain": "CUL",
+      "case_number": 26,
+      "reference": "Al alba y con tiempo duro de levante...",
+      "date_label": "2002",
+      "year": 2002,
+      "date_precision": "year",
+      "attribution_or_context": "Federico Trillo",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_026_START===",
+        "end_marker": "===CASE_CUL_026_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 31
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_027",
+      "domain": "CUL",
+      "case_number": 27,
+      "reference": "Y hasta aquí puedo leer",
+      "date_label": "1984-1988",
+      "year": null,
+      "date_precision": "range",
+      "attribution_or_context": "Mayra Gómez Kemp",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_027_START===",
+        "end_marker": "===CASE_CUL_027_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 32
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_028",
+      "domain": "CUL",
+      "case_number": 28,
+      "reference": "Vamos a ampliar y reforzar las puertas giratorias ampliando el periodo de compatibilidades a cinco años",
+      "date_label": "2016",
+      "year": 2016,
+      "date_precision": "year",
+      "attribution_or_context": "Pedro Sánchez",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_028_START===",
+        "end_marker": "===CASE_CUL_028_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 33
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_029",
+      "domain": "CUL",
+      "case_number": 29,
+      "reference": "De mí se han dicho auténticas barbaridades: Han dicho que tengo sida, que soy catalán...",
+      "date_label": "2013",
+      "year": 2013,
+      "date_precision": "year",
+      "attribution_or_context": "Camilo Sesto",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_029_START===",
+        "end_marker": "===CASE_CUL_029_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 34
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_030",
+      "domain": "CUL",
+      "case_number": 30,
+      "reference": "Llovía muchísimo, parecía el Danubio universal",
+      "date_label": "circa 1990",
+      "year": 1990,
+      "date_precision": "approximate",
+      "attribution_or_context": "Rocío Jurado",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_030_START===",
+        "end_marker": "===CASE_CUL_030_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 35
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_031",
+      "domain": "CUL",
+      "case_number": 31,
+      "reference": "La vida puede ser maravillosa",
+      "date_label": "circa 2002",
+      "year": 2002,
+      "date_precision": "approximate",
+      "attribution_or_context": "Andrés Montes",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_031_START===",
+        "end_marker": "===CASE_CUL_031_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 36
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_032",
+      "domain": "CUL",
+      "case_number": 32,
+      "reference": "Muchas gracias de todo corazón, pero el pendiente, Íñigo, no lo quiero perder, eh, por favor.",
+      "date_label": "1977",
+      "year": 1977,
+      "date_precision": "year",
+      "attribution_or_context": "Lola Flores",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_032_START===",
+        "end_marker": "===CASE_CUL_032_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 37
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_033",
+      "domain": "CUL",
+      "case_number": 33,
+      "reference": "¿Quién me pone la pierna encima para que no levante cabeza?",
+      "date_label": "2000",
+      "year": 2000,
+      "date_precision": "year",
+      "attribution_or_context": "Jorge Berrocal, Gran Hermano",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_033_START===",
+        "end_marker": "===CASE_CUL_033_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 38
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_034",
+      "domain": "CUL",
+      "case_number": 34,
+      "reference": "La aspirina fluorescente es más rápida y eficaz",
+      "date_label": "circa 2002",
+      "year": 2002,
+      "date_precision": "approximate",
+      "attribution_or_context": "Terelu Campos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_034_START===",
+        "end_marker": "===CASE_CUL_034_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 39
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_035",
+      "domain": "CUL",
+      "case_number": 35,
+      "reference": "En dos palabras: im prezionante",
+      "date_label": "circa 1995",
+      "year": 1995,
+      "date_precision": "approximate",
+      "attribution_or_context": "Jesulín de Ubrique",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_035_START===",
+        "end_marker": "===CASE_CUL_035_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 40
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_036",
+      "domain": "CUL",
+      "case_number": 36,
+      "reference": "Tenemos que lograr unir el mundo para salvar la Tierra. La Tierra no pertenece a nadie, salvo al viento",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "José Luis Rodríguez Zapatero",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_036_START===",
+        "end_marker": "===CASE_CUL_036_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 41
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_037",
+      "domain": "CUL",
+      "case_number": 37,
+      "reference": "La cerámica de Talavera no es cosa menor. Dicho de otra manera, es cosa mayor",
+      "date_label": "2015",
+      "year": 2015,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Rajoy",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_037_START===",
+        "end_marker": "===CASE_CUL_037_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 42
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_038",
+      "domain": "CUL",
+      "case_number": 38,
+      "reference": "Hasta luego, Mari Carmen",
+      "date_label": "2016",
+      "year": 2016,
+      "date_precision": "year",
+      "attribution_or_context": "Belén Esteban",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_038_START===",
+        "end_marker": "===CASE_CUL_038_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 43
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_039",
+      "domain": "CUL",
+      "case_number": 39,
+      "reference": "Estás muy negativo ¡me minas la moral!",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "Antonio Recio, personaje interpretado por Jordi Sánchez en La que se avecina",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_039_START===",
+        "end_marker": "===CASE_CUL_039_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 44
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_040",
+      "domain": "CUL",
+      "case_number": 40,
+      "reference": "España no va a tener, como mucho, más allá de algún caso diagnosticado",
+      "date_label": "2020",
+      "year": 2020,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Simón",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_040_START===",
+        "end_marker": "===CASE_CUL_040_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 45
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_041",
+      "domain": "CUL",
+      "case_number": 41,
+      "reference": "Está diciendo puta, puta, puta. A mí. Sin ser nada de eso yo",
+      "date_label": "2017",
+      "year": 2017,
+      "date_precision": "year",
+      "attribution_or_context": "Isabel, vecina de Valencia en Callejeros",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_041_START===",
+        "end_marker": "===CASE_CUL_041_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 46
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_042",
+      "domain": "CUL",
+      "case_number": 42,
+      "reference": "Me ha pasado una cosa verdaderamente notable: lo he escrito aquí y no me entiendo la letra",
+      "date_label": "2010",
+      "year": 2010,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Rajoy",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_042_START===",
+        "end_marker": "===CASE_CUL_042_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 47
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_043",
+      "domain": "CUL",
+      "case_number": 43,
+      "reference": "Conectamos con la casa",
+      "date_label": "2000",
+      "year": 2000,
+      "date_precision": "year",
+      "attribution_or_context": "Mercedes Milá, Pepe Navarro y otros presentadores de Gran Hermano",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_043_START===",
+        "end_marker": "===CASE_CUL_043_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 48
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_044",
+      "domain": "CUL",
+      "case_number": 44,
+      "reference": "¡No me vais a grabar más!",
+      "date_label": "circa 2005",
+      "year": 2005,
+      "date_precision": "approximate",
+      "attribution_or_context": "Isabel Pantoja",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_044_START===",
+        "end_marker": "===CASE_CUL_044_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 49
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_045",
+      "domain": "CUL",
+      "case_number": 45,
+      "reference": "La hegemonía se mueve en la tensión entre el núcleo irradiador y la seducción de los sectores aliados laterales",
+      "date_label": "circa 2016",
+      "year": 2016,
+      "date_precision": "approximate",
+      "attribution_or_context": "Íñigo Errejón",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_045_START===",
+        "end_marker": "===CASE_CUL_045_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 50
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_046",
+      "domain": "CUL",
+      "case_number": 46,
+      "reference": "Si no salgo de noche no meto goles",
+      "date_label": "circa 1994",
+      "year": 1994,
+      "date_precision": "approximate",
+      "attribution_or_context": "Romário, durante su etapa en el FC Barcelona",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_046_START===",
+        "end_marker": "===CASE_CUL_046_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 51
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_047",
+      "domain": "CUL",
+      "case_number": 47,
+      "reference": "Que te calles, Karmele",
+      "date_label": "circa 1998",
+      "year": 1998,
+      "date_precision": "approximate",
+      "attribution_or_context": "Jesús Mariñas",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_047_START===",
+        "end_marker": "===CASE_CUL_047_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 52
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_048",
+      "domain": "CUL",
+      "case_number": 48,
+      "reference": "Cuando un socialista dice cómo crear empleo, es como si Paris Hilton dijera cómo fundar conventos",
+      "date_label": "2010",
+      "year": 2010,
+      "date_precision": "year",
+      "attribution_or_context": "Esperanza Aguirre",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_048_START===",
+        "end_marker": "===CASE_CUL_048_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 53
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_049",
+      "domain": "CUL",
+      "case_number": 49,
+      "reference": "Me juego los calzoncillos a que Johan Cruyff no ficha por el Levante",
+      "date_label": "1981",
+      "year": 1981,
+      "date_precision": "year",
+      "attribution_or_context": "Helenio Herrera",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_049_START===",
+        "end_marker": "===CASE_CUL_049_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 54
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_CUL_050",
+      "domain": "CUL",
+      "case_number": 50,
+      "reference": "¡Hasta luego, Lucas!",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Chiquito de la Calzada",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_CUL_raw.txt",
+        "start_marker": "===CASE_CUL_050_START===",
+        "end_marker": "===CASE_CUL_050_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_CUL_metadata.txt",
+        "metadata_line": 55
+      },
+      "historical_verification": "not_independently_verified"
+    }
+  ]
+}

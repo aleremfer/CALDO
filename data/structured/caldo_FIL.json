@@ -1,0 +1,1207 @@
+{
+  "dataset": "CALDO",
+  "domain": "FIL",
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "CASE_FIL_001",
+      "domain": "FIL",
+      "case_number": 1,
+      "reference": "El verdugo",
+      "date_label": "1963",
+      "year": 1963,
+      "date_precision": "year",
+      "attribution_or_context": "Luis García Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_001_START===",
+        "end_marker": "===CASE_FIL_001_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 6
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_002",
+      "domain": "FIL",
+      "case_number": 2,
+      "reference": "Ópera prima",
+      "date_label": "1980",
+      "year": 1980,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Trueba",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_002_START===",
+        "end_marker": "===CASE_FIL_002_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 7
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_003",
+      "domain": "FIL",
+      "case_number": 3,
+      "reference": "París-Tombuctú",
+      "date_label": "1999",
+      "year": 1999,
+      "date_precision": "year",
+      "attribution_or_context": "Luis García Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_003_START===",
+        "end_marker": "===CASE_FIL_003_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 8
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_004",
+      "domain": "FIL",
+      "case_number": 4,
+      "reference": "Airbag",
+      "date_label": "1997",
+      "year": 1997,
+      "date_precision": "year",
+      "attribution_or_context": "Juanma Bajo Ulloa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_004_START===",
+        "end_marker": "===CASE_FIL_004_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 9
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_005",
+      "domain": "FIL",
+      "case_number": 5,
+      "reference": "Yo hice a Roque III",
+      "date_label": "1980",
+      "year": 1980,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Ozores",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_005_START===",
+        "end_marker": "===CASE_FIL_005_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 10
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_006",
+      "domain": "FIL",
+      "case_number": 6,
+      "reference": "El desencanto",
+      "date_label": "1976",
+      "year": 1976,
+      "date_precision": "year",
+      "attribution_or_context": "Jaime Chávarri",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_006_START===",
+        "end_marker": "===CASE_FIL_006_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 11
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_007",
+      "domain": "FIL",
+      "case_number": 7,
+      "reference": "La vaquilla",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Luis García Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_007_START===",
+        "end_marker": "===CASE_FIL_007_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 12
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_008",
+      "domain": "FIL",
+      "case_number": 8,
+      "reference": "Amanece, que no es poco",
+      "date_label": "1989",
+      "year": 1989,
+      "date_precision": "year",
+      "attribution_or_context": "José Luis Cuerda",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_008_START===",
+        "end_marker": "===CASE_FIL_008_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 13
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_009",
+      "domain": "FIL",
+      "case_number": 9,
+      "reference": "Los chicos del preu",
+      "date_label": "1967",
+      "year": 1967,
+      "date_precision": "year",
+      "attribution_or_context": "Pedro Lazaga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_009_START===",
+        "end_marker": "===CASE_FIL_009_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 14
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_010",
+      "domain": "FIL",
+      "case_number": 10,
+      "reference": "Patrimonio nacional",
+      "date_label": "1981",
+      "year": 1981,
+      "date_precision": "year",
+      "attribution_or_context": "Luis García Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_010_START===",
+        "end_marker": "===CASE_FIL_010_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 15
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_011",
+      "domain": "FIL",
+      "case_number": 11,
+      "reference": "Cosas que nunca te dije",
+      "date_label": "1996",
+      "year": 1996,
+      "date_precision": "year",
+      "attribution_or_context": "Isabel Coixet",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_011_START===",
+        "end_marker": "===CASE_FIL_011_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 16
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_012",
+      "domain": "FIL",
+      "case_number": 12,
+      "reference": "Los otros",
+      "date_label": "2001",
+      "year": 2001,
+      "date_precision": "year",
+      "attribution_or_context": "Alejandro Amenábar",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_012_START===",
+        "end_marker": "===CASE_FIL_012_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 17
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_013",
+      "domain": "FIL",
+      "case_number": 13,
+      "reference": "No somos de piedra",
+      "date_label": "1968",
+      "year": 1968,
+      "date_precision": "year",
+      "attribution_or_context": "Manuel Summers",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_013_START===",
+        "end_marker": "===CASE_FIL_013_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 18
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_014",
+      "domain": "FIL",
+      "case_number": 14,
+      "reference": "Muerte de un ciclista",
+      "date_label": "1955",
+      "year": 1955,
+      "date_precision": "year",
+      "attribution_or_context": "Juan Antonio Bardem",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_014_START===",
+        "end_marker": "===CASE_FIL_014_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 19
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_015",
+      "domain": "FIL",
+      "case_number": 15,
+      "reference": "Beltenebros",
+      "date_label": "1991",
+      "year": 1991,
+      "date_precision": "year",
+      "attribution_or_context": "Pilar Miró",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_015_START===",
+        "end_marker": "===CASE_FIL_015_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 20
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_016",
+      "domain": "FIL",
+      "case_number": 16,
+      "reference": "Después de tantos años",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Ricardo Franco",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_016_START===",
+        "end_marker": "===CASE_FIL_016_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 21
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_017",
+      "domain": "FIL",
+      "case_number": 17,
+      "reference": "Lo imposible",
+      "date_label": "2012",
+      "year": 2012,
+      "date_precision": "year",
+      "attribution_or_context": "J. A. Bayona",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_017_START===",
+        "end_marker": "===CASE_FIL_017_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 22
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_018",
+      "domain": "FIL",
+      "case_number": 18,
+      "reference": "Arrebato",
+      "date_label": "1980",
+      "year": 1980,
+      "date_precision": "year",
+      "attribution_or_context": "Iván Zulueta",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_018_START===",
+        "end_marker": "===CASE_FIL_018_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 23
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_019",
+      "domain": "FIL",
+      "case_number": 19,
+      "reference": "Entre tinieblas",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Pedro Almodóvar",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_019_START===",
+        "end_marker": "===CASE_FIL_019_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 24
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_020",
+      "domain": "FIL",
+      "case_number": 20,
+      "reference": "Atraco a las tres",
+      "date_label": "1962",
+      "year": 1962,
+      "date_precision": "year",
+      "attribution_or_context": "José María Forqué",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_020_START===",
+        "end_marker": "===CASE_FIL_020_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 25
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_021",
+      "domain": "FIL",
+      "case_number": 21,
+      "reference": "La niña de tus ojos",
+      "date_label": "1998",
+      "year": 1998,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Trueba",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_021_START===",
+        "end_marker": "===CASE_FIL_021_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 26
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_022",
+      "domain": "FIL",
+      "case_number": 22,
+      "reference": "Pagafantas",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "Borja Cobeaga",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_022_START===",
+        "end_marker": "===CASE_FIL_022_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 27
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_023",
+      "domain": "FIL",
+      "case_number": 23,
+      "reference": "Hola, ¿estás sola?",
+      "date_label": "1995",
+      "year": 1995,
+      "date_precision": "year",
+      "attribution_or_context": "Icíar Bollaín",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_023_START===",
+        "end_marker": "===CASE_FIL_023_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 28
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_024",
+      "domain": "FIL",
+      "case_number": 24,
+      "reference": "Los subdesarrollados",
+      "date_label": "1968",
+      "year": 1968,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Merino",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_024_START===",
+        "end_marker": "===CASE_FIL_024_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 29
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_025",
+      "domain": "FIL",
+      "case_number": 25,
+      "reference": "Spanish Movie",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "Javier Ruiz Caldera",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_025_START===",
+        "end_marker": "===CASE_FIL_025_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 30
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_026",
+      "domain": "FIL",
+      "case_number": 26,
+      "reference": "El espíritu de la colmena",
+      "date_label": "1973",
+      "year": 1973,
+      "date_precision": "year",
+      "attribution_or_context": "Víctor Erice",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_026_START===",
+        "end_marker": "===CASE_FIL_026_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 31
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_027",
+      "domain": "FIL",
+      "case_number": 27,
+      "reference": "¿Quién puede matar a un niño?",
+      "date_label": "1976",
+      "year": 1976,
+      "date_precision": "year",
+      "attribution_or_context": "Narciso Ibáñez Serrador",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_027_START===",
+        "end_marker": "===CASE_FIL_027_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 32
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_028",
+      "domain": "FIL",
+      "case_number": 28,
+      "reference": "Historias del Kronen",
+      "date_label": "1995",
+      "year": 1995,
+      "date_precision": "year",
+      "attribution_or_context": "Montxo Armendáriz",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_028_START===",
+        "end_marker": "===CASE_FIL_028_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 33
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_029",
+      "domain": "FIL",
+      "case_number": 29,
+      "reference": "Los bingueros",
+      "date_label": "1979",
+      "year": 1979,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Ozores",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_029_START===",
+        "end_marker": "===CASE_FIL_029_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 34
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_030",
+      "domain": "FIL",
+      "case_number": 30,
+      "reference": "El Crack 2",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "José Luis Garci",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_030_START===",
+        "end_marker": "===CASE_FIL_030_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 35
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_031",
+      "domain": "FIL",
+      "case_number": 31,
+      "reference": "Incautos",
+      "date_label": "2004",
+      "year": 2004,
+      "date_precision": "year",
+      "attribution_or_context": "Miguel Bardem",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_031_START===",
+        "end_marker": "===CASE_FIL_031_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 36
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_032",
+      "domain": "FIL",
+      "case_number": 32,
+      "reference": "Los amantes del círculo polar",
+      "date_label": "1998",
+      "year": 1998,
+      "date_precision": "year",
+      "attribution_or_context": "Julio Medem",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_032_START===",
+        "end_marker": "===CASE_FIL_032_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 37
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_033",
+      "domain": "FIL",
+      "case_number": 33,
+      "reference": "El laberinto del fauno",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Guillermo del Toro",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_033_START===",
+        "end_marker": "===CASE_FIL_033_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 38
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_034",
+      "domain": "FIL",
+      "case_number": 34,
+      "reference": "La gran familia",
+      "date_label": "1962",
+      "year": 1962,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Palacios",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_034_START===",
+        "end_marker": "===CASE_FIL_034_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 39
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_035",
+      "domain": "FIL",
+      "case_number": 35,
+      "reference": "Mujeres al borde de un ataque de nervios",
+      "date_label": "1988",
+      "year": 1988,
+      "date_precision": "year",
+      "attribution_or_context": "Pedro Almodóvar",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_035_START===",
+        "end_marker": "===CASE_FIL_035_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 40
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_036",
+      "domain": "FIL",
+      "case_number": 36,
+      "reference": "Los santos inocentes",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Mario Camus",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_036_START===",
+        "end_marker": "===CASE_FIL_036_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 41
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_037",
+      "domain": "FIL",
+      "case_number": 37,
+      "reference": "Torrente: El brazo tonto de la ley",
+      "date_label": "1998",
+      "year": 1998,
+      "date_precision": "year",
+      "attribution_or_context": "Santiago Segura",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_037_START===",
+        "end_marker": "===CASE_FIL_037_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 42
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_038",
+      "domain": "FIL",
+      "case_number": 38,
+      "reference": "La bola negra",
+      "date_label": "2026",
+      "year": 2026,
+      "date_precision": "year",
+      "attribution_or_context": "Javier Calvo y Javier Ambrossi",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_038_START===",
+        "end_marker": "===CASE_FIL_038_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 43
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_039",
+      "domain": "FIL",
+      "case_number": 39,
+      "reference": "También la lluvia",
+      "date_label": "2010",
+      "year": 2010,
+      "date_precision": "year",
+      "attribution_or_context": "Icíar Bollaín",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_039_START===",
+        "end_marker": "===CASE_FIL_039_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 44
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_040",
+      "domain": "FIL",
+      "case_number": 40,
+      "reference": "Operación Cabaretera",
+      "date_label": "1967",
+      "year": 1967,
+      "date_precision": "year",
+      "attribution_or_context": "Mariano Ozores",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_040_START===",
+        "end_marker": "===CASE_FIL_040_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 45
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_041",
+      "domain": "FIL",
+      "case_number": 41,
+      "reference": "Belle Époque",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "Fernando Trueba",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_041_START===",
+        "end_marker": "===CASE_FIL_041_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 46
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_042",
+      "domain": "FIL",
+      "case_number": 42,
+      "reference": "Remando al viento",
+      "date_label": "1988",
+      "year": 1988,
+      "date_precision": "year",
+      "attribution_or_context": "Gonzalo Suárez",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_042_START===",
+        "end_marker": "===CASE_FIL_042_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 47
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_043",
+      "domain": "FIL",
+      "case_number": 43,
+      "reference": "Azuloscurocasinegro",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Daniel Sánchez Arévalo",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_043_START===",
+        "end_marker": "===CASE_FIL_043_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 48
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_044",
+      "domain": "FIL",
+      "case_number": 44,
+      "reference": "Los renglones torcidos de Dios",
+      "date_label": "2022",
+      "year": 2022,
+      "date_precision": "year",
+      "attribution_or_context": "Oriol Paulo",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_044_START===",
+        "end_marker": "===CASE_FIL_044_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 49
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_045",
+      "domain": "FIL",
+      "case_number": 45,
+      "reference": "La ciudad no es para mí",
+      "date_label": "1966",
+      "year": 1966,
+      "date_precision": "year",
+      "attribution_or_context": "Pedro Lazaga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_045_START===",
+        "end_marker": "===CASE_FIL_045_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 50
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_046",
+      "domain": "FIL",
+      "case_number": 46,
+      "reference": "Todos a la cárcel",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Luis García Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_046_START===",
+        "end_marker": "===CASE_FIL_046_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 51
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_047",
+      "domain": "FIL",
+      "case_number": 47,
+      "reference": "Siete mesas de billar francés",
+      "date_label": "2007",
+      "year": 2007,
+      "date_precision": "year",
+      "attribution_or_context": "Gracia Querejeta",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_047_START===",
+        "end_marker": "===CASE_FIL_047_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 52
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_048",
+      "domain": "FIL",
+      "case_number": 48,
+      "reference": "La caza",
+      "date_label": "1966",
+      "year": 1966,
+      "date_precision": "year",
+      "attribution_or_context": "Carlos Saura",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_048_START===",
+        "end_marker": "===CASE_FIL_048_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 53
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_049",
+      "domain": "FIL",
+      "case_number": 49,
+      "reference": "No controles",
+      "date_label": "2010",
+      "year": 2010,
+      "date_precision": "year",
+      "attribution_or_context": "Borja Cobeaga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_049_START===",
+        "end_marker": "===CASE_FIL_049_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 54
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_FIL_050",
+      "domain": "FIL",
+      "case_number": 50,
+      "reference": "Bracula: Condemor II",
+      "date_label": "1997",
+      "year": 1997,
+      "date_precision": "year",
+      "attribution_or_context": "Álvaro Sáenz de Heredia",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_FIL_raw.txt",
+        "start_marker": "===CASE_FIL_050_START===",
+        "end_marker": "===CASE_FIL_050_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_FIL_metadata.txt",
+        "metadata_line": 55
+      },
+      "historical_verification": "not_independently_verified"
+    }
+  ]
+}

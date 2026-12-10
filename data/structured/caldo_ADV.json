@@ -1,0 +1,1207 @@
+{
+  "dataset": "CALDO",
+  "domain": "ADV",
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "CASE_ADV_001",
+      "domain": "ADV",
+      "case_number": 1,
+      "reference": "Habla, Pueblo, Habla",
+      "date_label": "1976",
+      "year": 1976,
+      "date_precision": "year",
+      "attribution_or_context": "Canción del grupo Vino Tinto utilizada en la campaña del referéndum para la reforma política; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_001_START===",
+        "end_marker": "===CASE_ADV_001_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 6
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_002",
+      "domain": "ADV",
+      "case_number": 2,
+      "reference": "Amigo Mío Solo Tú Encuentras Leña",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de cerveza Amstel (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_002_START===",
+        "end_marker": "===CASE_ADV_002_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 7
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_003",
+      "domain": "ADV",
+      "case_number": 3,
+      "reference": "Si bebes... no conduzcas",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de la DGT con Stevie Wonder; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_003_START===",
+        "end_marker": "===CASE_ADV_003_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 8
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_004",
+      "domain": "ADV",
+      "case_number": 4,
+      "reference": "Todos contra el fuego",
+      "date_label": "1990",
+      "year": 1990,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de prevención de incendios forestales; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_004_START===",
+        "end_marker": "===CASE_ADV_004_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 9
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_005",
+      "domain": "ADV",
+      "case_number": 5,
+      "reference": "¿A que se lo digo a mi primo?",
+      "date_label": "años 90",
+      "year": null,
+      "date_precision": "decade",
+      "attribution_or_context": "Anuncio de Zumosol (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_005_START===",
+        "end_marker": "===CASE_ADV_005_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 10
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_006",
+      "domain": "ADV",
+      "case_number": 6,
+      "reference": "¡Guerra a la vulgaridad!",
+      "date_label": "1975",
+      "year": 1975,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Licor 43 / Pilé 43 (licor con hielo picado servido en vaso alto; TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_006_START===",
+        "end_marker": "===CASE_ADV_006_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 11
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_007",
+      "domain": "ADV",
+      "case_number": 7,
+      "reference": "Tenemos chica nueva en la oficina",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Farala (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_007_START===",
+        "end_marker": "===CASE_ADV_007_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 12
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_008",
+      "domain": "ADV",
+      "case_number": 8,
+      "reference": "Aceptamos barco como animal acuático",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Scatergories (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_008_START===",
+        "end_marker": "===CASE_ADV_008_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 13
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_009",
+      "domain": "ADV",
+      "case_number": 9,
+      "reference": "Tengo gambas, tengo chopitos, tengo croquetas, tengo jamón",
+      "date_label": "2003",
+      "year": 2003,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del sorteo extraordinario de verano de la ONCE (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_009_START===",
+        "end_marker": "===CASE_ADV_009_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 14
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_010",
+      "domain": "ADV",
+      "case_number": 10,
+      "reference": "Pues va a ser que no",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Digital+ (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_010_START===",
+        "end_marker": "===CASE_ADV_010_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 15
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_011",
+      "domain": "ADV",
+      "case_number": 11,
+      "reference": "Vuelve a casa por Navidad",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de El Almendro (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_011_START===",
+        "end_marker": "===CASE_ADV_011_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 16
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_012",
+      "domain": "ADV",
+      "case_number": 12,
+      "reference": "Busque, compare y si encuentre algo mejor, cómprelo",
+      "date_label": "1987",
+      "year": 1987,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de Camp; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_012_START===",
+        "end_marker": "===CASE_ADV_012_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 17
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_013",
+      "domain": "ADV",
+      "case_number": 13,
+      "reference": "Bienvenido a la república independiente de tu casa",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de IKEA; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_013_START===",
+        "end_marker": "===CASE_ADV_013_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 18
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_014",
+      "domain": "ADV",
+      "case_number": 14,
+      "reference": "Todo un futuro juntos",
+      "date_label": "2013",
+      "year": 2013,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Bankia (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_014_START===",
+        "end_marker": "===CASE_ADV_014_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 19
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_015",
+      "domain": "ADV",
+      "case_number": 15,
+      "reference": "Pleno sabor de rubio americano",
+      "date_label": "desde 1975",
+      "year": null,
+      "date_precision": "since",
+      "attribution_or_context": "Lema de Fortuna, utilizado principalmente en prensa hasta los años 2000",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_015_START===",
+        "end_marker": "===CASE_ADV_015_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 20
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_016",
+      "domain": "ADV",
+      "case_number": 16,
+      "reference": "Le gustará el doble porque es doble caldo",
+      "date_label": "1966",
+      "year": 1966,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Starlux en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_016_START===",
+        "end_marker": "===CASE_ADV_016_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 21
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_017",
+      "domain": "ADV",
+      "case_number": 17,
+      "reference": "Con poco me lo monto",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Fanta (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_017_START===",
+        "end_marker": "===CASE_ADV_017_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 22
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_018",
+      "domain": "ADV",
+      "case_number": 18,
+      "reference": "El caramelo que peta",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Peta Zetas en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_018_START===",
+        "end_marker": "===CASE_ADV_018_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 23
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_019",
+      "domain": "ADV",
+      "case_number": 19,
+      "reference": "Esto es arcaico y antieconómico",
+      "date_label": "1970",
+      "year": 1970,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de créditos agrícolas del Banco de Bilbao en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_019_START===",
+        "end_marker": "===CASE_ADV_019_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 24
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_020",
+      "domain": "ADV",
+      "case_number": 20,
+      "reference": "¿Y el Madrid qué? Otra vez campeón de Europa, ¿no?",
+      "date_label": "1995",
+      "year": 1995,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Mitsubishi Montero (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_020_START===",
+        "end_marker": "===CASE_ADV_020_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 25
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_021",
+      "domain": "ADV",
+      "case_number": 21,
+      "reference": "El nunca lo haría",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de la Fundación Purina contra el abandono de animales; TV, radio y prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_021_START===",
+        "end_marker": "===CASE_ADV_021_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 26
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_022",
+      "domain": "ADV",
+      "case_number": 22,
+      "reference": "Vuelve el Original",
+      "date_label": "2012",
+      "year": 2012,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Donuts (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_022_START===",
+        "end_marker": "===CASE_ADV_022_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 27
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_023",
+      "domain": "ADV",
+      "case_number": 23,
+      "reference": "Fabricando calidad de vida desde 1969",
+      "date_label": "2009",
+      "year": 2009,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del Grupo Leche Pascual (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_023_START===",
+        "end_marker": "===CASE_ADV_023_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 28
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_024",
+      "domain": "ADV",
+      "case_number": 24,
+      "reference": "Programados para ser números 1. La calidad como lema",
+      "date_label": "1990",
+      "year": 1990,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de ERBE Software en la revista Micromanía (mayo)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_024_START===",
+        "end_marker": "===CASE_ADV_024_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 29
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_025",
+      "domain": "ADV",
+      "case_number": 25,
+      "reference": "La arruga es bella",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Adolfo Domínguez en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_025_START===",
+        "end_marker": "===CASE_ADV_025_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 30
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_026",
+      "domain": "ADV",
+      "case_number": 26,
+      "reference": "La igualdad por encima del sexo",
+      "date_label": "1977",
+      "year": 1977,
+      "date_precision": "year",
+      "attribution_or_context": "Propaganda electoral de Alianza Popular en el diario El Alcázar",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_026_START===",
+        "end_marker": "===CASE_ADV_026_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 31
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_027",
+      "domain": "ADV",
+      "case_number": 27,
+      "reference": "Bienvenidos, cerveceros inquietos",
+      "date_label": "2019",
+      "year": 2019,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de San Miguel (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_027_START===",
+        "end_marker": "===CASE_ADV_027_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 32
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_028",
+      "domain": "ADV",
+      "case_number": 28,
+      "reference": "Ya no basta con estar bueno, hay que saber montárselo",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Bimbocao (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_028_START===",
+        "end_marker": "===CASE_ADV_028_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 33
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_029",
+      "domain": "ADV",
+      "case_number": 29,
+      "reference": "No es magia, son tus impuestos",
+      "date_label": "2023",
+      "year": 2023,
+      "date_precision": "year",
+      "attribution_or_context": "Campaña de la Agencia Tributaria; TV, radio, prensa e Internet",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_029_START===",
+        "end_marker": "===CASE_ADV_029_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 34
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_030",
+      "domain": "ADV",
+      "case_number": 30,
+      "reference": "Páguese un crucero sin embargarse en gastos",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del Banco de Bilbao en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_030_START===",
+        "end_marker": "===CASE_ADV_030_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 35
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_031",
+      "domain": "ADV",
+      "case_number": 31,
+      "reference": "Colada más limpia y más blanca",
+      "date_label": "1963",
+      "year": 1963,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del jabón DUCA en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_031_START===",
+        "end_marker": "===CASE_ADV_031_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 36
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_032",
+      "domain": "ADV",
+      "case_number": 32,
+      "reference": "No es fácil llevar una familia, pero alimentarla de forma saludable si lo es",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Tulipán (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_032_START===",
+        "end_marker": "===CASE_ADV_032_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 37
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_033",
+      "domain": "ADV",
+      "case_number": 33,
+      "reference": "Por el cambio",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Lema electoral del PSOE; prensa, radio y televisión",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_033_START===",
+        "end_marker": "===CASE_ADV_033_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 38
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_034",
+      "domain": "ADV",
+      "case_number": 34,
+      "reference": "Sin límites, sin compromisos",
+      "date_label": "2012",
+      "year": 2012,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Amena (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_034_START===",
+        "end_marker": "===CASE_ADV_034_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 39
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_035",
+      "domain": "ADV",
+      "case_number": 35,
+      "reference": "La radio es Coperacion",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de COPE Radio Popular (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_035_START===",
+        "end_marker": "===CASE_ADV_035_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 40
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_036",
+      "domain": "ADV",
+      "case_number": 36,
+      "reference": "Sol de Andalucía embotellado",
+      "date_label": "1971",
+      "year": 1971,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Tío Pepe en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_036_START===",
+        "end_marker": "===CASE_ADV_036_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 41
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_037",
+      "domain": "ADV",
+      "case_number": 37,
+      "reference": "El mejor amigo del hombro",
+      "date_label": "1989",
+      "year": 1989,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del vídeo portátil SABA en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_037_START===",
+        "end_marker": "===CASE_ADV_037_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 42
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_038",
+      "domain": "ADV",
+      "case_number": 38,
+      "reference": "La pana gana",
+      "date_label": "1978",
+      "year": 1978,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de El Corte Inglés en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_038_START===",
+        "end_marker": "===CASE_ADV_038_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 43
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_039",
+      "domain": "ADV",
+      "case_number": 39,
+      "reference": "Luz de la memoria. Cuando le acomete la incertidumbre",
+      "date_label": "1953",
+      "year": 1953,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Fosglutén en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_039_START===",
+        "end_marker": "===CASE_ADV_039_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 44
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_040",
+      "domain": "ADV",
+      "case_number": 40,
+      "reference": "Ponlo a prueba",
+      "date_label": "2006",
+      "year": 2006,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Ajax Professional Double Power (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_040_START===",
+        "end_marker": "===CASE_ADV_040_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 45
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_041",
+      "domain": "ADV",
+      "case_number": 41,
+      "reference": "Rendimiento sobre la marcha",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de ordenador portátil IBM en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_041_START===",
+        "end_marker": "===CASE_ADV_041_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 46
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_042",
+      "domain": "ADV",
+      "case_number": 42,
+      "reference": "Sabor de aquí",
+      "date_label": "2013",
+      "year": 2013,
+      "date_precision": "year",
+      "attribution_or_context": "Calendario de Pastelerías La Madrileña (Salamanca)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_042_START===",
+        "end_marker": "===CASE_ADV_042_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 47
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_043",
+      "domain": "ADV",
+      "case_number": 43,
+      "reference": "El antidoloroso y estimulante para la gente de nuestro tiempo",
+      "date_label": "1969",
+      "year": 1969,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Cafiaspirina en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_043_START===",
+        "end_marker": "===CASE_ADV_043_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 48
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_044",
+      "domain": "ADV",
+      "case_number": 44,
+      "reference": "El próximo 1 de octubre va a ocurrir algo que traerá cola",
+      "date_label": "1987",
+      "year": 1987,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de El Cuponazo de la ONCE (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_044_START===",
+        "end_marker": "===CASE_ADV_044_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 49
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_045",
+      "domain": "ADV",
+      "case_number": 45,
+      "reference": "Que si, que si, que el secreto está en la Y",
+      "date_label": "1970",
+      "year": 1970,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de mayonesa Ybarra",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_045_START===",
+        "end_marker": "===CASE_ADV_045_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 50
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_046",
+      "domain": "ADV",
+      "case_number": 46,
+      "reference": "El deseo original",
+      "date_label": "1999",
+      "year": 1999,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del Volvo C70 en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_046_START===",
+        "end_marker": "===CASE_ADV_046_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 51
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_047",
+      "domain": "ADV",
+      "case_number": 47,
+      "reference": "Obsequie felicidad varonil",
+      "date_label": "1965",
+      "year": 1965,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del estuche Varón Dandy en prensa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_047_START===",
+        "end_marker": "===CASE_ADV_047_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 52
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_048",
+      "domain": "ADV",
+      "case_number": 48,
+      "reference": "Cómprate una isla",
+      "date_label": "1987",
+      "year": 1987,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Schweppes Cariba (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_048_START===",
+        "end_marker": "===CASE_ADV_048_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 53
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_049",
+      "domain": "ADV",
+      "case_number": 49,
+      "reference": "Las manchas brillan por su ausencia",
+      "date_label": "1978",
+      "year": 1978,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio del lavavajillas Pril (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_049_START===",
+        "end_marker": "===CASE_ADV_049_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 54
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_ADV_050",
+      "domain": "ADV",
+      "case_number": 50,
+      "reference": "Hola soy Edu, feliz navidad",
+      "date_label": "1997",
+      "year": 1997,
+      "date_precision": "year",
+      "attribution_or_context": "Anuncio de Airtel (TV)",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_ADV_raw.txt",
+        "start_marker": "===CASE_ADV_050_START===",
+        "end_marker": "===CASE_ADV_050_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_ADV_metadata.txt",
+        "metadata_line": 55
+      },
+      "historical_verification": "not_independently_verified"
+    }
+  ]
+}

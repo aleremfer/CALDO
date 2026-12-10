@@ -1,0 +1,1207 @@
+{
+  "dataset": "CALDO",
+  "domain": "MUS",
+  "case_count": 50,
+  "cases": [
+    {
+      "case_id": "CASE_MUS_001",
+      "domain": "MUS",
+      "case_number": 1,
+      "reference": "Aserejé",
+      "date_label": "2002",
+      "year": 2002,
+      "date_precision": "year",
+      "attribution_or_context": "Las Ketchup",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_001_START===",
+        "end_marker": "===CASE_MUS_001_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 6
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_002",
+      "domain": "MUS",
+      "case_number": 2,
+      "reference": "Yo quiero bailar",
+      "date_label": "2001",
+      "year": 2001,
+      "date_precision": "year",
+      "attribution_or_context": "Sonia y Selena",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": true
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_002_START===",
+        "end_marker": "===CASE_MUS_002_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 7
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_003",
+      "domain": "MUS",
+      "case_number": 3,
+      "reference": "El piloto",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Ilegales",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_003_START===",
+        "end_marker": "===CASE_MUS_003_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 8
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_004",
+      "domain": "MUS",
+      "case_number": 4,
+      "reference": "Malos tiempos para la lírica",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Golpes Bajos",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_004_START===",
+        "end_marker": "===CASE_MUS_004_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 9
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_005",
+      "domain": "MUS",
+      "case_number": 5,
+      "reference": "Por amor al comercio",
+      "date_label": "1987",
+      "year": 1987,
+      "date_precision": "year",
+      "attribution_or_context": "Esclarecidos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_005_START===",
+        "end_marker": "===CASE_MUS_005_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 10
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_006",
+      "domain": "MUS",
+      "case_number": 6,
+      "reference": "Susurrando",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Peor Imposible",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_006_START===",
+        "end_marker": "===CASE_MUS_006_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 11
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_007",
+      "domain": "MUS",
+      "case_number": 7,
+      "reference": "Programa en espiral",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Aviador Dro",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_007_START===",
+        "end_marker": "===CASE_MUS_007_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 12
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_008",
+      "domain": "MUS",
+      "case_number": 8,
+      "reference": "El Ángel Exterminador",
+      "date_label": "1990",
+      "year": 1990,
+      "date_precision": "year",
+      "attribution_or_context": "Carlos Berlanga",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_008_START===",
+        "end_marker": "===CASE_MUS_008_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 13
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_009",
+      "domain": "MUS",
+      "case_number": 9,
+      "reference": "Negro y amarillo",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "La Mode",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_009_START===",
+        "end_marker": "===CASE_MUS_009_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 14
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_010",
+      "domain": "MUS",
+      "case_number": 10,
+      "reference": "Por el interés te quiero Andrés",
+      "date_label": "1989",
+      "year": 1989,
+      "date_precision": "year",
+      "attribution_or_context": "Los Nikis",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_010_START===",
+        "end_marker": "===CASE_MUS_010_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 15
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_011",
+      "domain": "MUS",
+      "case_number": 11,
+      "reference": "Los pies fríos",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Esclarecidos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_011_START===",
+        "end_marker": "===CASE_MUS_011_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 16
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_012",
+      "domain": "MUS",
+      "case_number": 12,
+      "reference": "Desidia",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Objetivo Birmania",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_012_START===",
+        "end_marker": "===CASE_MUS_012_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 17
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_013",
+      "domain": "MUS",
+      "case_number": 13,
+      "reference": "Vacaciones Infernales",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Alaska y Dinarama",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": true
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_013_START===",
+        "end_marker": "===CASE_MUS_013_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 18
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_014",
+      "domain": "MUS",
+      "case_number": 14,
+      "reference": "¿Quién me ha robado el mes de abril?",
+      "date_label": "1988",
+      "year": 1988,
+      "date_precision": "year",
+      "attribution_or_context": "Joaquín Sabina",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_014_START===",
+        "end_marker": "===CASE_MUS_014_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 19
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_015",
+      "domain": "MUS",
+      "case_number": 15,
+      "reference": "Al calor del amor en un bar",
+      "date_label": "1986",
+      "year": 1986,
+      "date_precision": "year",
+      "attribution_or_context": "Gabinete Caligari",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_015_START===",
+        "end_marker": "===CASE_MUS_015_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 20
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_016",
+      "domain": "MUS",
+      "case_number": 16,
+      "reference": "Los amigos de mis amigas son mis amigos",
+      "date_label": "1989",
+      "year": 1989,
+      "date_precision": "year",
+      "attribution_or_context": "Objetivo Birmania",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_016_START===",
+        "end_marker": "===CASE_MUS_016_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 21
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_017",
+      "domain": "MUS",
+      "case_number": 17,
+      "reference": "Las tardes del Ritz",
+      "date_label": "1958, versión de Lilián de Celis",
+      "year": 1958,
+      "date_precision": "year_with_note",
+      "attribution_or_context": "Lilián de Celis",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_017_START===",
+        "end_marker": "===CASE_MUS_017_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 22
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_018",
+      "domain": "MUS",
+      "case_number": 18,
+      "reference": "Mi agüita amarilla",
+      "date_label": "1986",
+      "year": 1986,
+      "date_precision": "year",
+      "attribution_or_context": "Toreros Muertos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": true
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_018_START===",
+        "end_marker": "===CASE_MUS_018_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 23
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_019",
+      "domain": "MUS",
+      "case_number": 19,
+      "reference": "Como un burro amarrado a la puerta del baile",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "El último de la fila",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_019_START===",
+        "end_marker": "===CASE_MUS_019_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 24
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_020",
+      "domain": "MUS",
+      "case_number": 20,
+      "reference": "Voy en un coche",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "Christina y Los Subterráneos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_020_START===",
+        "end_marker": "===CASE_MUS_020_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 25
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_021",
+      "domain": "MUS",
+      "case_number": 21,
+      "reference": "Chica de ayer",
+      "date_label": "1980",
+      "year": 1980,
+      "date_precision": "year",
+      "attribution_or_context": "Nacha Pop",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_021_START===",
+        "end_marker": "===CASE_MUS_021_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 26
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_022",
+      "domain": "MUS",
+      "case_number": 22,
+      "reference": "Para tí",
+      "date_label": "1979/1980",
+      "year": null,
+      "date_precision": "alternatives",
+      "attribution_or_context": "Paraíso",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_022_START===",
+        "end_marker": "===CASE_MUS_022_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 27
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_023",
+      "domain": "MUS",
+      "case_number": 23,
+      "reference": "La piña conseguida",
+      "date_label": "2003",
+      "year": 2003,
+      "date_precision": "year",
+      "attribution_or_context": "Sr. Chinarro",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_023_START===",
+        "end_marker": "===CASE_MUS_023_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 28
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_024",
+      "domain": "MUS",
+      "case_number": 24,
+      "reference": "Cuerdas de acero",
+      "date_label": "1985",
+      "year": 1985,
+      "date_precision": "year",
+      "attribution_or_context": "Barón Rojo",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_024_START===",
+        "end_marker": "===CASE_MUS_024_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 29
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_025",
+      "domain": "MUS",
+      "case_number": 25,
+      "reference": "No te olvides la toalla cuando vayas a la playa",
+      "date_label": "1986",
+      "year": 1986,
+      "date_precision": "year",
+      "attribution_or_context": "Puturrú de Fua",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_025_START===",
+        "end_marker": "===CASE_MUS_025_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 30
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_026",
+      "domain": "MUS",
+      "case_number": 26,
+      "reference": "Adrenalina",
+      "date_label": "1983",
+      "year": 1983,
+      "date_precision": "year",
+      "attribution_or_context": "Olé Olé",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_026_START===",
+        "end_marker": "===CASE_MUS_026_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 31
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_027",
+      "domain": "MUS",
+      "case_number": 27,
+      "reference": "Carlos baila",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Family",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_027_START===",
+        "end_marker": "===CASE_MUS_027_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 32
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_028",
+      "domain": "MUS",
+      "case_number": 28,
+      "reference": "El baúl de los recuerdos",
+      "date_label": "1969",
+      "year": 1969,
+      "date_precision": "year",
+      "attribution_or_context": "Karina",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_028_START===",
+        "end_marker": "===CASE_MUS_028_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 33
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_029",
+      "domain": "MUS",
+      "case_number": 29,
+      "reference": "La estatua del jardín botánico",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Radio Futura",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_029_START===",
+        "end_marker": "===CASE_MUS_029_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 34
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_030",
+      "domain": "MUS",
+      "case_number": 30,
+      "reference": "Selector de Frecuencias",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Aviador Dro",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_030_START===",
+        "end_marker": "===CASE_MUS_030_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 35
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_031",
+      "domain": "MUS",
+      "case_number": 31,
+      "reference": "Fiesta de los maniquíes",
+      "date_label": "1984",
+      "year": 1984,
+      "date_precision": "year",
+      "attribution_or_context": "Golpes Bajos",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_031_START===",
+        "end_marker": "===CASE_MUS_031_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 36
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_032",
+      "domain": "MUS",
+      "case_number": 32,
+      "reference": "Mermelada con helado de limón",
+      "date_label": "1993",
+      "year": 1993,
+      "date_precision": "year",
+      "attribution_or_context": "Los sencillos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_032_START===",
+        "end_marker": "===CASE_MUS_032_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 37
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_033",
+      "domain": "MUS",
+      "case_number": 33,
+      "reference": "La casa de la bomba",
+      "date_label": "1986",
+      "year": 1986,
+      "date_precision": "year",
+      "attribution_or_context": "Brighton 64",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_033_START===",
+        "end_marker": "===CASE_MUS_033_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 38
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_034",
+      "domain": "MUS",
+      "case_number": 34,
+      "reference": "Koko",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "21 japonesas",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_034_START===",
+        "end_marker": "===CASE_MUS_034_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 39
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_035",
+      "domain": "MUS",
+      "case_number": 35,
+      "reference": "Nos cambiaron por pistolas",
+      "date_label": "1994",
+      "year": 1994,
+      "date_precision": "year",
+      "attribution_or_context": "713avo amor",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_035_START===",
+        "end_marker": "===CASE_MUS_035_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 40
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_036",
+      "domain": "MUS",
+      "case_number": 36,
+      "reference": "Un agujero en mi corazón",
+      "date_label": "1992",
+      "year": 1992,
+      "date_precision": "year",
+      "attribution_or_context": "El desvän del macho",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_036_START===",
+        "end_marker": "===CASE_MUS_036_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 41
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_037",
+      "domain": "MUS",
+      "case_number": 37,
+      "reference": "Cangrejos en la cocina",
+      "date_label": "1981",
+      "year": 1981,
+      "date_precision": "year",
+      "attribution_or_context": "Línea Vienesa",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_037_START===",
+        "end_marker": "===CASE_MUS_037_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 42
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_038",
+      "domain": "MUS",
+      "case_number": 38,
+      "reference": "Hablamos de nosotros",
+      "date_label": "1981",
+      "year": 1981,
+      "date_precision": "year",
+      "attribution_or_context": "Oviformia SCI",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_038_START===",
+        "end_marker": "===CASE_MUS_038_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 43
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_039",
+      "domain": "MUS",
+      "case_number": 39,
+      "reference": "Moscú está helado",
+      "date_label": "1980",
+      "year": 1980,
+      "date_precision": "year",
+      "attribution_or_context": "Esplendor Geométrico",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_039_START===",
+        "end_marker": "===CASE_MUS_039_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 44
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_040",
+      "domain": "MUS",
+      "case_number": 40,
+      "reference": "Autosuficiencia",
+      "date_label": "1982",
+      "year": 1982,
+      "date_precision": "year",
+      "attribution_or_context": "Parálisis Permanente",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_040_START===",
+        "end_marker": "===CASE_MUS_040_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 45
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_041",
+      "domain": "MUS",
+      "case_number": 41,
+      "reference": "El Sendero Luminoso (me persigue sin reposo)",
+      "date_label": "1987",
+      "year": 1987,
+      "date_precision": "year",
+      "attribution_or_context": "Un pingüino en mi ascensor",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_041_START===",
+        "end_marker": "===CASE_MUS_041_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 46
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_042",
+      "domain": "MUS",
+      "case_number": 42,
+      "reference": "Las niñas de La Salle",
+      "date_label": "2004",
+      "year": 2004,
+      "date_precision": "year",
+      "attribution_or_context": "Mojinos Escozíos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": true
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_042_START===",
+        "end_marker": "===CASE_MUS_042_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 47
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_043",
+      "domain": "MUS",
+      "case_number": 43,
+      "reference": "Espaldas mojadas",
+      "date_label": "1990",
+      "year": 1990,
+      "date_precision": "year",
+      "attribution_or_context": "Tam Tam Go!",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_043_START===",
+        "end_marker": "===CASE_MUS_043_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 48
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_044",
+      "domain": "MUS",
+      "case_number": 44,
+      "reference": "Camarera de mi amor",
+      "date_label": "1961",
+      "year": 1961,
+      "date_precision": "year",
+      "attribution_or_context": "Antonio Machín",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_044_START===",
+        "end_marker": "===CASE_MUS_044_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 49
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_045",
+      "domain": "MUS",
+      "case_number": 45,
+      "reference": "La chica del 17",
+      "date_label": "1971, versión de Olga Ramos",
+      "year": 1971,
+      "date_precision": "year_with_note",
+      "attribution_or_context": "Olga Ramos",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_045_START===",
+        "end_marker": "===CASE_MUS_045_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 50
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_046",
+      "domain": "MUS",
+      "case_number": 46,
+      "reference": "Adiós Papá",
+      "date_label": "1988",
+      "year": 1988,
+      "date_precision": "year",
+      "attribution_or_context": "Los Ronaldos",
+      "annotations": {
+        "initial_recognition_marked_correct": true,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_046_START===",
+        "end_marker": "===CASE_MUS_046_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 51
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_047",
+      "domain": "MUS",
+      "case_number": 47,
+      "reference": "La lista de la compra",
+      "date_label": "2001",
+      "year": 2001,
+      "date_precision": "year",
+      "attribution_or_context": "La Cabra Mecánica",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_047_START===",
+        "end_marker": "===CASE_MUS_047_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 52
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_048",
+      "domain": "MUS",
+      "case_number": 48,
+      "reference": "Maldito duende",
+      "date_label": "1991",
+      "year": 1991,
+      "date_precision": "year",
+      "attribution_or_context": "Héroes del silencio",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_048_START===",
+        "end_marker": "===CASE_MUS_048_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 53
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_049",
+      "domain": "MUS",
+      "case_number": 49,
+      "reference": "Este Gacho Se Ha Pasao",
+      "date_label": "1975",
+      "year": 1975,
+      "date_precision": "year",
+      "attribution_or_context": "Los Mozos Del Gay-Pobre",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_049_START===",
+        "end_marker": "===CASE_MUS_049_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 54
+      },
+      "historical_verification": "not_independently_verified"
+    },
+    {
+      "case_id": "CASE_MUS_050",
+      "domain": "MUS",
+      "case_number": 50,
+      "reference": "Romina y Albano",
+      "date_label": "2000",
+      "year": 2000,
+      "date_precision": "year",
+      "attribution_or_context": "José Cano",
+      "annotations": {
+        "initial_recognition_marked_correct": false,
+        "provisional_serious_error": false
+      },
+      "transcript": {
+        "path": "data/raw/caldo_MUS_raw.txt",
+        "start_marker": "===CASE_MUS_050_START===",
+        "end_marker": "===CASE_MUS_050_END==="
+      },
+      "provenance": {
+        "metadata_path": "metadata/caldo_MUS_metadata.txt",
+        "metadata_line": 55
+      },
+      "historical_verification": "not_independently_verified"
+    }
+  ]
+}
