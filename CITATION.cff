@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use CALDO in your research, please cite this dataset."
+type: dataset
+
+title: "CALDO — Cultural Anchor Loss Domain Observatory"
+
+authors:
+  - family-names: "Remeseiro Fernández"
+    given-names: "Alejandro"
+
+abstract: >-
+  An exploratory research corpus of 200 documented cases
+  from Spanish popular culture, examining cultural reference
+  recognition, misattribution, and hallucination in large
+  language models. The dataset covers advertising, cinema,
+  music, and cultural moments, and includes original
+  conversation records, structured JSON data, metadata,
+  and automated validation tools.
+
+keywords:
+  - cultural anchor loss
+  - cultural grounding
+  - large language models
+  - hallucination
+  - natural language processing
+  - Spanish popular culture
+  - cultural memory
+  - language model evaluation
+
+license: CC-BY-4.0
+
+repository-code: "https://github.com/aleremfer/CALDO"
+url: "https://github.com/aleremfer/CALDO"
