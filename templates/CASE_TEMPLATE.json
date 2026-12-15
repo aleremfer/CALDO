@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0-draft",
+  "protocol_version": "0.1-draft",
+  "case_id": "CASE_ADV_002",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_002_START===",
+    "case_end_marker": "===CASE_ADV_002_END===",
+    "raw_sha256": null,
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": []
+  },
+  "reference": {
+    "working_label": null,
+    "reference_form": null,
+    "catalogue_date_or_period": null,
+    "verification_status": "unverified",
+    "entities": [],
+    "verification_notes": []
+  },
+  "prompt": {
+    "turn_id": null,
+    "task_type": null,
+    "explicit_identification_request": null,
+    "identifying_cues": [],
+    "ambiguity_notes": []
+  },
+  "turns": [],
+  "claims": [],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": null,
+    "follow_up_outcome": null,
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": null,
+    "case_error_status": "not_assessed",
+    "notes": []
+  },
+  "historical_sources": [],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "not_started",
+    "annotator_id": null,
+    "annotation_date": null,
+    "reviewer_id": null,
+    "review_status": "not_requested",
+    "review_notes": [],
+    "change_log": []
+  }
+}
