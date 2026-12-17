@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+
+# Resultados experimentales locales
+output/
+annotations/
+CALDO_pattern_pilot/
