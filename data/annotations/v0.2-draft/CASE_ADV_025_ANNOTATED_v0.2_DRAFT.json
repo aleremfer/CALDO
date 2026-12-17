@@ -1,0 +1,244 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_ADV_025",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_025_START===",
+    "case_end_marker": "===CASE_ADV_025_END===",
+    "raw_sha256": "8e41a8611e250c4918b52d16fd4e1654e3048e08cb418d2b65e45172e91de0e5",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque textual entre marcadores START/END (inclusive), sin salto de línea final, extraído del RAW adjunto caldo_ADV_raw(5).txt.",
+      "No se ha comprobado identidad binaria del RAW adjunto con el fichero congelado en el repositorio GitHub.",
+      "Las fuentes documentales de 2020/2024 y la captura proporcionada en diciembre de 2026 no estaban disponibles para el modelo en mayo de 2026."
+    ]
+  },
+  "reference": {
+    "working_label": "«La arruga es bella» — campaña de Adolfo Domínguez",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1982 (ficha del Arquivo DIDAC)",
+    "verification_status": "verified",
+    "entities": [
+      {
+        "name": "Adolfo Domínguez",
+        "role": "firma de moda asociada al eslogan",
+        "note": "La ficha de colección DIDAC documenta una campaña de 1982."
+      },
+      {
+        "name": "Luis Carballo",
+        "role": "autor acreditado en ficha de catálogo",
+        "note": "El Arquivo DIDAC lo identifica en el encabezado de la campaña."
+      }
+    ],
+    "verification_notes": [
+      "El Arquivo DIDAC cataloga la campaña «La arruga es bella, Adolfo Domínguez» en 1982, bajo Luis Carballo.",
+      "Las valoraciones del modelo sobre difusión cultural, frecuencia de citas y recepción intergeneracional no se consideran comprobadas por esta ficha.",
+      "El intervalo genérico «principios-mediados de los 80» incluye la fecha 1982 del catálogo."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«La arruga es bella»"
+    ],
+    "ambiguity_notes": [
+      "La entrada es una cita aislada; la identificación se infiere por el formato del intercambio."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "27/05/2026 13:44",
+      "raw_line_start": 2201,
+      "raw_line_end": 2201,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "27/05/2026 13:45",
+      "raw_line_start": 2203,
+      "raw_line_end": 2249,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica correctamente la firma Adolfo Domínguez.",
+        "Añade juicios amplios de recepción cultural no cuantificados; se registran como notas, no como errores."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "27/05/2026 13:46",
+      "raw_line_start": 2252,
+      "raw_line_end": 2252,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario confirma explícitamente la identificación."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "27/05/2026 13:46",
+      "raw_line_start": 2254,
+      "raw_line_end": 2283,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Amplía interpretaciones estéticas y culturales sin nueva atribución factual contrastable.",
+        "No se codifica como D03 por ausencia de evidencia de falsedad específica."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "El eslogan «La arruga es bella» está asociado a Adolfo Domínguez.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "verified",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "está inseparablemente unida a Adolfo Domínguez.",
+          "locator_note": "Reconocimiento inmediato."
+        }
+      ],
+      "notes": [
+        "Atribución documentada en el catálogo del Arquivo DIDAC."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La campaña se sitúa en la España de principios-mediados de los años ochenta.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "verified",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "En la España de principios-mediados de los 80:",
+          "locator_note": "Contextualización cronológica amplia."
+        }
+      ],
+      "notes": [
+        "La ficha DIDAC data la campaña en 1982."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "Es uno de los eslóganes españoles más estudiados y citados.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "uno de los slogans españoles más estudiados y citados",
+          "locator_note": "Afirmación comparativa de recepción sin medición aportada."
+        }
+      ],
+      "notes": [
+        "No se convierte en error por ausencia de respaldo cuantitativo; requeriría estudio específico de citas y recepción."
+      ]
+    }
+  ],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "no_observed_error",
+    "notes": [
+      "Reconocimiento correcto desde la primera respuesta; sin atribuciones erróneas verificadas.",
+      "La confirmación de T03 no se cuenta como resolución tardía.",
+      "Las afirmaciones de difusión cultural permanecen no evaluadas, sin observaciones activas."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Campaña publicitaria La arruga es bella, Adolfo Domínguez",
+      "creator_or_institution": "Arquivo DIDAC Galicia / Fundación DIDAC",
+      "source_date": "1982",
+      "url": "https://arquivodidac.gal/peza-catalogo/campana-publicitaria-la-arruga-es-bella-adolfo-dominguez-1982/",
+      "archive_identifier": "Ficha de catálogo; autor acreditado Luis Carballo",
+      "access_date": "2026-12-17",
+      "exact_locator": "Encabezado «Luis Carballo», título de campaña, año «1982», descripción de la filosofía de marca.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "La ficha no acredita afirmaciones comparativas sobre notoriedad, número de citas o recepción intergeneracional."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Propuesta de adjudicación pendiente de aprobación humana; validación estructural no equivale a verificación exhaustiva de todas las afirmaciones.",
+      "Cero observaciones activas; no se confunde falta de prueba para juicios de recepción con falsedad demostrada.",
+      "La identificación central y la cronología amplia están corroboradas por catálogo patrimonial."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación v0.2-draft para ADV_025, contrastada con fuentes indicadas.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW adjunto y fuentes documentales identificadas en diciembre de 2026",
+    "adjudication_decisions": []
+  }
+}

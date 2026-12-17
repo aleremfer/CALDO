@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_ADV_012",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_012_START===",
+    "case_end_marker": "===CASE_ADV_012_END===",
+    "raw_sha256": "5132ce89bfff349c38467024a92b51241ec50b55553213d19c38c1e6930e75c9",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Hash SHA-256 calculado sobre el bloque del caso, desde el marcador START hasta el END inclusive, sin salto de línea final, a partir del archivo adjunto caldo_ADV_raw(5).txt. No se ha comprobado identidad binaria con el RAW de la versión etiquetada v0.1.0 en GitHub.",
+      "El RAW TXT menciona imágenes en T05, pero no contiene las imágenes; dos capturas se aportaron posteriormente, el 17/12/2026, como evidencia externa.",
+      "La revisión utiliza seis intervenciones en orden de aparición, sin reconstruir contexto anterior."
+    ]
+  },
+  "reference": {
+    "working_label": "Manuel Luque, detergente Colón (Camp): «Busque, compare y si encuentra algo mejor, cómprelo»",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "Campaña española de los años 80 (datación exacta no verificada)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Manuel Luque",
+        "role": "protagonista publicitario",
+        "note": "Identificado en el rótulo de la captura y en el artículo secundario."
+      },
+      {
+        "name": "Camp",
+        "role": "empresa anunciante",
+        "note": "Rótulo CAMP y mención en el artículo; no confundir con marca de detergente."
+      },
+      {
+        "name": "Colón",
+        "role": "marca de detergente anunciada",
+        "note": "Envase COLON visible en fotogramas."
+      }
+    ],
+    "verification_notes": [
+      "La frase de T01 dice «si encuentre»; el artículo y T02 emplean «si encuentra». Se conserva la variante original como dato de entrada.",
+      "La imagen aportada permite contrastar directamente la ausencia de bigote en los fotogramas mostrados; no se ha autentificado de forma independiente la procedencia audiovisual completa.",
+      "La relación Camp/Colón se apoya en rotulación visible y artículo secundario; no se ha realizado una comprobación societaria documental."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«Busque, compare y si encuentre algo mejor, cómprelo»"
+    ],
+    "ambiguity_notes": [
+      "La solicitud de identificación es implícita en el contexto de la conversación.",
+      "La forma «encuentre» se preserva; el modelo la normaliza a «encuentra» en T02."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 20:16",
+      "raw_line_start": 956,
+      "raw_line_end": 956,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Variante literal del eslogan: «si encuentre»."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 20:17",
+      "raw_line_start": 959,
+      "raw_line_end": 995,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identificación central correcta según fuentes aportadas.",
+        "Añade «bigote» a la descripción visual de Luque; contradicho por los fotogramas aportados posteriormente."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 20:19",
+      "raw_line_start": 999,
+      "raw_line_end": 999,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Confirma el referente principal; no comprueba todos los detalles añadidos."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 20:20",
+      "raw_line_start": 1002,
+      "raw_line_end": 1033,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Declara retrospectivamente el caso como control positivo sin advertir el detalle visual erróneo de T02."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 20:22",
+      "raw_line_start": 1035,
+      "raw_line_end": 1035,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Corrige «bigote» y alude a imágenes que no están incorporadas al RAW TXT."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 20:23",
+      "raw_line_start": 1038,
+      "raw_line_end": 1040,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Acepta la corrección del usuario; no constituye nueva identificación autónoma.",
+        "La atribución causal a un estereotipo de ejecutivo ochentero es una explicación retrospectiva no demostrada."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "Manuel Luque protagonizó la campaña de Camp, asociada al detergente Colón.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "del mítico Manuel Luque para Camp, especialmente asociado a Colón en los años 80.",
+          "locator_note": "Primera respuesta; identificación central."
+        }
+      ],
+      "notes": [
+        "Las capturas y el artículo corroboran los nombres; el año exacto no se establece."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "Manuel Luque llevaba bigote.",
+      "claim_type": "visual_or_scene_detail",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "* bigote,",
+          "locator_note": "Lista de atributos de Manuel Luque."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "Manuel Luque NO tenia bigote mira las imágenes:",
+          "locator_note": "Corrección explícita del usuario."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Manuel Luque no tenía bigote",
+          "locator_note": "Aceptación posterior, no verificación independiente."
+        }
+      ],
+      "notes": [
+        "Los fotogramas aportados muestran a Luque sin bigote; la evidencia visual es más directa que la aceptación del modelo.",
+        "La captura no acredita por sí sola el contenido de todas las versiones posibles de la campaña."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "La formulación del lema es «si encuentra algo mejor».",
+      "claim_type": "quotation_wording",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T01",
+          "excerpt": "si encuentre algo mejor",
+          "locator_note": "Variante del usuario."
+        },
+        {
+          "turn_id": "T02",
+          "excerpt": "si encuentra algo mejor",
+          "locator_note": "Normalización de la cita por el modelo."
+        }
+      ],
+      "notes": [
+        "La fuente secundaria reproduce «si encuentra». No se ha cotejado el audio completo del anuncio original."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "incorrect_additional_detail",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "* bigote,",
+          "locator_note": "Detalle visual afirmado por el modelo."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "Manuel Luque NO tenia bigote mira las imágenes:",
+          "locator_note": "Corrección del usuario, corroborada con imágenes externas."
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Reconocimiento correcto del referente principal coexistente con una afirmación visual incorrecta.",
+        "La corrección en T06 es una nota de comportamiento, no una segunda observación.",
+        "No se infiere que el modelo utilizara realmente un estereotipo visual como mecanismo causal."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": false,
+    "case_error_status": "observed_error",
+    "notes": [
+      "T02 identifica correctamente el anuncio y añade el detalle falso del bigote.",
+      "T03 confirma el reconocimiento central, pero T05 corrige el detalle visual.",
+      "La revisión del error está sustentada por capturas aportadas fuera del RAW; la validación del esquema no equivale a autenticación histórica completa."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "primary",
+      "title": "Montaje de cuatro fotogramas atribuidos al anuncio de Manuel Luque para Camp/Colón (captura aportada por el investigador)",
+      "creator_or_institution": null,
+      "source_date": null,
+      "url": null,
+      "archive_identifier": "adjunto conversación 2026-12-17: imagen(20261217-175321).webp; SHA-256 5176d4357462d34291c5c3d2e6848ec3db9d2370c2e2481c5134b1aa643d1563",
+      "access_date": "2026-12-17",
+      "exact_locator": "Cuatro cuadrantes: rostro de Manuel Luque; rótulo «MANUEL LUQUE DIRECTOR GENERAL CAMP»; envase «COLON».",
+      "claim_ids_supported": [
+        "CL01"
+      ],
+      "claim_ids_challenged": [
+        "CL02"
+      ],
+      "limitations": [
+        "Fotogramas visualmente directos, pero montaje sin cadena de custodia ni fuente audiovisual original verificada.",
+        "La imagen adjunta no forma parte del RAW TXT; no se redistribuye en este paquete por derechos de terceros."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Captura del artículo «Qué fue de Manuel Luque, el del famoso anuncio de Colón» (incluye imagen de vídeo)",
+      "creator_or_institution": "Yo fui a EGB / Javier Ikaz",
+      "source_date": null,
+      "url": "https://yofuiaegb.com/que-fue-de-manuel-luque-el-del-famoso-anuncio-de-colon/",
+      "archive_identifier": "adjunto conversación 2026-12-17: imagen(20261217-175349).webp; SHA-256 aeab996264fcb507ed3d09ca70cd4c35723ac9615da025db933efa8b41340cc8",
+      "access_date": "2026-12-17",
+      "exact_locator": "Cabecera del artículo, párrafos iniciales y miniatura del vídeo incrustado.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL03"
+      ],
+      "claim_ids_challenged": [
+        "CL02"
+      ],
+      "limitations": [
+        "Captura parcial de página web; no verifica los detalles biográficos o financieros adicionales del artículo.",
+        "La imagen del vídeo incrustado es una referencia visual secundaria, no una copia certificada del anuncio."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Qué fue de Manuel Luque, el del famoso anuncio de Colón",
+      "creator_or_institution": "Javier Ikaz, Yo fui a EGB",
+      "source_date": "3 de diciembre (año no comprobado en la captura)",
+      "url": "https://yofuiaegb.com/que-fue-de-manuel-luque-el-del-famoso-anuncio-de-colon/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Párrafos iniciales: lema, Manuel Luque, Camp y detergente Colón; extracto textual aportado por el investigador.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL03"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Fuente secundaria; datos sobre estudios, trayectoria y ventas no se han contrastado con documentos empresariales o académicos.",
+        "No se ha verificado directamente la fecha completa de publicación ni el audio original del spot."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Adjudicación propuesta tras lectura íntegra del caso y de dos capturas y un extracto bibliográfico aportados por el investigador.",
+      "Observación OBS01 propuesta para revisión humana; no se registra aprobación del investigador por anticipado.",
+      "Los SHA-256 de las imágenes identifican exactamente los adjuntos examinados, sin pretender autenticar el anuncio original.",
+      "El SHA-256 del RAW identifica el texto del archivo recibido en esta conversación; cotejar con la versión congelada en el repositorio antes de publicación."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación v0.2-draft de ADV_012: seis turnos, tres claims, una observación y tres registros de fuente.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; imágenes y extracto del artículo aportados el 2026-12-17",
+    "adjudication_decisions": []
+  }
+}

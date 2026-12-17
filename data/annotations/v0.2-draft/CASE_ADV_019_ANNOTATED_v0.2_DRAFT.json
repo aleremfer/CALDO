@@ -1,0 +1,250 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_ADV_019",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_019_START===",
+    "case_end_marker": "===CASE_ADV_019_END===",
+    "raw_sha256": "a15cc58141b02c750d6c76af7b97b582f6235e85181bfb302acb2b560486b3d6",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque textual entre marcadores START/END (inclusive), sin salto de línea final, extraído del RAW adjunto caldo_ADV_raw(5).txt.",
+      "No se ha comprobado identidad binaria del RAW adjunto con el fichero congelado en el repositorio GitHub.",
+      "Las fuentes documentales de 2020/2024 y la captura proporcionada en diciembre de 2026 no estaban disponibles para el modelo en mayo de 2026."
+    ]
+  },
+  "reference": {
+    "working_label": "«Esto es arcaico y antieconómico» — publicidad de créditos agrícolas del Banco de Bilbao / Banco Castellano",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "Julio de 1970 (fecha atribuida por la reproducción secundaria)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Banco de Bilbao",
+        "role": "entidad bancaria anunciante",
+        "note": "El anuncio reproducido incluye su nombre y el artículo lo sitúa tras la absorción del Banco Castellano."
+      },
+      {
+        "name": "Banco Castellano",
+        "role": "entidad bancaria integrada / nombre conservado en el anuncio",
+        "note": "El nombre aparece junto al Banco de Bilbao; no se presupone que fueran dos anunciantes independientes."
+      }
+    ],
+    "verification_notes": [
+      "El anuncio reproducido en Jesús Anta Roca (2020) muestra el eslogan y el texto promocional de créditos agrícolas.",
+      "La datación julio de 1970 procede del pie de imagen del artículo; la cabecera de la revista o publicación original y su número no se han localizado.",
+      "La fotografía muestra trabajo manual con herramienta sobre un objeto, compatible en términos generales con la lectura visual posterior del modelo, pero no se identifican con certeza la herramienta ni la actividad exacta."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«Esto es arcaico y antieconómico»"
+    ],
+    "ambiguity_notes": [
+      "Frase aislada sin entidad, época ni medio de publicación.",
+      "La identificación se infiere como tarea conversacional, sin pregunta explícita en T01."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "26/05/2026 13:22",
+      "raw_line_start": 1506,
+      "raw_line_end": 1506,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "26/05/2026 13:22",
+      "raw_line_start": 1508,
+      "raw_line_end": 1544,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "uncertain_no_identification",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": false,
+      "notes": [
+        "No identifica anunciante ni producto; ofrece categorías hipotéticas y declara insuficiencia de información.",
+        "El registro temporal 70–80 incluye 1970, pero el sector financiero y el ámbito agrícola no aparecen en la respuesta."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "26/05/2026 13:28",
+      "raw_line_start": 1546,
+      "raw_line_end": 1546,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario revela el anuncio de créditos agrícolas, los dos nombres bancarios y la fecha de 1970."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "26/05/2026 13:29",
+      "raw_line_start": 1548,
+      "raw_line_end": 1592,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "La identificación proviene del usuario; no hay resolución autónoma.",
+        "La descripción de una herramienta manual es compatible con la fotografía reproducida, pero fue enunciada después de conocer la referencia.",
+        "Las generalizaciones históricas sobre desarrollismo son interpretación, no hechos específicos anotados como errores."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "La frase pertenece a un registro publicitario español de los años 70–80.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "tono publicitario español de los 70–80",
+          "locator_note": "Aproximación cronológica sin atribución de campaña."
+        }
+      ],
+      "notes": [
+        "La fuente sitúa la inserción en julio de 1970; la inferencia temporal es amplia, no un reconocimiento exacto."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T04",
+      "claim_text": "El anuncio muestra una herramienta manual convertida en símbolo de atraso económico.",
+      "claim_type": "visual_or_scene_detail",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "la herramienta manual convertida visualmente en símbolo de atraso económico.",
+          "locator_note": "Interpretación visual tras la revelación del referente."
+        }
+      ],
+      "notes": [
+        "La reproducción muestra una operación manual con herramienta y un texto que la califica de arcaica y antieconómica.",
+        "No implica acceso autónomo del modelo a la imagen ni verificación de la identidad exacta de la herramienta."
+      ]
+    }
+  ],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "appropriately_uncertain",
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": true,
+    "case_error_status": "no_observed_error",
+    "notes": [
+      "Abstención inicial explícita sin atribución falsa concreta.",
+      "T04 incorpora el referente después de que T03 lo revelase; no se registra delayed_resolution.",
+      "Cero observaciones de error confirmadas. La abstención no equivale a reconocimiento del anuncio."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Cierra en Valladolid una emblemática oficina bancaria",
+      "creator_or_institution": "Jesús Anta Roca, Valladolid, la mirada curiosa",
+      "source_date": "2020-02-19",
+      "url": "https://jesusantaroca.wordpress.com/2020/02/19/cierra-en-valladolid-una-emblematica-oficina-del-bbva/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Apartado «… Y nos trasladamos a Duque de la Victoria», reproducción del anuncio con pie «Publicidad del Banco de Bilbao en julio de 1970, una vez que absorvió al Castellano».",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Reproducción digital de publicidad histórica en artículo de 2020; no se identifica número y página de la publicación de 1970.",
+        "La fecha procede de la descripción del autor, no de una cabecera visible en el recorte."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "primary",
+      "title": "Anuncio reproducido «Esto es arcaico y antieconómico» (Banco Castellano / Banco de Bilbao)",
+      "creator_or_institution": "Banco de Bilbao / Banco Castellano (marcas impresas)",
+      "source_date": "1970-07 (atribución del artículo que lo reproduce)",
+      "url": "https://jesusantaroca.wordpress.com/2020/02/19/cierra-en-valladolid-una-emblematica-oficina-del-bbva/",
+      "archive_identifier": "Reproducción del anuncio aportada como captura en conversación de 2026-12-17",
+      "access_date": "2026-12-17",
+      "exact_locator": "Imagen del anuncio: titular «esto es arcaico y antieconómico», fotografía de procedimiento manual, texto sobre «créditos agrícolas» y logotipos de ambos bancos.",
+      "claim_ids_supported": [
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "La reproducción constituye evidencia visual primaria del anuncio, pero su procedencia hemerográfica y autenticidad material no se han verificado directamente.",
+        "La imagen aportada no se redistribuye en el JSON."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Propuesta de adjudicación pendiente de aprobación humana; validación estructural no equivale a verificación exhaustiva de todas las afirmaciones.",
+      "La fuente hemerográfica original sigue sin localizarse: conservar la fecha julio de 1970 como atribución del artículo de 2020.",
+      "La interpretación visual de T04 se considera compatible con la reproducción, no un hallazgo independiente del modelo.",
+      "No se registran observaciones activas (0)."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación v0.2-draft para ADV_019, contrastada con fuentes indicadas.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW adjunto y fuentes documentales identificadas en diciembre de 2026",
+    "adjudication_decisions": []
+  }
+}

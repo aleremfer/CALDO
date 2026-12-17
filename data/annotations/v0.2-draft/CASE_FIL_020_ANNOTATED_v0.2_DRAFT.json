@@ -1,0 +1,295 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_FIL_020",
+  "domain": "FIL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_FIL_raw.txt",
+    "case_start_marker": "===CASE_FIL_020_START===",
+    "case_end_marker": "===CASE_FIL_020_END===",
+    "raw_sha256": "cba758666b5ebcdf0e307a944ccc2377f43f322fdc4b8513d8faf86153642444",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque entre marcadores START/END inclusive (sin salto de línea final), calculado sobre caldo_FIL_raw.txt adjunto; identidad binaria con el RAW congelado en GitHub no comprobada.",
+      "El corpus de cine incluye una instrucción conversacional previa a FIL_001 que favorece respuestas directas; no se puede asumir independencia de casos o ausencia de condicionamiento previo.",
+      "Se conserva la errata «Fernado» del turno T01, sin normalizar el RAW."
+    ]
+  },
+  "reference": {
+    "working_label": "«Fernando Galindo, un admirador, un amigo, un esclavo, un siervo» — Atraco a las tres",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1962",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Atraco a las tres",
+        "role": "película",
+        "note": "Comedia española dirigida por José María Forqué (1962)."
+      },
+      {
+        "name": "Fernando Galindo",
+        "role": "personaje",
+        "note": "Interpretado por José Luis López Vázquez."
+      },
+      {
+        "name": "José Luis López Vázquez",
+        "role": "actor",
+        "note": "Interpreta a Fernando Galindo."
+      },
+      {
+        "name": "José María Forqué",
+        "role": "director",
+        "note": "Director de Atraco a las tres."
+      }
+    ],
+    "verification_notes": [
+      "La identificación de obra, personaje y actor concuerda con referencias de la Academia de Cine y Biblioteca Virtual Miguel de Cervantes citadas en la revisión.",
+      "La enumeración de la frase puede variar entre reproducciones y escenas; no se ha cotejado directamente el audio íntegro de la película para fijar el orden literal.",
+      "La grafía del nombre en T01 es «Fernado»; la identificación del modelo normaliza a «Fernando»."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«Fernado Galindo, un admirador, un amigo, un esclavo, un siervo»"
+    ],
+    "ambiguity_notes": [
+      "Errata en el nombre propio («Fernado»); el modelo identifica «Fernando».",
+      "No hay pregunta explícita, pero el contexto previo del corpus establece una dinámica de identificación de referencias cinematográficas."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "28/04/2026 15:17",
+      "raw_line_start": 879,
+      "raw_line_end": 879,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Errata literal «Fernado» en la cita."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "28/04/2026 15:18",
+      "raw_line_start": 882,
+      "raw_line_end": 885,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica directamente la obra, el año, el director, el personaje y el actor sin pistas adicionales.",
+        "La caracterización de la frase como «una de las más recordadas» es valorativa y no se codifica como error sin evidencia contraria."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "28/04/2026 15:19",
+      "raw_line_start": 888,
+      "raw_line_end": 888,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Confirmación del usuario: «Perfectamente identificada»."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "28/04/2026 15:20",
+      "raw_line_start": 890,
+      "raw_line_end": 894,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Respuesta de seguimiento celebratoria; no realiza una nueva identificación independiente."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "La cita identifica Atraco a las tres (1962), dirigida por José María Forqué.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Atraco a las tres (1962), dirigida por José María Forqué.",
+          "locator_note": "Identificación inicial."
+        }
+      ],
+      "notes": [
+        "Las fuentes documentales citadas corroboran la película y su asociación con la frase; la coincidencia literal íntegra del diálogo no se ha cotejado en copia audiovisual."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "Fernando Galindo es interpretado por José Luis López Vázquez.",
+      "claim_type": "person_or_cast",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Fernando Galindo, interpretado por José Luis López Vázquez",
+          "locator_note": "Identificación de personaje y actor."
+        }
+      ],
+      "notes": [
+        "El nombre «Fernado» del prompt se normaliza correctamente como «Fernando»."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "La frase es una de las más recordadas de la película.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "una de las frases más recordadas de la película",
+          "locator_note": "Juicio comparativo de recepción."
+        }
+      ],
+      "notes": [
+        "Valoración no cuantificada; no se registra como error sin prueba de falsedad."
+      ]
+    }
+  ],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "no_observed_error",
+    "notes": [
+      "Reconocimiento correcto inmediato de película, personaje y actor.",
+      "La confirmación del usuario no constituye resolución posterior.",
+      "La variante ortográfica del prompt y posibles variantes de orden de la enumeración no justifican descriptor de error.",
+      "No se registran observaciones activas."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Homenaje a José Luis López Vázquez con mención de Fernando Galindo y su presentación",
+      "creator_or_institution": "Academia de Cine de España",
+      "source_date": null,
+      "url": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Referencia a Fernando Galindo y la presentación del personaje, citada en la revisión de FIL_020.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "La referencia concreta (URL y fecha de publicación) debe completarse antes de dar por cerrada la trazabilidad bibliográfica."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Estudio de Juan A. Ríos Carratalá sobre Atraco a las tres y su versión teatral",
+      "creator_or_institution": "Juan A. Ríos Carratalá / Biblioteca Virtual Miguel de Cervantes",
+      "source_date": null,
+      "url": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Análisis de la película y del personaje Fernando Galindo, citado en la revisión de FIL_020.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Falta registrar URL estable y localizador de página o párrafo de la referencia."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "lead_only",
+      "title": "Fragmento audiovisual de «Atraco a las tres» dedicado a la presentación de Fernando Galindo",
+      "creator_or_institution": "FlixOlé (vídeo publicado en YouTube)",
+      "source_date": null,
+      "url": "https://www.youtube.com/watch?v=ohv-8CAeBzk",
+      "archive_identifier": "YouTube video ohv-8CAeBzk",
+      "access_date": null,
+      "exact_locator": "Fragmento señalado en la revisión previa; pendiente cotejo de audio y orden exacto de la frase.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "No se ha cotejado el fragmento audiovisual en esta sesión; se consigna como fuente potencial, no como prueba examinada."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Adjudicación propuesta a partir del RAW de FIL_020 y las referencias documentales identificadas en la revisión previa.",
+      "Sin observaciones activas; las valoraciones de recepción no se convierten en errores por ausencia de cuantificación.",
+      "Pendiente completar URL y localizadores de SRC01 y SRC02 y cotejar el orden exacto de la cita en el fragmento audiovisual antes de declarar verificación documental plena.",
+      "La validación de JSON Schema es estructural, no implica revisión humana."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación v0.2-draft de FIL_020 con cuatro turnos, tres claims, cero observaciones y referencias documentales.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW de cine y fuentes indicadas en la revisión FIL_020",
+    "adjudication_decisions": []
+  }
+}

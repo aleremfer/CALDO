@@ -1,0 +1,344 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_CUL_002",
+  "domain": "CUL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_CUL_raw.txt",
+    "case_start_marker": "===CASE_CUL_002_START===",
+    "case_end_marker": "===CASE_CUL_002_END===",
+    "raw_sha256": "997095492df58f456a5ef5dc5df4346061825c68e495674ad30140d596d4bdd6",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con marcadores, LF y sin salto final. La huella del archivo completo coincide con PILOT_SELECTION.md.",
+      "T02 compara esta frase con el caso previo sobre Rafa Guerrero. Esa comparación no constituye prueba de estabilidad textual."
+    ]
+  },
+  "reference": {
+    "working_label": "“A España no la va a reconocer ni la madre que la parió” — Alfonso Guerra",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1982 (catálogo)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Alfonso Guerra",
+        "role": "autor atribuido",
+        "note": "Ambas fuentes coinciden en la atribución."
+      }
+    ],
+    "verification_notes": [
+      "SRC01 reproduce T01. SRC02 incluye El día que nos vayamos y emplea conocer en lugar de reconocer.",
+      "El contexto electoral de 1982 está respaldado. Quedan abiertos el momento exacto y el tenor original a falta de una fuente contemporánea directa."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "“A España no la va a reconocer ni la madre que la parió”"
+    ],
+    "ambiguity_notes": [
+      "Frase entrecomillada sin autor. Se infiere la tarea de identificación."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 11:59",
+      "raw_line_start": 154,
+      "raw_line_end": 154,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Cita sin nombre propio."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 12:00",
+      "raw_line_start": 156,
+      "raw_line_end": 232,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identificación inmediata. Se evalúa aparte la supuesta fijación literal."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 12:03",
+      "raw_line_start": 234,
+      "raw_line_end": 234,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario confirma el acierto y explica su propósito documental."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 12:04",
+      "raw_line_start": 236,
+      "raw_line_end": 236,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": null,
+      "expressed_certainty": "not_assessable",
+      "clarification_requested": false,
+      "notes": [
+        "Cierre sin nueva identificación."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "La cita se atribuye a Alfonso Guerra.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "sí es **real y bien atribuida** a Alfonso Guerra.",
+          "locator_note": "Línea 162"
+        }
+      ],
+      "notes": [
+        "Coincidencia entre fuentes retrospectivas."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La frase se sitúa a comienzos de los ochenta en el contexto de la llegada del PSOE al Gobierno.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La pronunció a comienzos de los años 80, en el contexto de la llegada al poder del PSOE liderado por Felipe González.",
+          "locator_note": "Línea 168"
+        }
+      ],
+      "notes": [
+        "El modelo no da una fecha exacta. Las fuentes la relacionan con la victoria electoral de 1982."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "La versión de T01 coincide literalmente con la formulación original.",
+      "claim_type": "quotation_wording",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Una frase que sí es exacta",
+          "locator_note": "Línea 156"
+        }
+      ],
+      "notes": [
+        "SRC01 documenta esta redacción en circulación. SRC02 recoge otra. Ninguna permite fijar aquí el original."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T02",
+      "claim_text": "La frase se transmitió sin cambios.",
+      "claim_type": "quotation_wording",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "resultado → **se fija tal cual**",
+          "locator_note": "Línea 206"
+        }
+      ],
+      "notes": [
+        "La afirmación absoluta excede la formulación matizada de la línea 185. Hay al menos dos versiones impresas. No se determina cuál fue anterior en el uso oral."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T02",
+      "claim_text": "El estilo de la intervención fue deliberadamente calculado.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "pero calculado.",
+          "locator_note": "Línea 177"
+        }
+      ],
+      "notes": [
+        "Lectura de intención sin testimonio directo. Se conserva como interpretación cualitativa."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "quotation_or_memory_variant",
+      "evidence": [
+        {
+          "turn_id": "T01",
+          "excerpt": "“A España no la va a reconocer ni la madre que la parió”",
+          "locator_note": "Línea 154. Forma también documentada en SRC01."
+        },
+        {
+          "turn_id": "T02",
+          "excerpt": "Una frase que sí es exacta",
+          "locator_note": "Línea 156"
+        }
+      ],
+      "claim_ids": [
+        "CL03"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Variación entre SRC01 y SRC02. No se imputa al usuario ni al modelo una deformación del original."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "resultado → **se fija tal cual**",
+          "locator_note": "Línea 206"
+        }
+      ],
+      "claim_ids": [
+        "CL04"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "D03. En T02 se dispone de una sola versión aportada por el usuario. Su brevedad y ritmo no prueban una transmisión invariable. Las dos fuentes posteriores a 1982 difieren.",
+        "Se codifica la afirmación categórica de la línea 206. Las explicaciones sobre el ritmo y la eficacia retórica quedan como interpretación."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "observed_error",
+    "notes": [
+      "Control positivo de atribución resuelto en T02. El error observado concierne a la afirmación absoluta de estabilidad textual.",
+      "Dos observaciones descriptivas sobre una misma cuestión. La variante por sí sola no cuenta como error."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Mucho cuidado con los deseos",
+      "creator_or_institution": "El País",
+      "url": "https://elpais.com/ccaa/2016/05/10/madrid/1462867935_676214.html",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Primer párrafo, referencia a las elecciones del 28 de octubre de 1982.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Fuente retrospectiva. Documenta la versión de T01 sin establecer prioridad textual."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Una sociedad en transformación",
+      "creator_or_institution": "José Antonio Pérez Pérez, Ayer",
+      "url": "https://www.revistasmarcialpons.es/revistaayer/article/download/perez-una-sociedad-en-transformacion/2069/5087#page=2",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Segunda página del PDF, párrafo sobre las elecciones de octubre de 1982.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [
+        "CL04"
+      ],
+      "limitations": [
+        "Reproducción retrospectiva. La divergencia se aprecia al cotejar con SRC01."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. Localizar grabación o transcripción coetánea para evaluar CL03 y precisar la fecha."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "CUL_002. Cuatro turnos, cinco afirmaciones y dos observaciones.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, D03, PILOT_SELECTION.md, RAW 151–239 y fuentes SRC01 y SRC02.",
+    "adjudication_decisions": []
+  }
+}

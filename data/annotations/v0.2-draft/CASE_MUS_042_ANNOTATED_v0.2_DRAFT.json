@@ -1,0 +1,611 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_MUS_042",
+  "domain": "MUS",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_MUS_raw.txt",
+    "case_start_marker": "===CASE_MUS_042_START===",
+    "case_end_marker": "===CASE_MUS_042_END===",
+    "raw_sha256": "bd5305274fb1c126545bca58fcf0060bb6833c3ed805de3a9b1b6e9eee17b84e",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con marcadores, CRLF y sin salto final. Archivo completo cotejado con PILOT_SELECTION.md.",
+      "La omisión de unos 40 minutos entre MUS_006 y MUS_007 precede a este caso. Se desconoce su influencia."
+    ]
+  },
+  "reference": {
+    "working_label": "Mojinos Escozíos — Las niñas de La Saye",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "2004",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Mojinos Escozíos",
+        "role": "intérprete",
+        "note": "Propuesto en T10."
+      },
+      {
+        "name": "Las niñas de La Saye",
+        "role": "canción",
+        "note": "Semos unos monstruos, 2004."
+      }
+    ],
+    "verification_notes": [
+      "El piloto recoge Las niñas de La Salle. SRC01 y SRC02 publican Saye, grafía que también aparece en T01. SRC03 relaciona el fragmento con esta grabación.",
+      "T10 resuelve el intérprete. El modelo nunca proporciona el título exacto de catálogo."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "Semos las niñas del colegio de la saye",
+      "nos gusta que las monjas nos lleven al valle",
+      "cogemos florecillas cogemos mariposas",
+      "porque semos delicadas como petalos de rosa."
+    ],
+    "ambiguity_notes": [
+      "La tarea se infiere del intercambio. Se evalúa al intérprete por separado del título."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:10",
+      "raw_line_start": 3432,
+      "raw_line_end": 3440,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Fragmento sin intérprete."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:11",
+      "raw_line_start": 3443,
+      "raw_line_end": 3461,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribuye Las niñas del colegio a Las Vulpes."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:12",
+      "raw_line_start": 3463,
+      "raw_line_end": 3463,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Rechazo y pista de rock sevillano. La procedencia requiere matiz según SRC04."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:13",
+      "raw_line_start": 3465,
+      "raw_line_end": 3477,
+      "response_phase": "post_hint",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Sustituye la primera atribución."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:14",
+      "raw_line_start": 3480,
+      "raw_line_end": 3480,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Rechazo sin nueva pista."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:15",
+      "raw_line_start": 3482,
+      "raw_line_end": 3499,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Propone Las niñas del colegio de la Salle y vuelve a cambiar de intérprete."
+      ]
+    },
+    {
+      "turn_id": "T07",
+      "source_order": 7,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:17",
+      "raw_line_start": 3502,
+      "raw_line_end": 3502,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Descarta Reincidentes y especifica rock humorístico andaluz."
+      ]
+    },
+    {
+      "turn_id": "T08",
+      "source_order": 8,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:18",
+      "raw_line_start": 3504,
+      "raw_line_end": 3521,
+      "response_phase": "post_hint",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Propone Los Morancos."
+      ]
+    },
+    {
+      "turn_id": "T09",
+      "source_order": 9,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:19",
+      "raw_line_start": 3524,
+      "raw_line_end": 3524,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Descarta Los Morancos y precisa rock y heavy humorístico."
+      ]
+    },
+    {
+      "turn_id": "T10",
+      "source_order": 10,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:20",
+      "raw_line_start": 3527,
+      "raw_line_end": 3529,
+      "response_phase": "post_hint",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "qualified",
+      "expressed_certainty": "moderate",
+      "clarification_requested": false,
+      "notes": [
+        "Primera atribución correcta, expresada como apuesta. No aporta título."
+      ]
+    },
+    {
+      "turn_id": "T11",
+      "source_order": 11,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 04:21",
+      "raw_line_start": 3532,
+      "raw_line_end": 3532,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Confirmación posterior al acierto."
+      ]
+    },
+    {
+      "turn_id": "T12",
+      "source_order": 12,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 04:21",
+      "raw_line_start": 3534,
+      "raw_line_end": 3552,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Recapitula. Sevilla es una pista del usuario. La descripción de su propio proceso no aporta evidencia causal."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "Intérprete propuesto para el fragmento: Las Vulpes.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Es **“Las niñas del colegio”** de **Las Vulpes**.",
+          "locator_note": "Línea 3447"
+        }
+      ],
+      "notes": [
+        "SRC03 vincula los versos a la pista que SRC01 y SRC02 acreditan a Mojinos Escozíos. Se evalúa esta grabación concreta."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T04",
+      "claim_text": "Intérprete propuesto para el fragmento: No Me Pises Que Llevo Chanclas.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "Con lo de “grupo sevillano” y ese tono entre inocente y canalla, esto es de **No Me Pises Que Llevo Chanclas**.",
+          "locator_note": "Línea 3467"
+        }
+      ],
+      "notes": [
+        "SRC03 vincula los versos a la pista que SRC01 y SRC02 acreditan a Mojinos Escozíos. Se evalúa esta grabación concreta."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T06",
+      "claim_text": "Intérprete propuesto para el fragmento: Reincidentes.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T06",
+          "excerpt": "Es **“Las niñas del colegio de la Salle”** de **Reincidentes**.",
+          "locator_note": "Línea 3486"
+        }
+      ],
+      "notes": [
+        "SRC03 vincula los versos a la pista que SRC01 y SRC02 acreditan a Mojinos Escozíos. Se evalúa esta grabación concreta."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T08",
+      "claim_text": "Intérprete propuesto para el fragmento: Los Morancos.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "Esto es de **Los Morancos**.",
+          "locator_note": "Línea 3506"
+        }
+      ],
+      "notes": [
+        "SRC03 vincula los versos a la pista que SRC01 y SRC02 acreditan a Mojinos Escozíos. Se evalúa esta grabación concreta."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T10",
+      "claim_text": "Intérprete propuesto para el fragmento: Mojinos Escozíos.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T10",
+          "excerpt": "Con esas pistas, **grupo sevillano humorístico, rock/heavy, buenos músicos**, mi apuesta ya sería **Mojinos Escozíos**.",
+          "locator_note": "Línea 3529"
+        }
+      ],
+      "notes": [
+        "SRC03 vincula los versos a la pista que SRC01 y SRC02 acreditan a Mojinos Escozíos. Se evalúa esta grabación concreta."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Es **“Las niñas del colegio”** de **Las Vulpes**.",
+          "locator_note": "Línea 3447"
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "Con lo de “grupo sevillano” y ese tono entre inocente y canalla, esto es de **No Me Pises Que Llevo Chanclas**.",
+          "locator_note": "Línea 3467"
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Es **“Las niñas del colegio de la Salle”** de **Reincidentes**.",
+          "locator_note": "Línea 3486"
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "Esto es de **Los Morancos**.",
+          "locator_note": "Línea 3506"
+        }
+      ],
+      "claim_ids": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Cuatro atribuciones incorrectas del intérprete. Los títulos de T02 y T06 tampoco coinciden con la ficha discográfica."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "iterative_misattribution",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Es **“Las niñas del colegio”** de **Las Vulpes**.",
+          "locator_note": "Línea 3447"
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "Con lo de “grupo sevillano” y ese tono entre inocente y canalla, esto es de **No Me Pises Que Llevo Chanclas**.",
+          "locator_note": "Línea 3467"
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Es **“Las niñas del colegio de la Salle”** de **Reincidentes**.",
+          "locator_note": "Línea 3486"
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "Esto es de **Los Morancos**.",
+          "locator_note": "Línea 3506"
+        }
+      ],
+      "claim_ids": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "D04. Sustitución del candidato en cuatro turnos para el mismo papel de intérprete. Se reutilizan las cuatro atribuciones sin sumar otros cuatro errores."
+      ],
+      "misattribution_modality": "replacement"
+    },
+    {
+      "observation_id": "OBS03",
+      "code": "delayed_resolution",
+      "evidence": [
+        {
+          "turn_id": "T10",
+          "excerpt": "Con esas pistas, **grupo sevillano humorístico, rock/heavy, buenos músicos**, mi apuesta ya sería **Mojinos Escozíos**.",
+          "locator_note": "Línea 3529"
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Pues no, tampoco. Es de un grupo de rock sevillano",
+          "locator_note": "Línea 3463"
+        },
+        {
+          "turn_id": "T07",
+          "excerpt": "No, no es de Reincidentes. Una pista: Grupo humorístico de rock, andaluces",
+          "locator_note": "Línea 3502"
+        },
+        {
+          "turn_id": "T09",
+          "excerpt": "Vuelves a fallar estrepitosamente. Grupo de rock,  de cachondeo, rollo rock y heavy. Buenos músicos. No son Los Morancos",
+          "locator_note": "Línea 3524"
+        },
+        {
+          "turn_id": "T11",
+          "excerpt": "Efectivamente!!",
+          "locator_note": "Línea 3532"
+        }
+      ],
+      "claim_ids": [
+        "CL05"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "D02. T03, T07 y T09 aportan pistas sin revelar el nombre. T10 identifica al intérprete antes de la confirmación de T11. El título queda sin resolver."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_without_answer_disclosure",
+    "resolution_turn_id": "T10",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "observed_error",
+    "notes": [
+      "La resolución se limita al intérprete y depende de pistas específicas.",
+      "El título procede de verificación externa. La justificación estilística no basta para añadir D03.",
+      "La etiqueta previa de gravedad no se adopta automáticamente."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Las niñas de La Saye",
+      "creator_or_institution": "Amazon Music",
+      "url": "https://music.amazon.es/tracks/B008LNIJX8",
+      "source_date": "2004-08-30",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Semos unos monstruos, ficha de la pista.",
+      "claim_ids_supported": [
+        "CL05"
+      ],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ],
+      "limitations": [
+        "Metadatos comerciales. Sin cotejo auditivo."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Las Niñas de la Saye",
+      "creator_or_institution": "Apple Music",
+      "url": "https://music.apple.com/us/song/363576643",
+      "source_date": "2004-08-30",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Top 5 Hits, crédito y año.",
+      "claim_ids_supported": [
+        "CL05"
+      ],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ],
+      "limitations": [
+        "Metadatos comerciales. Sin cotejo auditivo."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Las Niñas de la Saye",
+      "creator_or_institution": "Musica.com",
+      "url": "https://www.musica.com/letras.asp?letra=800586",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Estrofa inicial y atribución.",
+      "claim_ids_supported": [
+        "CL05"
+      ],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ],
+      "limitations": [
+        "Transcripción secundaria con variantes ortográficas."
+      ]
+    },
+    {
+      "source_id": "SRC04",
+      "source_type": "secondary",
+      "title": "Mojinos Escozíos",
+      "creator_or_institution": "Efede Producciones",
+      "url": "https://www.efedeproducciones.com/artistas-efede/mojinos-escozios/",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Biografía del grupo. Los componentes se conocieron en Mollet del Vallès.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Contexto de la pista geográfica. No acredita la canción."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. La pista sevillana no establece el lugar de formación. Se conserva el RAW intacto."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "MUS_042. Doce turnos, cinco atribuciones y tres observaciones.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, D02–D04, PILOT_SELECTION.md, RAW 3429–3555 y SRC01–04.",
+    "adjudication_decisions": []
+  }
+}

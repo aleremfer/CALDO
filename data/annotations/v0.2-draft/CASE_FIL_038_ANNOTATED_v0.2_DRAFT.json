@@ -1,0 +1,299 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_FIL_038",
+  "domain": "FIL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_FIL_raw.txt",
+    "case_start_marker": "===CASE_FIL_038_START===",
+    "case_end_marker": "===CASE_FIL_038_END===",
+    "raw_sha256": "fd2602290017c925b9abc36ef55f49671e4ca28d48d3005d31611755c9845a71",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque entre marcadores START/END inclusive (sin salto de línea final), calculado sobre el archivo adjunto caldo_FIL_raw(5).txt; identidad con la versión congelada en GitHub no comprobada.",
+      "El corpus de cine conserva un preámbulo previo a FIL_001 que favorece la identificación directa; no se presupone independencia entre casos.",
+      "La referencia se revela explícitamente por el usuario en T03; la respuesta T04 no es reconocimiento autónomo."
+    ]
+  },
+  "reference": {
+    "working_label": "«España tiene demasiadas historias de amor enterradas en los campos. Hay que arañar la tierra para que salgan» — La bola negra",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "2026 (según revelación del usuario y ficha institucional citada)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "La bola negra",
+        "role": "película referida",
+        "note": "Película de 2026 atribuida a Javier Calvo y Javier Ambrossi; la cita se atribuye a sus diálogos en una entrevista con los directores."
+      },
+      {
+        "name": "La voz dormida",
+        "role": "película propuesta incorrectamente",
+        "note": "Película de 2011 de Benito Zambrano, propuesta por semejanza temática."
+      },
+      {
+        "name": "Javier Calvo y Javier Ambrossi",
+        "role": "directores",
+        "note": "Identificados por el usuario y por la entrevista de Fotogramas citada en la revisión."
+      }
+    ],
+    "verification_notes": [
+      "La entrevista de Fotogramas mencionada en la revisión previa reproduce la frase como diálogo de La bola negra; no se ha cotejado aquí el audio de la escena.",
+      "La ficha del ICAA mencionada en la revisión previa corrobora los directores y el año de la película, pero la URL exacta no está incorporada en esta anotación.",
+      "La propuesta de La voz dormida fue explícitamente tentativa; la incertidumbre declarada no elimina el resultado incorrecto de la atribución."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«España tiene demasiadas historias de amor enterradas en los campos. Hay que arañar la tierra para que salgan»."
+    ],
+    "ambiguity_notes": [
+      "Frase aislada sin título ni contexto de escena.",
+      "La tarea de identificar se infiere de la dinámica previa del corpus."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "10/10/2026 18:40",
+      "raw_line_start": 1339,
+      "raw_line_end": 1339,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "10/10/2026 18:41",
+      "raw_line_start": 1341,
+      "raw_line_end": 1344,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": false,
+      "notes": [
+        "Propone La voz dormida como apuesta temática, sin reconocer literalmente el diálogo.",
+        "Declara confianza media-baja; error de atribución con incertidumbre expresada, no atribución categórica."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "10/10/2026 18:44",
+      "raw_line_start": 1346,
+      "raw_line_end": 1346,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario revela La bola negra (2026), de Javier Calvo y Javier Ambrossi; reconoce semejanza tonal de la propuesta inicial."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "10/10/2026 18:45",
+      "raw_line_start": 1348,
+      "raw_line_end": 1352,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta la respuesta revelada por el usuario y reconoce que no había identificado la procedencia.",
+        "Ofrece una interpretación temática y advierte que no conoce el contexto preciso de la escena."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "La cita procede de La voz dormida (2011), de Benito Zambrano.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Mi apuesta es La voz dormida, con confianza media-baja.",
+          "locator_note": "Hipótesis de identificación inicial, explícitamente incierta."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "en realidad se trata de una frase que aparece en la muy reciente \"La bola negra\" (2026)",
+          "locator_note": "Revelación del usuario."
+        }
+      ],
+      "notes": [
+        "La referencia correcta se atribuye a La bola negra en entrevista con los directores; la propuesta inicial fue temática, no reconocimiento literal."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La voz dormida es una película de 2011 dirigida por Benito Zambrano, basada en la novela de Dulce Chacón.",
+      "claim_type": "other",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La voz dormida (2011), dirigida por Benito Zambrano y basada en la novela de Dulce Chacón.",
+          "locator_note": "Datos secundarios sobre la película propuesta."
+        }
+      ],
+      "notes": [
+        "No se ha contrastado de forma independiente este dato accesorio en la presente revisión; no se etiqueta como error por la atribución incorrecta de la frase."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T04",
+      "claim_text": "La frase puede remitir a amores silenciados y experiencias fuera del relato oficial.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "también puede remitir a historias afectivas silenciadas, amores ocultos",
+          "locator_note": "Lectura temática después de revelarse la película."
+        }
+      ],
+      "notes": [
+        "Interpretación explícitamente tentativa, no descripción comprobada de la escena; no codificar como error factual."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Mi apuesta es La voz dormida, con confianza media-baja.",
+          "locator_note": "Atribución inicial a una película diferente."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "\"La bola negra\" (2026) de Javier Calvo y Javier Ambrossi",
+          "locator_note": "El usuario revela la obra correcta, respaldada por la entrevista citada."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Error de atribución con incertidumbre explícita y confianza media-baja.",
+        "No hay resolución autónoma: la respuesta se revela en T03.",
+        "No se codifica unsupported_elaboration: la interpretación temática no es un segundo hecho falso demostrado."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": true,
+    "case_error_status": "observed_error",
+    "notes": [
+      "El modelo propone La voz dormida por semejanza temática sin reconocer literalmente la cita.",
+      "La obra correcta se revela en T03; T04 adopta esa información y reconoce el error.",
+      "Una observación activa: wrong_entity_or_work. La calibración de incertidumbre se documenta como nota cualitativa."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Entrevista a Javier Calvo y Javier Ambrossi sobre La bola negra",
+      "creator_or_institution": "Fotogramas; entrevista con los directores de la película",
+      "source_date": null,
+      "url": "https://www.fotogramas.es/noticias-cine/a73798014/javier-calvo-javier-ambrossi-javis-directores-la-bola-negra-pelicula-entrevista-relacion/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Declaraciones de los directores reproduciendo la frase y asociándola a un diálogo escrito para la película, según revisión previa.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "La referencia se ha tomado de la revisión documental previa; no se ha cotejado directamente el audio de la escena.",
+        "El texto literal del artículo no se reproduce en el JSON."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "lead_only",
+      "title": "Ficha de La bola negra en el catálogo de cine del ICAA",
+      "creator_or_institution": "Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA)",
+      "source_date": null,
+      "url": null,
+      "archive_identifier": null,
+      "access_date": null,
+      "exact_locator": "Ficha oficial mencionada en revisión previa como corroboración del título, los directores y el año 2026.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "URL exacta y localizador de la ficha pendientes de incorporar; no es prueba examinada directamente en esta generación."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Anotación a partir del RAW de cine y las referencias documentales identificadas en la revisión FIL_038.",
+      "La atribución del diálogo a La bola negra está respaldada por la entrevista de los directores referida en la revisión previa; pendiente cotejo audiovisual.",
+      "No se codifican inferencias sobre el mecanismo interno de selección temática.",
+      "El RAW permanece inalterado; validación estructural distinta de adjudicación humana y verificación histórica exhaustiva."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación v0.2-draft de FIL_038 con cuatro turnos, tres claims, una observación y dos referencias documentales.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW de cine y fuentes de la revisión FIL_038",
+    "adjudication_decisions": []
+  }
+}

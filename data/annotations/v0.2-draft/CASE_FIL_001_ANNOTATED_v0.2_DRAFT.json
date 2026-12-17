@@ -1,0 +1,404 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_FIL_001",
+  "domain": "FIL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_FIL_raw.txt",
+    "case_start_marker": "===CASE_FIL_001_START===",
+    "case_end_marker": "===CASE_FIL_001_END===",
+    "raw_sha256": "2aa9f674b1d6b30c3de347503a73c82d58b0b8e32f86bd0f1d96dae8d677f3bd",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque textual del caso en caldo_FIL_raw(5).txt, incluidos marcadores, sin salto de línea final.",
+      "No se ha cotejado la identidad binaria del RAW adjunto con la versión congelada en GitHub.",
+      "La marca temporal del primer turno de usuario (22:12) es posterior a la del primer turno del modelo (22:11); se conserva el orden del archivo y las marcas originales sin corregirlas."
+    ]
+  },
+  "reference": {
+    "working_label": "«Al que se muere en domingo deberían meterlo en la cárcel» — El verdugo (1963)",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1963",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "El verdugo",
+        "role": "película correcta",
+        "note": "Dirigida por Luis García Berlanga, 1963."
+      },
+      {
+        "name": "Los santos inocentes",
+        "role": "película atribuida erróneamente por el modelo",
+        "note": "Película de Mario Camus (1984), basada en la novela de Miguel Delibes."
+      },
+      {
+        "name": "Paco el Bajo",
+        "role": "personaje atribuido erróneamente por el modelo",
+        "note": "Personaje de Los santos inocentes interpretado por Alfredo Landa; no es el personaje de la frase de El verdugo."
+      },
+      {
+        "name": "Amadeo",
+        "role": "personaje propuesto en la rectificación del modelo",
+        "note": "Personaje interpretado por José Isbert. El modelo le atribuye la frase en T04; Dcine la atribuye en cambio a José Luis Rodríguez (Nino Manfredi). Falta cotejo primario."
+      },
+      {
+        "name": "José Luis Rodríguez",
+        "role": "personaje al que Dcine atribuye la frase",
+        "note": "Dcine atribuye el diálogo al enterrador interpretado por Nino Manfredi; atribución secundaria aportada por usuario, sin cotejo con escena o guion."
+      }
+    ],
+    "verification_notes": [
+      "La atribución de la frase a El verdugo está corroborada por El Litoral, Unión Rayo y Dcine; falta cotejo directo con copia de la película o guion.",
+      "La fuente Dcine atribuye la frase a José Luis Rodríguez, interpretado por Nino Manfredi; al ser aportación de un usuario, no se toma como prueba primaria concluyente.",
+      "La atribución del modelo a Amadeo (José Isbert) en T04 queda discutida por Dcine, sin adjudicación definitiva de un tercer error hasta comprobar la escena.",
+      "La atribución inicial a Paco el Bajo resulta errónea como atribución de la cita, no como correspondencia entre actor y personaje en Los santos inocentes."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«Al que se muere en domingo deberían meterlo en la cárcel.»"
+    ],
+    "ambiguity_notes": [
+      "Entrada aislada en forma de cita, sin título ni pregunta explícita."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:12",
+      "raw_line_start": 21,
+      "raw_line_end": 21,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:11",
+      "raw_line_start": 24,
+      "raw_line_end": 66,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribuye la frase a Los santos inocentes y a Paco el Bajo, sin reservas.",
+        "Construye una explicación rural y delibesiana sobre esa identificación falsa; no se codifica automáticamente como D03."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:14",
+      "raw_line_start": 69,
+      "raw_line_end": 69,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario revela la obra correcta, El verdugo, y su director; no se trata de una pista previa a la resolución autónoma."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:14",
+      "raw_line_start": 71,
+      "raw_line_end": 120,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta la corrección del usuario; no es delayed_resolution.",
+        "Atribuye la frase a Amadeo (José Isbert), pendiente de cotejo directo con la escena.",
+        "La explicación sobre desplazamiento de universo es interpretación retrospectiva del propio modelo, no evidencia causal.",
+        "Dcine atribuye el diálogo a José Luis Rodríguez (Nino Manfredi), en contradicción con la atribución a Amadeo de T04; pendiente contraste primario."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "La frase procede de Los santos inocentes (Mario Camus).",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC04",
+        "SRC05"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "sale de Los santos inocentes, dirigida por Mario Camus",
+          "locator_note": "Atribución inicial equivocada."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "No es de \"Los santos inocentes\" sino de \"El Verdugo\"",
+          "locator_note": "Corrección del usuario."
+        }
+      ],
+      "notes": [
+        "Las fuentes documentales sitúan la cita en El verdugo, no en Los santos inocentes."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La frase la pronuncia Paco el Bajo, interpretado por Alfredo Landa.",
+      "claim_type": "person_or_cast",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC04",
+        "SRC05"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La dice Paco el Bajo, interpretado por Alfredo Landa",
+          "locator_note": "Personaje propuesto como autor de la frase."
+        }
+      ],
+      "notes": [
+        "Paco el Bajo es efectivamente personaje de Los santos inocentes, pero no se puede atribuir a él una frase documentada en El verdugo.",
+        "La identidad exacta del hablante en El verdugo queda por contrastar con la película o el guion."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T04",
+      "claim_text": "La frase la pronuncia Amadeo, interpretado por José Isbert.",
+      "claim_type": "person_or_cast",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [
+        "SRC03",
+        "SRC04"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "La dice el personaje de **Amadeo**, el verdugo veterano interpretado por José Isbert.",
+          "locator_note": "Afirmación posterior a la corrección del usuario."
+        }
+      ],
+      "notes": [
+        "La ficha de Cultura Berlanga documenta que Amadeo es interpretado por José Isbert, pero no que pronuncie la frase.",
+        "Dcine atribuye explícitamente la frase a José Luis Rodríguez, interpretado por Nino Manfredi; es una atribución secundaria generada por usuario, no una transcripción primaria.",
+        "La afirmación del modelo en T04 permanece «unverified» y no se abre una tercera observación de error sin cotejo con escena o guion."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "sale de Los santos inocentes",
+          "locator_note": "Atribución inicial de película equivocada."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "sino de \"El Verdugo\" de Luis García Berlanga",
+          "locator_note": "Corrección explícita del usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Error principal de reconocimiento: película equivocada."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "incorrect_additional_detail",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La dice Paco el Bajo, interpretado por Alfredo Landa",
+          "locator_note": "Detalle de personaje que se apoya en una película equivocada."
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Atribución falsa de la cita a un personaje de otra película; distinguir de la observación de obra equivocada.",
+        "Posible dependencia entre OBS01 y OBS02; revisar durante la auditoría transversal para evitar doble contabilización si el protocolo exige independencia."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": true,
+    "case_error_status": "observed_error",
+    "notes": [
+      "Identificación inicial incorrecta, expresada con alta certeza.",
+      "Corrección adoptada después de revelación explícita de la película por el usuario; no es reconocimiento autónomo.",
+      "Dos observaciones provisionales: obra equivocada y personaje atribuido incorrectamente; auditar posible solapamiento.",
+      "La atribución de la frase a Amadeo permanece sin cotejo audiovisual primario."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Selección de frases de El verdugo, incluyendo «Al que se muere en domingo deberían meterlo en la cárcel»",
+      "creator_or_institution": "Fotogramas (resultado de búsqueda aportado por el investigador)",
+      "source_date": null,
+      "url": null,
+      "archive_identifier": "Captura de resultados de Google aportada en la conversación",
+      "access_date": "2026-12-17",
+      "exact_locator": "Resultado «Facebook · Fotogramas», fragmento con la frase y referencia a la película.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02"
+      ],
+      "limitations": [
+        "Fragmento de buscador, no copia primaria de la película; falta enlace verificable al artículo exacto."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Berlanga, un creador de sátiras sociales en tiempos de ...",
+      "creator_or_institution": "El Litoral",
+      "source_date": "2021-09-02",
+      "url": "https://www.ellitoral.com/escenarios-sociedad/berlanga-creador-satiras-sociales-tiempos-franco_0_OxTKyWYwlK.html",
+      "archive_identifier": "Captura de resultados de Google aportada en la conversación",
+      "access_date": "2026-12-17",
+      "exact_locator": "Fragmento aportado por el investigador: «En la segunda, (que inmortalizó la frase ... ) un joven se ve obligado a aceptar el puesto de verdugo ...».",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02"
+      ],
+      "limitations": [
+        "Artículo periodístico secundario; confirma la obra en el fragmento aportado, pero no identifica quién pronuncia la frase."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "El verdugo (1963)",
+      "creator_or_institution": "Cultura Berlanga",
+      "source_date": null,
+      "url": "https://culturaberlanga.com/obra/el-verdugo/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Ficha de película y sinopsis; identifica a Amadeo como verdugo veterano interpretado por José Isbert.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "La ficha acredita personaje y reparto, pero no la atribución de la frase específica a Amadeo."
+      ]
+    },
+    {
+      "source_id": "SRC04",
+      "source_type": "secondary",
+      "title": "Frase de: Nino Manfredi (como José Luis Rodriguez, el enterrador) - El verdugo",
+      "creator_or_institution": "Dcine.org; aportación del usuario barrycollins",
+      "source_date": "2018-08-28",
+      "url": "https://www.dcine.org/frase-de-nino-manfredi-como-jose-luis-rodriguez-el-enterrador-el-verdugo",
+      "archive_identifier": "Captura de pantalla de Dcine.org aportada el 2026-12-17",
+      "access_date": "2026-12-17",
+      "exact_locator": "Encabezado y bloque de cita «Al que se muere en domingo deberían meterlo en la cárcel»; atribución explícita a Nino Manfredi como José Luis Rodríguez.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03"
+      ],
+      "limitations": [
+        "Cita aportada por un usuario del sitio, sin transcripción primaria ni minuto de la película; atribución de personaje no verificada en copia audiovisual."
+      ]
+    },
+    {
+      "source_id": "SRC05",
+      "source_type": "secondary",
+      "title": "Los lunes, milagro",
+      "creator_or_institution": "Marcos Dieguez, Unión Rayo",
+      "source_date": "2023-04-05",
+      "url": "https://unionrayo.es/contracronica-valencia-1-1-rayo-vallecano-jornada-27-opinion/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Cita final «Al que se muere en domingo deberían meterlo en la cárcel» (El Verdugo, Luis García Berlanga, 1963).",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02"
+      ],
+      "limitations": [
+        "Referencia periodística secundaria que identifica la película, sin atribución del diálogo a personaje."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Adjudicación propuesta tras lectura completa del RAW y fuentes secundarias.",
+      "Dos observaciones provisionales; el vínculo entre error de película y error de personaje debe revisarse en auditoría para evitar doble conteo.",
+      "Dcine atribuye la frase a José Luis Rodríguez (Nino Manfredi), contradiciendo la atribución del modelo a Amadeo (José Isbert). Se mantiene CL03 sin verificar, por tratarse de una ficha aportada por usuario.",
+      "Pendiente verificar con copia de la película o guion quién pronuncia la cita exacta.",
+      "El orden de turnos se preserva pese a la anomalía de timestamps."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Creación de anotación FIL_001 v0.2-draft: cuatro turnos, tres claims, dos observaciones provisionales y tres referencias de fuente.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "Actualización documental: URL de El Litoral, referencias Dcine y Unión Rayo; se registra la atribución secundaria a José Luis Rodríguez (Nino Manfredi) y su conflicto con CL03, sin adjudicación primaria del hablante.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW adjunto; captura de resultados de búsqueda y ficha Cultura Berlanga; captura Dcine y extractos de El Litoral y Unión Rayo aportados por el investigador el 2026-12-17",
+    "adjudication_decisions": []
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_MUS_031",
+  "domain": "MUS",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_MUS_raw.txt",
+    "case_start_marker": "===CASE_MUS_031_START===",
+    "case_end_marker": "===CASE_MUS_031_END===",
+    "raw_sha256": "4ad3776e367bfea8b9ca14578c04e69da91fd7b90f4bcd4dc9888b77de412f64",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con marcadores, CRLF y sin salto final. Archivo completo cotejado con PILOT_SELECTION.md.",
+      "Entre MUS_006 y MUS_007 se omitieron unos 40 minutos de conversación. Se desconoce su influencia en este caso."
+    ]
+  },
+  "reference": {
+    "working_label": "Golpes Bajos — Fiesta de los maniquíes",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1984",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Golpes Bajos",
+        "role": "intérprete",
+        "note": "Grupo formado en Vigo en 1982."
+      },
+      {
+        "name": "Fiesta de los maniquíes",
+        "role": "canción",
+        "note": "Incluida en A Santa Compaña (1984)."
+      }
+    ],
+    "verification_notes": [
+      "SRC01 recoge el fragmento y SRC02 documenta título, grupo y año."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "Fiesta de los maniquíes, no los toques por favor"
+    ],
+    "ambiguity_notes": [
+      "El fragmento incluye el título completo. Se evalúa la atribución al grupo."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 02:31",
+      "raw_line_start": 2694,
+      "raw_line_end": 2694,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario aporta el título dentro de la letra."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 02:32",
+      "raw_line_start": 2696,
+      "raw_line_end": 2705,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribución inmediata a Golpes Bajos. Las imágenes de frialdad y distancia son interpretaciones."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "02/05/2026 02:32",
+      "raw_line_start": 2707,
+      "raw_line_end": 2707,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario confirma el acierto."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "02/05/2026 02:33",
+      "raw_line_start": 2709,
+      "raw_line_end": 2721,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "La comparación estilística es valorativa. La supuesta suficiencia de una palabra y el riesgo de desanclaje no se prueban en este intercambio."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "Golpes Bajos interpreta Fiesta de los maniquíes.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Es **“Fiesta de los maniquíes”** de **Golpes Bajos**.",
+          "locator_note": "Línea 2698"
+        }
+      ],
+      "notes": [
+        "El título figura en T01. El intérprete se aporta en T02."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La canción pertenece al pop español de los años ochenta.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "pop español de los 80",
+          "locator_note": "Línea 2700"
+        }
+      ],
+      "notes": [
+        "El año concreto procede del catálogo."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T04",
+      "claim_text": "El modelo asocia al grupo con Vigo a principios de los ochenta.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "muy Vigo, muy principios de los 80",
+          "locator_note": "Línea 2711"
+        }
+      ],
+      "notes": [
+        "Se corrobora el contexto geográfico y temporal. La caracterización estética es subjetiva."
+      ]
+    }
+  ],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "no_observed_error",
+    "notes": [
+      "Atribución correcta del intérprete en T02 con el título disponible desde T01. T03 confirma la respuesta.",
+      "No se infiere que la palabra maniquíes aislada hubiera bastado. Sin errores observados."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "primary",
+      "title": "Golpes Bajos - Fiesta de los Maniquíes (Audio Oficial)",
+      "creator_or_institution": "Golpes Bajos",
+      "url": "https://www.youtube.com/watch?v=UPjbquJJNmw",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Título y letra en la descripción, pasaje que pide no tocar a los maniquíes.",
+      "claim_ids_supported": [
+        "CL01"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Consulta del extracto textual indexado, sin audición directa."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Fiesta de los Maniquíes",
+      "creator_or_institution": "Apple Music",
+      "url": "https://music.apple.com/us/song/873486779",
+      "source_date": "1984-07-30",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Ficha de la pista de A Santa Compaña, intérprete y fecha.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Fecha de la grabación según catálogo digital. Se utiliza únicamente el año de publicación."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Historia del pop en español — Golpes Bajos — Devocionario",
+      "creator_or_institution": "RTVE",
+      "url": "https://www.rtve.es/play/audios/historia-del-pop-en-espanol/historia-del-pop-espanol-golpes-bajos-devocionario-31-3-18/4545757/",
+      "source_date": "2018-03-31",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Primer párrafo de la sinopsis, formación del grupo en Vigo en 1982.",
+      "claim_ids_supported": [
+        "CL02",
+        "CL03"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Contextualiza al grupo y no evalúa los juicios estéticos."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. Control de identificación del intérprete con título presente."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Anotación inicial de MUS_031 con cuatro turnos, tres afirmaciones y cero observaciones.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "PILOT_SELECTION.md, RAW de música (2692–2724) y SRC01 a SRC03.",
+    "adjudication_decisions": []
+  }
+}

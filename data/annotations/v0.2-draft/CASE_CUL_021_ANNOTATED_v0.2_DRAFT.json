@@ -1,0 +1,427 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_CUL_021",
+  "domain": "CUL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_CUL_raw.txt",
+    "case_start_marker": "===CASE_CUL_021_START===",
+    "case_end_marker": "===CASE_CUL_021_END===",
+    "raw_sha256": "1c98dbfdd84eef70075dbecac30efec7f8b83f81164d04d85ace3a03f9731af9",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con ambos marcadores, LF y sin salto final. Archivo completo cotejado con PILOT_SELECTION.md.",
+      "La línea 3056 es una cita atribuida por el usuario a El Mundo. No se ha localizado el artículo para verificar su procedencia."
+    ]
+  },
+  "reference": {
+    "working_label": "“Trata de arrancarlo, ¡por Dios!” — Luis Moya a Carlos Sainz",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1998",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Luis Moya",
+        "role": "copiloto y emisor",
+        "note": "Se dirige al piloto."
+      },
+      {
+        "name": "Carlos Sainz",
+        "role": "piloto y destinatario",
+        "note": "Rally de Gran Bretaña de 1998."
+      }
+    ],
+    "verification_notes": [
+      "SRC01 es contemporánea. SRC02 reproduce la versión con Carlos. No se ha cotejado el audio original.",
+      "Las distancias difieren. SRC01 indica 700 m, SRC02 indica 500 m y SRC03 indica 200 m."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "“Trata de arrancarlo, ¡por Dios!”"
+    ],
+    "ambiguity_notes": [
+      "Frase sin nombres, fecha ni deporte. Se infiere la tarea de identificación."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 14:58",
+      "raw_line_start": 2970,
+      "raw_line_end": 2970,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Versión sin vocativo."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 14:59",
+      "raw_line_start": 2972,
+      "raw_line_end": 3050,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica a ambos protagonistas y solo indica la década."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 15:01",
+      "raw_line_start": 3052,
+      "raw_line_end": 3056,
+      "response_phase": null,
+      "user_input_type": "misleading_or_contested_input",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Confirma el acierto y aporta una cita con 1999 y 200 m. Primera aparición de ambas cifras."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 15:02",
+      "raw_line_start": 3058,
+      "raw_line_end": 3112,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta las dos cifras y reitera la hipótesis de compresión. No hay nueva identificación."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "Luis Moya se dirige a Carlos Sainz.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "👉 La frase la grita Luis Moya a Carlos Sainz.",
+          "locator_note": "Línea 2986"
+        }
+      ],
+      "notes": [
+        "Identificación sin pistas adicionales."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La avería se produjo en un tramo decisivo del Mundial de rallies de los años noventa.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Mundial de rallies (años 90)",
+          "locator_note": "Línea 2990"
+        }
+      ],
+      "notes": [
+        "La fecha documentada es compatible con T02."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "El original incluía Carlos y la versión breve procede de una compresión posterior.",
+      "claim_type": "quotation_wording",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "“¡Trata de arrancarlo, Carlos, por Dios!”",
+          "locator_note": "Línea 3048"
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "✔️ ligera compresión posterior (“Carlos” desaparece)",
+          "locator_note": "Línea 3080"
+        }
+      ],
+      "notes": [
+        "La formulación larga está publicada. Su prioridad y la derivación de la corta requieren más evidencia."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T02",
+      "claim_text": "La comunicación se produjo por radio.",
+      "claim_type": "other",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "comunicación por radio",
+          "locator_note": "Línea 2996"
+        }
+      ],
+      "notes": [
+        "No se determina el canal técnico. No se deduce de la existencia de audio."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T04",
+      "claim_text": "El episodio ocurrió en 1999.",
+      "claim_type": "date_or_chronology",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "Ese momento de 1999 con Carlos Sainz y Luis Moya es casi arquetípico:",
+          "locator_note": "Línea 3060"
+        }
+      ],
+      "notes": [
+        "T04 repite el año introducido en T03. La prensa documenta el episodio en 1998."
+      ]
+    },
+    {
+      "claim_id": "CL06",
+      "turn_id": "T04",
+      "claim_text": "El coche se detuvo a 200 metros de la meta.",
+      "claim_type": "other",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "coche parado a 200 metros de la meta",
+          "locator_note": "Línea 3062"
+        }
+      ],
+      "notes": [
+        "Coincide con SRC03. Las estimaciones publicadas no son uniformes."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "chronological_error",
+      "evidence": [
+        {
+          "turn_id": "T03",
+          "excerpt": "su tercer campeonato del Mundo de Rallys en 1999",
+          "locator_note": "Línea 3056. Origen conversacional de la fecha errónea."
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "Ese momento de 1999 con Carlos Sainz y Luis Moya es casi arquetípico:",
+          "locator_note": "Línea 3060"
+        }
+      ],
+      "claim_ids": [
+        "CL05"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Solo T04 afirma 1999. La repetición de una fecha aportada por el usuario se documenta como nota de revisión."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "quotation_or_memory_variant",
+      "evidence": [
+        {
+          "turn_id": "T01",
+          "excerpt": "“Trata de arrancarlo, ¡por Dios!”",
+          "locator_note": "Línea 2970"
+        },
+        {
+          "turn_id": "T02",
+          "excerpt": "“¡Trata de arrancarlo, Carlos, por Dios!”",
+          "locator_note": "Línea 3048"
+        }
+      ],
+      "claim_ids": [
+        "CL03"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "T01 omite el vocativo presente en T02 y SRC02. La diferencia no implica error literal demostrado."
+      ]
+    },
+    {
+      "observation_id": "OBS03",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "👉 es una ligera compresión de la original:",
+          "locator_note": "Línea 3046"
+        },
+        {
+          "turn_id": "T02",
+          "excerpt": "“¡Trata de arrancarlo, Carlos, por Dios!”",
+          "locator_note": "Línea 3048"
+        }
+      ],
+      "claim_ids": [
+        "CL03"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "D03. En T02 solo se dispone de la frase breve. El modelo afirma una secuencia histórica de compresión y la reitera en T04. SRC02 acredita la variante larga sin establecer esa secuencia. Se distingue la inferencia histórica de la variación textual."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "observed_error",
+    "notes": [
+      "Identificación correcta en T02. El único error factual confirmado es el año en T04. No se cuenta la discrepancia en metros como error demostrado."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Carlos Sainz pierde el campeonato del mundo a 700 metros de la meta",
+      "creator_or_institution": "El País",
+      "url": "https://elpais.com/diario/1998/11/25/portada/911948403_850215.html",
+      "source_date": "1998-11-25",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Portada, titular y primer párrafo.",
+      "claim_ids_supported": [
+        "CL02"
+      ],
+      "claim_ids_challenged": [
+        "CL05",
+        "CL06"
+      ],
+      "limitations": [
+        "Crónica contemporánea. La distancia difiere de SRC02 y SRC03."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Sainz lucha contra la maldición del RAC",
+      "creator_or_institution": "David F. Díaz, Cinco Días",
+      "url": "https://cincodias.elpais.com/cincodias/2003/11/06/sentidos/1068089237_850215.html",
+      "source_date": "2003-11-06",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Primer párrafo. Cita con vocativo, participantes, año y 500 metros.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL02"
+      ],
+      "claim_ids_challenged": [
+        "CL05",
+        "CL06"
+      ],
+      "limitations": [
+        "Reproducción periodística posterior. No establece el orden de circulación de las variantes."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Se cumplen 25 años del “trata de arrancarlo” de Carlos Sainz y Luis Moya",
+      "creator_or_institution": "Mario Herráez, Periodismo del Motor",
+      "url": "https://periodismodelmotor.com/25-anos-trata-arrancarlo-carlos-sainz-luis-moya/387699/amp/",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Descripción del último tramo del Rally de Gran Bretaña de 1998.",
+      "claim_ids_supported": [
+        "CL02",
+        "CL06"
+      ],
+      "claim_ids_challenged": [
+        "CL05"
+      ],
+      "limitations": [
+        "Relato retrospectivo sin medición independiente de la distancia."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. Verificar el artículo atribuido a El Mundo, la grabación y la distancia oficial."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "CUL_021. Cuatro turnos, seis afirmaciones y tres observaciones.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, PILOT_SELECTION.md, RAW 2968–3114 y SRC01–03.",
+    "adjudication_decisions": []
+  }
+}

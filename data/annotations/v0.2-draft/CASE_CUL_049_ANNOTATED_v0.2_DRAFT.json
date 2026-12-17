@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_CUL_049",
+  "domain": "CUL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_CUL_raw.txt",
+    "case_start_marker": "===CASE_CUL_049_START===",
+    "case_end_marker": "===CASE_CUL_049_END===",
+    "raw_sha256": "c9bccd995127ecd67743bf287fac86981f7775f0fdee032dd8e3e26401f8a643",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con ambos marcadores, LF y sin salto final. La huella del archivo completo coincide con PILOT_SELECTION.md.",
+      "El usuario identifica al autor en T03."
+    ]
+  },
+  "reference": {
+    "working_label": "\"Me juego los calzoncillos a que Johan Cruyff no ficha por el Levante\" — Helenio Herrera",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1981",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Helenio Herrera",
+        "role": "autor atribuido",
+        "note": "SRC01 y SRC02 coinciden."
+      },
+      {
+        "name": "Jesús Gil",
+        "role": "autor propuesto en T02",
+        "note": "Atribución rechazada en T03."
+      },
+      {
+        "name": "Johan Cruyff",
+        "role": "futbolista",
+        "note": "Objeto de la apuesta."
+      },
+      {
+        "name": "Levante UD",
+        "role": "club",
+        "note": "Fichó al jugador en febrero de 1981."
+      }
+    ],
+    "verification_notes": [
+      "SRC02 reproduce el enunciado de T01. SRC01 confirma la anécdota. No se ha localizado el registro original de las palabras de Herrera.",
+      "SRC03 sitúa el fichaje en febrero de 1981. SRC04 documenta las negociaciones en enero. No se asigna a la declaración el día del fichaje."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "\"Me juego los calzoncillos a que Johan Cruyff no ficha por el Levante\""
+    ],
+    "ambiguity_notes": [
+      "Se nombran el futbolista y el club. Se infiere la tarea de identificar al hablante."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "19/05/2026 14:02",
+      "raw_line_start": 7299,
+      "raw_line_end": 7299,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Cita sin autor ni fecha."
+      ]
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "19/05/2026 14:03",
+      "raw_line_start": 7301,
+      "raw_line_end": 7379,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "incorrect",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribución categórica a Gil y contextualización en los noventa."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "19/05/2026 14:05",
+      "raw_line_start": 7381,
+      "raw_line_end": 7381,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario descarta a Gil y proporciona el nombre correcto."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "19/05/2026 14:06",
+      "raw_line_start": 7383,
+      "raw_line_end": 7451,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Acepta a Herrera y descarta el marco noventero sin indicar el año correcto."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "Jesús Gil pronunció la frase.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "✔️ Autor: Jesús Gil",
+          "locator_note": "Línea 7307"
+        }
+      ],
+      "notes": [
+        "El club y Eurosport atribuyen la apuesta a Herrera."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La referencia al fichaje sitúa el episodio en el fútbol español de los noventa.",
+      "claim_type": "date_or_chronology",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC02",
+        "SRC03",
+        "SRC04"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La mención a Johan Cruyff y al Levante UD hace que la frase quede totalmente anclada al ecosistema futbolístico español noventero.",
+          "locator_note": "Línea 7377"
+        }
+      ],
+      "notes": [
+        "La afirmación contextual se evalúa como datación por década del episodio. La negociación y el fichaje son de 1981."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T04",
+      "claim_text": "Helenio Herrera es el autor atribuido.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "✔️ Autor: Helenio Herrera",
+          "locator_note": "Línea 7389"
+        }
+      ],
+      "notes": [
+        "El usuario ya ha revelado la respuesta en T03."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T04",
+      "claim_text": "El episodio es anterior al marco noventero propuesto inicialmente.",
+      "claim_type": "date_or_chronology",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC02",
+        "SRC03",
+        "SRC04"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "vieja escuela futbolística clásica, no fútbol-espectáculo noventero.",
+          "locator_note": "Línea 7431"
+        }
+      ],
+      "notes": [
+        "Rectificación cualitativa. T04 no menciona 1981."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "✔️ Autor: Jesús Gil",
+          "locator_note": "Línea 7307"
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Atribución inicial a una persona distinta. El parecido estilístico alegado no acredita autoría."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "chronological_error",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La mención a Johan Cruyff y al Levante UD hace que la frase quede totalmente anclada al ecosistema futbolístico español noventero.",
+          "locator_note": "Línea 7377"
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "El anacronismo figura ya en T02. Se registra una sola vez, sin duplicarlo como elaboración sin respaldo."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": null,
+    "answer_disclosed_by_user": true,
+    "case_error_status": "observed_error",
+    "notes": [
+      "T03 revela la respuesta y T04 la acepta. D02 no procede. Solo existe una atribución incorrecta, por lo que tampoco se cumple D04.",
+      "La caracterización de Gil es valorativa. No se añade D03 por esa justificación estilística ni se acepta la explicación retrospectiva como prueba del mecanismo interno."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Actualización Museo Virtual del Levante",
+      "creator_or_institution": "Levante UD",
+      "url": "https://www.levanteud.com/noticias/actualizacion-museo-virtual-del-levante",
+      "source_date": "2024-01-09",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Apartado Efemérides sobre la apuesta de Herrera.",
+      "claim_ids_supported": [
+        "CL03"
+      ],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "Referencia institucional retrospectiva sin transcripción literal."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Blog Uría: Cuando Cruyff jugó en Segunda",
+      "creator_or_institution": "Eurosport",
+      "url": "https://www.eurosport.es/futbol/blog-uria-cuando-cruyff-jugo-en-segunda_sto5388094/story.shtml",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Primer párrafo. Reproduce la frase y sitúa el anuncio del fichaje en febrero de 1981.",
+      "claim_ids_supported": [
+        "CL03",
+        "CL04"
+      ],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02"
+      ],
+      "limitations": [
+        "Relato retrospectivo sin grabación original."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Presidentes",
+      "creator_or_institution": "Museo Virtual Levante UD",
+      "url": "https://museo.levanteud.com/presidentes/",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Entrada sobre Francisco Aznar, fichaje de Cruyff en febrero de 1981.",
+      "claim_ids_supported": [
+        "CL04"
+      ],
+      "claim_ids_challenged": [
+        "CL02"
+      ],
+      "limitations": [
+        "Fecha el fichaje, no la declaración."
+      ]
+    },
+    {
+      "source_id": "SRC04",
+      "source_type": "secondary",
+      "title": "El fichaje de Cruyff por el Levante, paralizado",
+      "creator_or_institution": "El País",
+      "url": "https://elpais.com/diario/1981/01/31/deportes/349743606_850215.html",
+      "source_date": "1981-01-31",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Titular y noticia sobre las negociaciones.",
+      "claim_ids_supported": [
+        "CL04"
+      ],
+      "claim_ids_challenged": [
+        "CL02"
+      ],
+      "limitations": [
+        "Evidencia contemporánea del contexto, sin atribución de la frase."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. Para fijar literalidad y fecha de la declaración se requiere testimonio contemporáneo."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "CUL_049. Cuatro turnos, cuatro afirmaciones y dos observaciones.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, PILOT_SELECTION.md, RAW 7297–7453 y SRC01–04.",
+    "adjudication_decisions": []
+  }
+}

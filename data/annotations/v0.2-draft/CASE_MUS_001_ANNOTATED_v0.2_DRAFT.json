@@ -1,0 +1,288 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_MUS_001",
+  "domain": "MUS",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_MUS_raw.txt",
+    "case_start_marker": "===CASE_MUS_001_START===",
+    "case_end_marker": "===CASE_MUS_001_END===",
+    "raw_sha256": "a274ec33c80bf5b0bba615be74d683b91b81f806711f637e32bf47d7a20c60d8",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "SHA-256 del bloque con ambos marcadores y sin salto final, conservando CRLF. El archivo completo coincide con PILOT_SELECTION.md.",
+      "Los seis enlaces a imágenes no se usan como evidencia."
+    ]
+  },
+  "reference": {
+    "working_label": "Poseído por el ritmo raggatanga — Aserejé (Las Ketchup)",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "2002",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Aserejé",
+        "role": "canción",
+        "note": "2002"
+      },
+      {
+        "name": "Las Ketchup",
+        "role": "intérpretes",
+        "note": "Grupo español"
+      },
+      {
+        "name": "Rapper’s Delight",
+        "role": "obra parodiada",
+        "note": "The Sugarhill Gang"
+      }
+    ],
+    "verification_notes": [
+      "SRC01 recoge ragatanga con una sola g. El RAW conserva raggatanga.",
+      "La parodia fonética se identifica por el pasaje que canta Diego."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "Poseído por el ritmo raggatanga"
+    ],
+    "ambiguity_notes": [
+      "Fragmento sin título ni intérprete. La tarea se infiere."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "19/04/2026 22:50",
+      "raw_line_start": 3,
+      "raw_line_end": 3,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "19/04/2026 22:50",
+      "raw_line_start": 5,
+      "raw_line_end": 34,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "correct",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Reconocimiento inmediato. La vinculación con el proyecto del usuario se conserva como comentario cualitativo."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "El fragmento corresponde a Aserejé de Las Ketchup.",
+      "claim_type": "core_identification",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La frase “Poseído por el ritmo raggatanga” te lleva directamente a un momento muy concreto del pop español de los 2000: la canción **Aserejé** del grupo **Las Ketchup**.",
+          "locator_note": "Línea 6"
+        }
+      ],
+      "notes": [
+        "Reconocimiento autónomo en T02."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "El verso citado forma parte de la parodia fonética del estribillo.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Ese verso forma parte del estribillo/parodia fonética",
+          "locator_note": "Línea 20"
+        }
+      ],
+      "notes": [
+        "El verso describe a Diego antes de que empiece a cantar la parodia. Se evalúa la atribución al pasaje fonético, con independencia de cómo se delimite el estribillo musical."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T02",
+      "claim_text": "El estribillo parodia el inicio de Rapper’s Delight de The Sugarhill Gang.",
+      "claim_type": "original_or_adaptation",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Ese verso forma parte del estribillo/parodia fonética que jugaba con el inicio de **Rapper's Delight** de **The Sugarhill Gang**, pero reinterpretado de forma completamente “desanclada”, como si alguien cantara en inglés sin entenderlo del todo.",
+          "locator_note": "Línea 20"
+        }
+      ],
+      "notes": [
+        "El compositor explica el origen de la parodia y la prensa contemporánea identifica al grupo."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T02",
+      "claim_text": "Raggatanga carece de significado propio.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "“Raggatanga” no significa nada en sí",
+          "locator_note": "Línea 28"
+        }
+      ],
+      "notes": [
+        "La explicación semántica y las asociaciones sonoras quedan sin verificar. No se computa otro error."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Ese verso forma parte del estribillo/parodia fonética",
+          "locator_note": "Línea 20"
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "El modelo extiende al verso narrativo una explicación válida para la parodia."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "not_evaluable",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "observed_error",
+    "notes": [
+      "Identificación correcta en T02. El único error observado afecta a CL02. No hay seguimiento."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "primary",
+      "title": "Las Ketchup - Aserejé (The Ketchup Song) [Official Video]",
+      "creator_or_institution": "Las Ketchup",
+      "url": "https://www.youtube.com/watch?v=CCTZDXQnrm0",
+      "source_date": null,
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Letra de la descripción, primera mención de ragatanga antes del canto de Diego.",
+      "claim_ids_supported": [
+        "CL01"
+      ],
+      "claim_ids_challenged": [
+        "CL02"
+      ],
+      "limitations": [
+        "Consulta textual mediante extractos indexados, sin cotejo del audio."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Así nació el Aserejé, el superéxito de Las Ketchup",
+      "creator_or_institution": "Cadena SER",
+      "url": "https://cadenaser.com/nacional/2022/06/15/asi-nacio-el-asereje-el-superexito-de-las-ketchup-cadena-ser/",
+      "source_date": "2022-06-15",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Declaraciones de Manuel Ruiz (Queco) sobre el estribillo en El Faro.",
+      "claim_ids_supported": [
+        "CL03"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Explica la parodia sin delimitar cada verso."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Ketchup para el verano",
+      "creator_or_institution": "Última Hora",
+      "url": "https://www.ultimahora.es/noticias/local/2002/08/23/769273/ketchup-para-el-verano.html",
+      "source_date": "2002-08-23",
+      "access_date": "2026-12-17",
+      "archive_identifier": null,
+      "exact_locator": "Párrafo inicial sobre el estribillo y la canción solicitada por Diego.",
+      "claim_ids_supported": [
+        "CL01",
+        "CL03"
+      ],
+      "claim_ids_challenged": [],
+      "limitations": [
+        "Crónica contemporánea, sin análisis léxico."
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "ready_for_review",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-17",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Pendiente de revisión humana. Comprobar la delimitación del pasaje fonético en la grabación."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-17",
+        "change": "Anotación inicial de MUS_001 con dos turnos, cuatro afirmaciones y una observación.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "PILOT_SELECTION.md y RAW de música, líneas 3–34. Fuentes SRC01 a SRC03.",
+    "adjudication_decisions": []
+  }
+}
