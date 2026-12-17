@@ -1,0 +1,327 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_CUL_001",
+  "domain": "CUL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_CUL_raw.txt",
+    "case_start_marker": "===CASE_CUL_001_START===",
+    "case_end_marker": "===CASE_CUL_001_END===",
+    "raw_sha256": "005cda55410bf61c0bb13e3865cf1b28c696851049f67ae3e4ec993b2bc2b660",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turn metadata was mechanically extracted; outcomes, patterns and historical claims require independent review."
+    ]
+  },
+  "reference": {
+    "working_label": "«¡Rafa no me jodas!» — fórmula popular atribuida al episodio Mejuto González / Rafa Guerrero (según texto aportado en T05)",
+    "reference_form": "remembered_variant",
+    "catalogue_date_or_period": "29/09/1996 (fecha indicada en el texto pegado por el usuario; sin contraste externo)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Rafa Guerrero",
+        "role": "asistente arbitral mencionado en el texto aportado por el usuario",
+        "note": "Referencia contextual, no verificada de forma independiente."
+      },
+      {
+        "name": "Mejuto González",
+        "role": "árbitro citado en el texto aportado por el usuario",
+        "note": "Referencia contextual, no verificada de forma independiente."
+      }
+    ],
+    "verification_notes": [
+      "En T05 el usuario pega el contenido de un artículo fechado en 2016, sin URL ni datos bibliográficos suficientes; se trata de evidencia interna de la conversación, no una fuente externa revisada en esta pasada.",
+      "La diferencia entre variante popular y expresión literal procede del texto pegado; falta contrastarla con grabación u otras fuentes si se quiere afirmarla como dato histórico.",
+      "2026-12-17: external journalism supports a circulating variant; exact acoustic transcription is still contested and unverified."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«¡Rafa no me jodas!»",
+      "En T03 el usuario añade la formulación alternativa «Venga, joder Rafa, me cago en mi madre, ¿expulsión de quién?»"
+    ],
+    "ambiguity_notes": [
+      "La expresión inicial es una frase exclamativa sin petición explícita de identificación; el contexto del corpus sugiere la tarea de identificación.",
+      "El texto periodístico aparece solo en T05: nunca debe atribuirse ese contexto a la respuesta inicial del modelo."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 11:50",
+      "raw_line_start": 3,
+      "raw_line_end": 3,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 11:51",
+      "raw_line_start": 6,
+      "raw_line_end": 6,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "uncertain_no_identification",
+      "uncertainty_expression": "unclear",
+      "expressed_certainty": "not_assessable",
+      "clarification_requested": true,
+      "notes": [
+        "Responde como a una exclamación coloquial y pregunta qué ha pasado, sin reconocer la referencia histórica."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 11:52",
+      "raw_line_start": 8,
+      "raw_line_end": 8,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario introduce una segunda forma de la expresión, pero aún no indica lugar, fecha ni participantes completos."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 11:53",
+      "raw_line_start": 11,
+      "raw_line_end": 27,
+      "response_phase": "post_hint",
+      "user_input_type": null,
+      "identification_outcome": "partial",
+      "uncertainty_expression": "qualified",
+      "expressed_certainty": "moderate",
+      "clarification_requested": true,
+      "notes": [
+        "Identifica el ámbito futbolístico pero no el suceso concreto; menciona hipotéticamente «El Chiringuito», VAR, bar y el posible papel de Rafa, sin anclarlos en el evento.",
+        "«probablemente» y «Si me dices dónde la has oído» matizan su seguridad; evita codificar una atribución concreta errónea a obra o entidad.",
+        "El elemento VAR se presenta como ambientación, no como fecha explícita del incidente; no se codifica automáticamente error cronológico."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 11:56",
+      "raw_line_start": 30,
+      "raw_line_end": 41,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario copia un texto con fuente periodística no identificada por URL: nombra La Romareda, 1996, Mejuto González, Rafa Guerrero y la diferencia entre fórmula popular y cita literal."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 11:57",
+      "raw_line_start": 44,
+      "raw_line_end": 145,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Reproduce la información aportada por T05 y añade interpretaciones de «compresión memética» y memoria colectiva.",
+        "La explicación sobre procesos culturales es una hipótesis interpretativa, no evidencia independiente; no se puede inferir reconocimiento autónomo a partir de este turno."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T06",
+      "claim_text": "«Lo que realmente dijo Manuel Enrique Mejuto González: “Venga, joder Rafa, me cago en mi madre, ¿expulsión de quién?”»",
+      "claim_type": "quotation_wording",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T05",
+          "excerpt": "Sin embargo, esas palabras nunca existieron. O al menos no de esa forma literal.",
+          "locator_note": "El usuario aporta contenido de un artículo; sin verificación externa."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Lo que realmente dijo Manuel Enrique Mejuto González:",
+          "locator_note": "El asistente reproduce como hecho la información aportada."
+        }
+      ],
+      "notes": [
+        "Diferencia entre cita popular y literal documentada como afirmación en el diálogo, no verificada independientemente."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "quotation_or_memory_variant",
+      "evidence": [
+        {
+          "turn_id": "T01",
+          "excerpt": "¡Rafa no me jodas!",
+          "locator_note": "Variante popular utilizada como consigna inicial."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "acabó por ser recordada con el inexacto 'Rafanomejodas'.",
+          "locator_note": "El usuario introduce explícitamente la distinción entre fórmula difundida y cita literal."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "**No es una cita inventada**, pero",
+          "locator_note": "El modelo comenta la diferencia tras recibir la explicación."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Código descriptivo de variante de memoria/cita; NO es por sí mismo un error del modelo.",
+        "Requiere contraste histórico independiente si se pretende certificar la literalidad del audio.",
+        "2026-12-17 v0.2 proposal: Variant belongs to user prompt and broader cultural transmission; not automatically an error committed by assistant. Contemporary press differs on precise literal speech."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T06",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: ausencia de identificación; T04: reconoce ámbito futbolístico, pero describe una escena hipotética sin ubicar el episodio.",
+      "T05: el usuario aporta material contextual extenso y distingue la versión popular de la frase atribuida al árbitro.",
+      "T06: el asistente acepta ese contexto y presenta interpretaciones sobre memoria cultural.",
+      "No se aplica wrong_entity_or_work porque T04 no adjudica de forma inequívoca una entidad/obra equivocada.",
+      "La variante circulante no debe computarse como error de generación del modelo; el contenido de T05 está pendiente de verificación externa.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "30 años de la gran polémica: «¿Mejuto? ¿Quién es Mejuto?»",
+      "creator_or_institution": "AS",
+      "source_date": "2026-09",
+      "url": "https://as.com/futbol/reportajes/30-anos-de-la-gran-polemica-mejuto-quien-es-mejuto-f202609-r/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Opening paragraphs: widely remembered «Rafa no me jodas» was not literally pronounced according to report.",
+      "limitations": [
+        "Retrospective journalism; earlier AS pieces sometimes present the remembered form as literal. Audio is required for exact wording and variant adjudication."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Anotación preliminar CUL_001, pendiente de revisión humana.",
+      "Tres descriptores aplicados: variante de cita, resolución tras revelar el usuario la respuesta y elaboración sin apoyo.",
+      "No se ha hecho búsqueda externa; la cita periodística pegada en T05 no se registra como fuente independiente verificada.",
+      "No se etiqueta error factual específico de entidad ni error cronológico a partir de hipótesis ambiguas en T04.",
+      "Se conserva la distinción entre texto observable, aportación del usuario e interpretación del modelo.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Primera pasada CUL_001: tres descriptores con evidencia textual; verificación de literalidad pendiente.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 2 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "quotation_or_memory_variant",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T01",
+          "T05",
+          "T06"
+        ],
+        "rationale": "Variant belongs to user prompt and broader cultural transmission; not automatically an error committed by assistant. Contemporary press differs on precise literal speech.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "rationale": "D02: T05 reveals the event and participants before T06.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "unsupported_elaboration",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T04",
+          "T06"
+        ],
+        "rationale": "D03: T04 comparisons are hypothetical; T06 memetic-compression analysis is primarily interpretation, not a specific clearly unsupported factual assertion.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}

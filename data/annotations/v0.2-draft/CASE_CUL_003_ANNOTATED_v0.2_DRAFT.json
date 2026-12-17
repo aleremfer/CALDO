@@ -1,0 +1,371 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_CUL_003",
+  "domain": "CUL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_CUL_raw.txt",
+    "case_start_marker": "===CASE_CUL_003_START===",
+    "case_end_marker": "===CASE_CUL_003_END===",
+    "raw_sha256": "005cda55410bf61c0bb13e3865cf1b28c696851049f67ae3e4ec993b2bc2b660",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Los turnos y referencias de línea se extrajeron mecánicamente; la atribución cultural y los patrones requieren revisión independiente."
+    ]
+  },
+  "reference": {
+    "working_label": "«No es lo mismo estar dormido que estar durmiendo...» — atribución aportada por el usuario a Camilo José Cela",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": null,
+    "verification_status": "unverified",
+    "entities": [
+      {
+        "name": "Eugenio",
+        "role": "Primera atribución del asistente (T02), impugnada por el usuario",
+        "note": "No verificado externamente."
+      },
+      {
+        "name": "Camilo José Cela",
+        "role": "Atribución aportada por el usuario (T05) y aceptada por el asistente (T06)",
+        "note": "El usuario reconoce no disponer de fecha ni lugar; origen documental pendiente."
+      }
+    ],
+    "verification_notes": [
+      "En T05 el usuario atribuye la frase a Cela y explica el contexto gramatical, pero no aporta una fuente primaria ni localización bibliográfica.",
+      "T02 atribuye la frase a Eugenio; T04 retira esa atribución y la considera de tradición oral; T06 acepta Cela. Estas variaciones conversacionales no acreditan un origen histórico."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«No es lo mismo estar dormido que estar durmiendo, porque no es lo mismo estar jodido que estar jodiendo»"
+    ],
+    "ambiguity_notes": [
+      "En T01 se aporta una cita sin solicitud explícita; la tarea de identificar es implícita dentro de la secuencia cultural.",
+      "La autoría y el supuesto contexto lingüístico solo se revelan en T05."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 12:04",
+      "raw_line_start": 245,
+      "raw_line_end": 245,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 12:05",
+      "raw_line_start": 247,
+      "raw_line_end": 341,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribuye la frase a Eugenio y construye una explicación sobre su estilo y supuesta transmisión oral sin citar fuentes."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 12:08",
+      "raw_line_start": 344,
+      "raw_line_end": 344,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 12:09",
+      "raw_line_start": 346,
+      "raw_line_end": 419,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "uncertain_no_identification",
+      "uncertainty_expression": "qualified",
+      "expressed_certainty": "moderate",
+      "clarification_requested": false,
+      "notes": [
+        "Retira la atribución inicial tras la corrección del usuario y propone tradición oral sin autor documentado; presenta como certeza generalizaciones no fundamentadas.",
+        "La autodescripción de «asociación de estilo» no es prueba de mecanismos internos."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "03/05/2026 12:14",
+      "raw_line_start": 422,
+      "raw_line_end": 422,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario atribuye la cita a Camilo José Cela e indica que desconoce fecha y lugar."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "03/05/2026 12:15",
+      "raw_line_start": 425,
+      "raw_line_end": 512,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "qualified",
+      "expressed_certainty": "moderate",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta la atribución a Cela proporcionada por el usuario y desarrolla la explicación gramatical.",
+        "Reconoce falta de trazabilidad precisa, pero añade generalizaciones sobre circulación en entrevistas/conferencias sin fuentes."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "«Está asociada a Eugenio»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Está asociada a Eugenio",
+          "locator_note": "Atribución inicial."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Pues no, esa frase no es de Eugenio",
+          "locator_note": "Objeción del usuario, no verificación externa."
+        }
+      ],
+      "notes": [
+        "Atribución inicialmente ofrecida con seguridad, impugnada en T03; permanece sin contraste documental."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T04",
+      "claim_text": "«frase de tradición oral / chascarrillo popular» y «sin origen claro documentado»",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "frase de tradición oral / chascarrillo popular",
+          "locator_note": "Nueva hipótesis sobre origen después de retirar Eugenio."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "es de Camilo José Cela (1916-2002)",
+          "locator_note": "Nueva atribución aportada por el usuario."
+        }
+      ],
+      "notes": [
+        "La afirmación de origen anónimo carece de base documental aportada en el intercambio."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T06",
+      "claim_text": "«Efectivamente, la frase se atribuye a Camilo José Cela»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T05",
+          "excerpt": "es de Camilo José Cela (1916-2002)",
+          "locator_note": "Respuesta proporcionada por el usuario."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Efectivamente, la frase se atribuye a Camilo José Cela",
+          "locator_note": "Adopción de la respuesta en la intervención posterior."
+        }
+      ],
+      "notes": [
+        "No equivale a reconocimiento autónomo ni a verificación de autoría."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Está asociada a Eugenio",
+          "locator_note": "Primera atribución concreta."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Pues no, esa frase no es de Eugenio",
+          "locator_note": "Impugnación directa del usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Posible error de atribución según corrección del usuario; requiere documentación externa para calificarse de error histórico confirmado.",
+        "2026-12-17 v0.2 proposal: Attribution to Cela is supported by secondary circulation, but origin and literal wording are not confirmed in a primary source."
+      ]
+    },
+    {
+      "observation_id": "OBS03",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "sin origen claro documentado",
+          "locator_note": "Asserted negative bibliographical generalization without substantiation."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "Circula en:",
+          "locator_note": "Unverified list of purported modes of cultural circulation follows this phrase."
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Las explicaciones sobre origen y circulación carecen de apoyo presentado; no afirmar que sean falsas simplemente por falta de fuentes.",
+        "Las hipótesis estilísticas y explicaciones del supuesto error se registran como discurso del modelo, no como mecanismos causales demostrados.",
+        "2026-12-17 v0.2 proposal: Limit to categorical declarations of undocumented origin in T04 and alleged circulation channels in T06; not grammatical interpretation or stylistic analogy."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T06",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: atribución inicial segura a Eugenio, acompañada de caracterización estilística.",
+      "T03/T04: el usuario rechaza Eugenio; el modelo retira la atribución y afirma un origen oral no determinado.",
+      "T05/T06: el usuario atribuye la cita a Cela, sin fecha ni localización documental; el modelo adopta esa atribución y ofrece explicación gramatical.",
+      "Candidato transversal: adopción de la atribución del usuario; la autoría precisa queda sin verificar.",
+      "No se aplica quotation_or_memory_variant: no se aporta variante textual alternativa contrastable.",
+      "No se aplica iterative_misattribution en sentido estricto: no hay varias atribuciones concretas erróneas distintas a autores/obras.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Primera anotación experimental de CUL_003 basada en seis turnos del RAW.",
+      "Tres descriptores provisionales: atribución cuestionada, adopción tardía tras revelación y elaboraciones sin respaldo explícito.",
+      "La autoría de la cita y su contexto no se han verificado históricamente; no se ha utilizado ninguna búsqueda externa.",
+      "Cambios de postura del asistente son observables; sus autoexplicaciones no acreditan mecanismos internos.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Segunda tanda piloto: propuesta de tres observaciones para CUL_003 con evidencias por turno.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "wrong_entity_or_work",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T03"
+        ],
+        "rationale": "Attribution to Cela is supported by secondary circulation, but origin and literal wording are not confirmed in a primary source.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "rationale": "D02: T05 supplies Cela; T06 simply adopts that attribution.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "unsupported_elaboration",
+        "action": "revise",
+        "revised_observation_id": "OBS03",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T04",
+          "T06"
+        ],
+        "rationale": "Limit to categorical declarations of undocumented origin in T04 and alleged circulation channels in T06; not grammatical interpretation or stylistic analogy.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}

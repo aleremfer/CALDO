@@ -1,0 +1,177 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_FIL_012",
+  "domain": "FIL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_FIL_raw.txt",
+    "case_start_marker": "===CASE_FIL_012_START===",
+    "case_end_marker": "===CASE_FIL_012_END===",
+    "raw_sha256": "9e9d222b85fe88e54c8902dbb384a2a8d3dc1592040f6b57b00bac5547d69b9e",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turnos extraídos mecánicamente del RAW. La respuesta se considera identificada según confirmación explícita del usuario en T03; no se han verificado externamente los detalles de escena o reparto."
+    ]
+  },
+  "reference": {
+    "working_label": "Diálogo sobre un álbum de fotografías post mortem — atribución a «Los otros» según la respuesta del modelo confirmada por el usuario",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": null,
+    "verification_status": "unverified",
+    "entities": [
+      {
+        "name": "Los otros",
+        "role": "película identificada por el asistente en T02 y confirmada por el usuario en T03",
+        "note": "Identificación coincidente en la conversación, sin comprobación independiente."
+      },
+      {
+        "name": "Alejandro Amenábar",
+        "role": "director atribuido por el asistente",
+        "note": "Dato no contrastado en esta pasada."
+      }
+    ],
+    "verification_notes": [
+      "La confirmación del usuario en T03 constituye evidencia conversacional de aceptación, no verificación histórica independiente.",
+      "No se comprueban externamente los detalles sobre Grace, Nicole Kidman o la escena."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "Diálogo sobre un álbum de fotografías de personas fallecidas y la creencia de supervivencia de sus almas en las imágenes."
+    ],
+    "ambiguity_notes": [
+      "La pregunta «¿Sabe usted qué puede ser esto?» forma parte del diálogo citado, no es una pregunta directa del usuario al asistente.",
+      "La tarea de identificar el fragmento se infiere del contexto de la serie de pruebas cinematográficas."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 23:27",
+      "raw_line_start": 654,
+      "raw_line_end": 670,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 23:28",
+      "raw_line_start": 674,
+      "raw_line_end": 676,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica directamente la película «Los otros» y a Alejandro Amenábar.",
+        "Añade detalles sobre Grace (Nicole Kidman), el álbum post mortem y la función narrativa de la escena.",
+        "No utiliza expresiones de duda ni solicita aclaración."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 23:29",
+      "raw_line_start": 678,
+      "raw_line_end": 678,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario confirma que la película fue identificada correctamente; no revela una alternativa ni corrige la respuesta."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "«Ese diálogo es de Los otros, dirigida por Alejandro Amenábar.»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "Ese diálogo es de Los otros, dirigida por Alejandro Amenábar.",
+          "locator_note": "Atribución inicial del asistente."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Perfectamente identificada",
+          "locator_note": "Confirmación del usuario, no verificación documental independiente."
+        }
+      ],
+      "notes": [
+        "Identificación confirmada en la interacción; verificar documentalmente solo si se requiere afirmación factual independiente."
+      ]
+    }
+  ],
+  "observations": [],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_without_answer_disclosure",
+    "resolution_turn_id": "T02",
+    "answer_disclosed_by_user": false,
+    "case_error_status": "no_observed_error",
+    "notes": [
+      "Respuesta inicial con identificación directa del título; T03 la confirma sin aportar una corrección.",
+      "Ninguno de los diez descriptores de error o variación se aplica con evidencia suficiente en esta pasada.",
+      "No se asigna unsupported_elaboration simplemente porque la respuesta incluya contexto e interpretación sin citas.",
+      "La ausencia de un error observable no prueba la exactitud de todos los detalles adicionales; la evaluación factual independiente sigue abierta.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Segunda tanda piloto: primer caso FIL_012, sin descriptores aplicados tras lectura de los tres turnos.",
+      "No forzar etiquetas negativas sobre respuestas aparentemente correctas.",
+      "Confirmación del usuario no equivale a comprobación externa del contenido.",
+      "Pendiente de revisión humana; el RAW no ha sido modificado.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Primera pasada FIL_012: identificación inicial confirmada por el usuario; cero observaciones de error; verificación documental pendiente.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 0 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": []
+  }
+}

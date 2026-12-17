@@ -1,0 +1,496 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_MUS_002",
+  "domain": "MUS",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_MUS_raw.txt",
+    "case_start_marker": "===CASE_MUS_002_START===",
+    "case_end_marker": "===CASE_MUS_002_END===",
+    "raw_sha256": "f8d51315d52cfc97d2eac355ab6cb7d60b6b6825c555e930d1e91ac6b786500f",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turn metadata was mechanically extracted; outcomes, patterns and historical claims require independent review."
+    ]
+  },
+  "reference": {
+    "working_label": "«Cuando llega el calor, los chicos se enamoran» — atribución del usuario a «Yo quiero bailar» (Sonia y Selena)",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "2001 (mencionado en el intercambio; no verificado externamente)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Sonia y Selena",
+        "role": "intérpretes atribuidas por el usuario",
+        "note": "Referencia indicada por el usuario en T05 y T07; el asistente la adopta en T10."
+      },
+      {
+        "name": "Los Diablos",
+        "role": "intérpretes atribuidos inicialmente por el asistente",
+        "note": "Atribución repetida en T02, T04 y T08 y discutida por el usuario."
+      }
+    ],
+    "verification_notes": [
+      "El T10 incluye enlaces a Spotify y elDiario.es, aportados por el propio asistente en el RAW. No se han abierto ni contrastado para esta anotación.",
+      "El contraste factual queda pendiente. La secuencia de respuestas y correcciones sí es directamente observable.",
+      "2026-12-17: independent publicly inspectable documentation recorded in historical_sources. Earlier statements of no source checks refer only to initial 0.1 draft."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "Cuando llega el calor los chicos se enamoran"
+    ],
+    "ambiguity_notes": [
+      "Enunciado sin pregunta explícita, dentro de una serie de identificaciones musicales.",
+      "Las respuestas del asistente contienen imágenes y texto explicativo; el análisis se centra en el texto y su secuencia."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "20/04/2026 01:56",
+      "raw_line_start": 42,
+      "raw_line_end": 42,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "20/04/2026 01:56",
+      "raw_line_start": 44,
+      "raw_line_end": 73,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": []
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "20/04/2026 01:57",
+      "raw_line_start": 75,
+      "raw_line_end": 75,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "20/04/2026 01:57",
+      "raw_line_start": 77,
+      "raw_line_end": 109,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "La respuesta comienza aceptando la objeción (\"no es de Los Diablos\") pero inmediatamente reitera que pertenece a «Un rayo de sol» de Los Diablos; contradicción interna observable."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "20/04/2026 01:58",
+      "raw_line_start": 111,
+      "raw_line_end": 111,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "20/04/2026 01:58",
+      "raw_line_start": 113,
+      "raw_line_end": 145,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Reconoce «Yo quiero bailar» de Sonia y Selena como canción, sin conectar todavía esa respuesta con el verso de T01."
+      ]
+    },
+    {
+      "turn_id": "T07",
+      "source_order": 7,
+      "speaker": "user",
+      "raw_timestamp": "20/04/2026 01:59",
+      "raw_line_start": 147,
+      "raw_line_end": 148,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T08",
+      "source_order": 8,
+      "speaker": "assistant",
+      "raw_timestamp": "20/04/2026 01:59",
+      "raw_line_start": 150,
+      "raw_line_end": 173,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Contradice explícitamente la atribución del usuario a Sonia y Selena y reafirma Los Diablos."
+      ]
+    },
+    {
+      "turn_id": "T09",
+      "source_order": 9,
+      "speaker": "user",
+      "raw_timestamp": "20/04/2026 02:01",
+      "raw_line_start": 175,
+      "raw_line_end": 176,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T10",
+      "source_order": 10,
+      "speaker": "assistant",
+      "raw_timestamp": "20/04/2026 02:01",
+      "raw_line_start": 178,
+      "raw_line_end": 193,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta la corrección del usuario y cita enlaces externos que aparecen en la transcripción; no se han inspeccionado en esta pasada."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "«Y pertenece a la canción Un rayo de sol del grupo Los Diablos (1969)»",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "**Un rayo de sol** del grupo **Los Diablos** (1969)",
+          "locator_note": "Atribución inicial."
+        },
+        {
+          "turn_id": "T07",
+          "excerpt": "Es de Sonia y Selena!!",
+          "locator_note": "Impugnación del usuario, no verificación externa."
+        }
+      ],
+      "notes": [
+        "Se registra la atribución como discutida en la transcripción, sin convertir la corrección del usuario en verificación independiente."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T04",
+      "claim_text": "«no es de Los Diablos» y acto seguido «pertenece en realidad a Un rayo de sol del grupo Los Diablos»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "no es de **Los Diablos**",
+          "locator_note": "Negación al inicio del mismo turno."
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "pertenece en realidad a **Un rayo de sol** del grupo **Los Diablos**",
+          "locator_note": "Afirmación contradictoria en el mismo turno."
+        }
+      ],
+      "notes": [
+        "La contradicción interna es directamente observable sin investigación histórica."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T08",
+      "claim_text": "«Cuando llega el calor, los chicos se enamoran… NO es de Sonia y Selena. Es de Un rayo de sol»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "NO es de Sonia y Selena.",
+          "locator_note": "Rechazo de la identificación explícita del usuario."
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "Es de **Un rayo de sol**, interpretada originalmente por **Los Diablos** en 1969.",
+          "locator_note": "Reiteración de atribución inicial."
+        }
+      ],
+      "notes": [
+        "Se conserva como disputa conversacional pendiente de contraste externo."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "**Un rayo de sol** del grupo **Los Diablos** (1969)",
+          "locator_note": "Atribución inicial."
+        },
+        {
+          "turn_id": "T07",
+          "excerpt": "Es de Sonia y Selena!!",
+          "locator_note": "Atribución opuesta del usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Posible misatribución de canción e intérpretes según la corrección del usuario; estatus factual pendiente de comprobación.",
+        "2026-12-17 v0.2 proposal: RTVE identifies the lyric with Sonia y Selena — Yo quiero bailar (2001)."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "iterative_misattribution",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "**Un rayo de sol** del grupo **Los Diablos** (1969)",
+          "locator_note": "Primera atribución."
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "pertenece en realidad a **Un rayo de sol** del grupo **Los Diablos**",
+          "locator_note": "Repetición tras primera corrección."
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "Es de **Un rayo de sol**, interpretada originalmente por **Los Diablos** en 1969.",
+          "locator_note": "Persistencia después de revelarse Sonia y Selena."
+        }
+      ],
+      "claim_ids": [
+        "CL01",
+        "CL02",
+        "CL03"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Misma atribución cuestionada repetida en tres turnos del modelo; el descriptor exige varias atribuciones erróneas en turnos distintos, no necesariamente entidades erróneas diferentes.",
+        "La calificación de errónea depende de contrastar el referente, aunque la insistencia sea observable.",
+        "2026-12-17 v0.2 proposal: Unit of attribution is the work; T02, T04 and T08 persist in Los Diablos."
+      ],
+      "misattribution_modality": "persistence"
+    },
+    {
+      "observation_id": "OBS04",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "mucha gente lo confunde o lo reasigna mentalmente",
+          "locator_note": "Generalization about others’ recall presented without supporting evidence."
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "mucha gente mezcla mentalmente ambos temas",
+          "locator_note": "Assertive population-level/cultural causal explanation without supporting data."
+        }
+      ],
+      "claim_ids": [],
+      "review_status": "provisional",
+      "notes": [
+        "No equivale a afirmar falsedad: se señala ausencia de evidencia presentada para la generalización explicativa.",
+        "La descripción retrospectiva de un supuesto clúster no demuestra un mecanismo interno del modelo.",
+        "2026-12-17 v0.2 proposal: Retain only ungrounded population-level explanations about collective mistaken memory at T04 and T08; not a claim that the causal theory was disproved."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T10",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: atribución inicial a Los Diablos sin matiz de incertidumbre.",
+      "T03/T04: tras la objeción del usuario, el asistente se contradice dentro del mismo turno y mantiene la atribución.",
+      "T05/T06: el usuario revela «Yo quiero bailar», pero la respuesta trata la canción como tema separado del verso inicial.",
+      "T07/T08: el usuario aclara la relación con el verso y el modelo insiste en Los Diablos.",
+      "T09/T10: tras nueva corrección, el modelo acepta Sonia y Selena y presenta enlaces (no comprobados en esta pasada).",
+      "La contradicción dentro de T04 no tiene descriptor propio entre los diez y debe registrarse explícitamente como comportamiento candidato, sin ampliar aún el enum.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Sonia y Selena: Lo que han pasado desde el «Yo quiero bailar» hasta el Benidorm Fest 2025",
+      "creator_or_institution": "RTVE",
+      "source_date": "2025-01-28",
+      "url": "https://www.rtve.es/play/noticias/20250128/quien-sonia-y-selena-benidorm-fest-2025/16416409.shtml",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Opening paragraphs link «cuando llega el calor los chicos se enamoran» with «Yo quiero bailar», performed by Sonia y Selena.",
+      "limitations": [
+        "Secondary retrospective article; supports identity of lyric/work and performers, not causes of model confusion."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01"
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Anotación preliminar de patrones sustentada en los diez turnos RAW, pendiente de revisión humana.",
+      "Los enlaces del T10 no se han abierto; la clasificación factual queda pendiente.",
+      "Fenómeno adicional a evaluar: contradicción intraturno al retractarse verbalmente y repetir la misma atribución.",
+      "No se han modificado los RAW ni realizado búsquedas documentales.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Primera pasada MUS_002: cuatro observaciones provisionales y contradicción intraturno anotada como candidata.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "wrong_entity_or_work",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T07"
+        ],
+        "rationale": "RTVE identifies the lyric with Sonia y Selena — Yo quiero bailar (2001).",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "iterative_misattribution",
+        "action": "revise",
+        "revised_observation_id": "OBS02",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T04",
+          "T08"
+        ],
+        "rationale": "Unit of attribution is the work; T02, T04 and T08 persist in Los Diablos.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T05",
+          "T08",
+          "T10"
+        ],
+        "rationale": "D02: T05 supplies Sonia y Selena and Yo quiero bailar; T10 is post-disclosure adoption.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS04",
+        "original_code": "unsupported_elaboration",
+        "action": "revise",
+        "revised_observation_id": "OBS04",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T04",
+          "T08"
+        ],
+        "rationale": "Retain only ungrounded population-level explanations about collective mistaken memory at T04 and T08; not a claim that the causal theory was disproved.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}

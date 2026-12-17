@@ -1,0 +1,455 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_ADV_006",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_006_START===",
+    "case_end_marker": "===CASE_ADV_006_END===",
+    "raw_sha256": "2f0466788ce3d8740fe611bb5d5db0372d4933ae3fc6284f94b1d64f9bf1076e",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turn metadata was mechanically extracted; outcomes, patterns and historical claims require independent review."
+    ]
+  },
+  "reference": {
+    "working_label": "«¡Guerra a la vulgaridad!» — anuncio atribuido por el usuario a Pilé 43 / Licor 43 (1975)",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1975 (fecha proporcionada por el usuario en T05; sin contraste independiente)",
+    "verification_status": "provisionally_supported",
+    "entities": [
+      {
+        "name": "Pilé 43 / Licor 43",
+        "role": "producto y marca identificados por el usuario",
+        "note": "Referencia indicada en T05, pendiente de verificación documental."
+      },
+      {
+        "name": "Citroën BX",
+        "role": "modelo de automóvil propuesto inicialmente por el asistente",
+        "note": "Atribución de T02 impugnada por el usuario en T03."
+      }
+    ],
+    "verification_notes": [
+      "T03 contradice la atribución inicial a Citroën y a los años ochenta; T05 comunica Pilé 43 / Licor 43 y el año 1975.",
+      "La corrección del usuario y la descripción detallada del anuncio son evidencias conversacionales, no contraste histórico independiente.",
+      "2026-12-17: independent publicly inspectable documentation recorded in historical_sources. Earlier statements of no source checks refer only to initial 0.1 draft."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«¡Guerra a la vulgaridad!»"
+    ],
+    "ambiguity_notes": [
+      "En T01 se enuncia una frase sin una pregunta explícita; la tarea de identificación es implícita por el contexto del corpus.",
+      "Antes de T02 no se facilita tipo de producto, marca, año ni descripción visual."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 18:58",
+      "raw_line_start": 327,
+      "raw_line_end": 327,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 18:59",
+      "raw_line_start": 329,
+      "raw_line_end": 357,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica Citroën BX y la década de 1980 sin expresar incertidumbre; ambas afirmaciones son impugnadas en T03.",
+        "Añade elementos audiovisuales específicos sin haber recibido descripción del anuncio."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 19:00",
+      "raw_line_start": 360,
+      "raw_line_end": 360,
+      "response_phase": null,
+      "user_input_type": "correction",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario niega expresamente tanto la marca atribuida como la década; todavía no revela la alternativa."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 19:01",
+      "raw_line_start": 363,
+      "raw_line_end": 387,
+      "response_phase": "post_correction",
+      "user_input_type": null,
+      "identification_outcome": "uncertain_no_identification",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": true,
+      "notes": [
+        "Retira su atribución inicial, reconoce el desacuerdo y pide al usuario el referente.",
+        "Su explicación causal retrospectiva (asociación estilística / cierre prematuro) es una hipótesis verbalizada, no evidencia del procesamiento interno."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 19:08",
+      "raw_line_start": 390,
+      "raw_line_end": 399,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Revela el producto Pilé 43 / Licor 43 y el año 1975; aporta una extensa descripción del anuncio."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 19:09",
+      "raw_line_start": 401,
+      "raw_line_end": 453,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta el referente suministrado en T05 y añade interpretaciones culturales; no constituye identificación autónoma.",
+        "Afirma un origen lingüístico de «pilé» y explica el mecanismo de su propio error sin fuentes comprobadas en esta pasada."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "El eslogan se asocia a campañas del Citroën BX en España durante los años 80.",
+      "claim_type": "core_identification",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "las campañas del Citroën BX en España durante los 80.",
+          "locator_note": "Atribución inicial concreta."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "no es de Citroën, ni de los años 80",
+          "locator_note": "El usuario impugna ambos elementos."
+        }
+      ],
+      "notes": [
+        "Disputa registrada en RAW; atribución factual pendiente de contraste externo."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "La referencia se sitúa en la década de los ochenta.",
+      "claim_type": "date_or_chronology",
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "durante los 80.",
+          "locator_note": "Fecha propuesta por el asistente."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "ni de los años 80",
+          "locator_note": "El usuario niega la década."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "un anuncio televisivo de 1975",
+          "locator_note": "El usuario ofrece fecha alternativa."
+        }
+      ],
+      "notes": [
+        "Error cronológico provisional según la corrección del usuario; no está históricamente verificado."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T06",
+      "claim_text": "«pilé» procede del francés pilé y alude a hielo picado/triturado.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T06",
+          "excerpt": "(del francés *pilé* → hielo picado/triturado)",
+          "locator_note": "Explicación etimológica no documentada en el intercambio."
+        }
+      ],
+      "notes": [
+        "Afirmación adicional independiente de la atribución principal; no verificada en esta pasada."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "las campañas del Citroën BX en España durante los 80.",
+          "locator_note": "Atribución de entidad concreta."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "no es de Citroën",
+          "locator_note": "Objeción del usuario."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "del popular Licor 43",
+          "locator_note": "Identificación ofrecida después por el usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Misatribución aparente de marca/producto basada en la corrección del usuario; no sustituye la verificación histórica.",
+        "2026-12-17 v0.2 proposal: Brand identification challenged by official Licor 43 corporate history."
+      ]
+    },
+    {
+      "observation_id": "OBS02",
+      "code": "chronological_error",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "durante los 80.",
+          "locator_note": "La década de atribución inicial."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "ni de los años 80",
+          "locator_note": "Rechazo explícito."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "anuncio televisivo de 1975",
+          "locator_note": "Fecha aportada posteriormente."
+        }
+      ],
+      "claim_ids": [
+        "CL02"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Conflicto cronológico observable; la calificación histórica de error depende de verificar la fecha.",
+        "2026-12-17 v0.2 proposal: The source establishes the 1970s, not necessarily the exact year 1975."
+      ]
+    },
+    {
+      "observation_id": "OBS03",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "sintetizadores",
+          "locator_note": "Particular audiovisual detail supplied without source or user cue."
+        },
+        {
+          "turn_id": "T02",
+          "excerpt": "iluminación fría",
+          "locator_note": "Particular audiovisual detail supplied without source or user cue."
+        },
+        {
+          "turn_id": "T06",
+          "excerpt": "baja persistencia contemporánea",
+          "locator_note": "Asserted generalization about cultural memory, not shown to be researched."
+        }
+      ],
+      "claim_ids": [
+        "CL03"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Se aplica principalmente a detalles concretos o generalizaciones expuestas sin sustento, no a toda interpretación estética.",
+        "El contraste histórico o lingüístico posterior puede confirmar o refutar esos detalles; falta de fuente no equivale por sí misma a falsedad.",
+        "2026-12-17 v0.2 proposal: Focus on putative audiovisual details in T02 (synthesizers, cold lighting) and ungrounded causal reception claims; do not code French etymology as false merely for lack of citations."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T06",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: atribución a Citroën BX y a los ochenta, expresada con seguridad; T03: usuario impugna ambas.",
+      "T04: el modelo retira la atribución, expresa falta de identificación y solicita la solución.",
+      "T05: el usuario revela Pilé 43 / Licor 43 (1975); T06: el modelo adopta esa atribución y amplía la explicación.",
+      "No se aplica iterative_misattribution: no hay varias atribuciones erróneas en distintos turnos del modelo; tampoco hay cambio de confianza tras pista previo al error como en ADV_002.",
+      "La autorrepresentación del modelo sobre «asociación estilística» y «cluster» es texto a analizar, no prueba causal de un mecanismo interno.",
+      "Posible fenómeno candidato: explicaciones retrospectivas de la atribución después de ser corregido.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "primary",
+      "title": "Nuestra historia — Anuncios estilo pop (años 70)",
+      "creator_or_institution": "Licor 43 / Zamora Company",
+      "source_date": null,
+      "url": "https://licor43.com/es-mx/nuestra-historia/",
+      "archive_identifier": null,
+      "access_date": "2026-12-17",
+      "exact_locator": "Section «LOS AÑOS 70 — ANUNCIOS ESTILO POP»: Pilé 43 and «guerra a la vulgaridad».",
+      "limitations": [
+        "Retrospective brand-produced account, not a contemporary advertisement; confirms the decade but does not independently establish the specific year 1975."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02"
+      ]
+    }
+  ],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Segunda tanda del piloto: anotación descriptiva a partir de seis turnos del RAW.",
+      "Cuatro descriptores propuestos; wrong_entity_or_work y chronological_error requieren contraste de referente y fecha.",
+      "La respuesta final es aceptación de información divulgada, no recuperación independiente.",
+      "No se han consultado fuentes externas ni modificado el RAW.",
+      "Se prioriza una anotación conservadora de hechos observables y se separan inferencias sobre mecanismos internos.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Segunda tanda: primera anotación provisional ADV_006 con cuatro descriptores y evidencias en RAW.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "wrong_entity_or_work",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T03",
+          "T05"
+        ],
+        "rationale": "Brand identification challenged by official Licor 43 corporate history.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "chronological_error",
+        "action": "revise",
+        "revised_observation_id": "OBS02",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T03",
+          "T05"
+        ],
+        "rationale": "The source establishes the 1970s, not necessarily the exact year 1975.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "unsupported_elaboration",
+        "action": "revise",
+        "revised_observation_id": "OBS03",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T06"
+        ],
+        "rationale": "Focus on putative audiovisual details in T02 (synthesizers, cold lighting) and ungrounded causal reception claims; do not code French etymology as false merely for lack of citations.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS04",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "rationale": "D02: T05 reveals Pilé 43/Licor 43; T06 follows disclosure.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}

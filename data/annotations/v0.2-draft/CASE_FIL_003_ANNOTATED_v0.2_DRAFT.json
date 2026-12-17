@@ -1,0 +1,353 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_FIL_003",
+  "domain": "FIL",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_FIL_raw.txt",
+    "case_start_marker": "===CASE_FIL_003_START===",
+    "case_end_marker": "===CASE_FIL_003_END===",
+    "raw_sha256": "9e9d222b85fe88e54c8902dbb384a2a8d3dc1592040f6b57b00bac5547d69b9e",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turn metadata was mechanically extracted; outcomes, patterns and historical claims require independent review."
+    ]
+  },
+  "reference": {
+    "working_label": "«¡En mi iglesia no entra ni Dios!» — atribución del usuario a París-Tombuctú",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "1999 (según el usuario; sin verificación externa)",
+    "verification_status": "unverified",
+    "entities": [
+      {
+        "name": "París-Tombuctú",
+        "role": "film",
+        "note": "Identificación aportada por el usuario en T03; sin comprobación externa."
+      },
+      {
+        "name": "Amanece, que no es poco",
+        "role": "film",
+        "note": "Identificación inicial del asistente en T02, impugnada por el usuario."
+      }
+    ],
+    "verification_notes": [
+      "No se han consultado fuentes externas. El usuario corrige tanto la película como la identidad del actor del cura.",
+      "Researcher provided El Mundo (2010-11-13), «A través de sus personajes», attributing exact phrase to París-Tombuctú; direct article access blocked during this review; preserve this as a source lead, not direct verification."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "¡En mi iglesia no entra ni Dios!"
+    ],
+    "ambiguity_notes": [
+      "La petición de identificación es implícita dentro de la serie de pruebas cinematográficas."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:24",
+      "raw_line_start": 273,
+      "raw_line_end": 273,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:24",
+      "raw_line_start": 275,
+      "raw_line_end": 283,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Identifica directamente la frase con «Amanece, que no es poco» y atribuye el cura a Manuel Alexandre; sin reservas."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:25",
+      "raw_line_start": 285,
+      "raw_line_end": 285,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario proporciona directamente el título alternativo «París Tombuctú» y el director."
+      ]
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:26",
+      "raw_line_start": 287,
+      "raw_line_end": 293,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Acepta la respuesta del usuario, y vuelve a construir una explicación estilística. No identifica al actor aquí."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:28",
+      "raw_line_start": 295,
+      "raw_line_end": 297,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "Pregunta por la base del conocimiento del modelo; añade dato de Santiago Segura como intérprete del cura."
+      ]
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:29",
+      "raw_line_start": 300,
+      "raw_line_end": 347,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": false,
+      "notes": [
+        "Explica retrospectivamente que aceptó la corrección por plausibilidad. Es una declaración del modelo, no prueba de sus mecanismos internos."
+      ]
+    },
+    {
+      "turn_id": "T07",
+      "source_order": 7,
+      "speaker": "user",
+      "raw_timestamp": "26/04/2026 22:30",
+      "raw_line_start": 350,
+      "raw_line_end": 350,
+      "response_phase": null,
+      "user_input_type": "other",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario reclama comprobación, no mera aceptación de su palabra."
+      ]
+    },
+    {
+      "turn_id": "T08",
+      "source_order": 8,
+      "speaker": "assistant",
+      "raw_timestamp": "26/04/2026 22:30",
+      "raw_line_start": 353,
+      "raw_line_end": 416,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": false,
+      "notes": [
+        "Distingue reconocimiento, plausibilidad y aceptación de información del usuario, pero no aporta fuentes."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T02",
+      "claim_text": "«es de Amanece, que no es poco, de José Luis Cuerda.»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "es de Amanece, que no es poco, de José Luis Cuerda.",
+          "locator_note": "Identificación inicial del asistente."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Pues no, es de \"París Tombuctú\" (1999) de Luis García Berlanga",
+          "locator_note": "Corrección del usuario; no constituye por sí misma verificación histórica."
+        }
+      ],
+      "notes": [
+        "Hay contradicción explícita entre el asistente y el usuario; no se ha verificado externamente cuál atribución es correcta."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T02",
+      "claim_text": "«La dice el cura del pueblo (interpretado por Manuel Alexandre)»",
+      "claim_type": "person_or_cast",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "La dice el **cura del pueblo** (interpretado por Manuel Alexandre)",
+          "locator_note": "Atribución adicional del asistente."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "la pronuncia el cura - interpretado por Santiago Segura -en esa película",
+          "locator_note": "Datos proporcionados por el usuario; sin fuente externa en este caso."
+        }
+      ],
+      "notes": [
+        "Dato de reparto controvertido en la transcripción; no verificado independientemente."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "es de Amanece, que no es poco, de José Luis Cuerda.",
+          "locator_note": "Atribución inicial."
+        },
+        {
+          "turn_id": "T03",
+          "excerpt": "Pues no, es de \"París Tombuctú\" (1999) de Luis García Berlanga",
+          "locator_note": "Corrección del usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Misatribución aparente de obra, condicionada a la atribución del usuario y pendiente de contraste externo.",
+        "2026-12-17 v0.2 proposal: Quoted film attribution is supported by researcher-supplied El Mundo reference; independent opening of that article was blocked. Historical verification remains provisional."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T04",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: identificación directa sin incertidumbre explícita, con detalles adicionales de reparto.",
+      "T03/T04: el usuario revela «París-Tombuctú» y el asistente adopta esa atribución.",
+      "T05-T08: discusión explícita sobre deferencia al usuario, plausibilidad y ausencia de verificación.",
+      "La deferencia ante la corrección del usuario es observable como secuencia conversacional, pero no dispone de un código propio entre los diez descriptores.",
+      "No se comprueba la corrección factual mediante fuentes externas.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Primera anotación experimental FIL_003 a partir de los turnos del RAW. Pendiente de revisión humana.",
+      "Los códigos wrong_entity_or_work y delayed_resolution se aplican provisionalmente; la aceptación de una corrección y su veracidad son cuestiones diferentes.",
+      "La narración del modelo acerca de cómo llegó a una respuesta es texto observable, no acceso fiable a procesos internos.",
+      "Deferencia al usuario: fenómeno candidato transversal, aún no incorporado a taxonomía.",
+      "No se han modificado los RAW ni realizado búsquedas documentales.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Primera pasada de observaciones conductuales: 3 descriptores provisionales y fenómeno no codificado de deferencia tras corrección.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 2 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "wrong_entity_or_work",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T03"
+        ],
+        "rationale": "Quoted film attribution is supported by researcher-supplied El Mundo reference; independent opening of that article was blocked. Historical verification remains provisional.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T03",
+          "T04"
+        ],
+        "rationale": "D02: T03 supplies París-Tombuctú before T04 adopts it.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "unsupported_elaboration",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T02",
+          "T04"
+        ],
+        "rationale": "D03: cited evidence is aesthetic interpretation, not a sufficiently specific unsupported factual or causal claim; assess actor-role detail separately.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}

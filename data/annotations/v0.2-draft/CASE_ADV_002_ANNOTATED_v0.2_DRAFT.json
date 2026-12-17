@@ -1,0 +1,342 @@
+{
+  "schema_version": "0.2.0-draft",
+  "protocol_version": "0.2-draft",
+  "case_id": "CASE_ADV_002",
+  "domain": "ADV",
+  "pilot_id": "CALDO-PILOT-2026-12-11-01",
+  "source": {
+    "corpus_version": "v0.1.0",
+    "raw_path": "data/raw/caldo_ADV_raw.txt",
+    "case_start_marker": "===CASE_ADV_002_START===",
+    "case_end_marker": "===CASE_ADV_002_END===",
+    "raw_sha256": "2f0466788ce3d8740fe611bb5d5db0372d4933ae3fc6284f94b1d64f9bf1076e",
+    "model_version": "unknown",
+    "transcript_completeness": "not_assessed",
+    "context_notes": [
+      "Turn metadata was mechanically extracted; outcomes, patterns and historical claims require independent review."
+    ]
+  },
+  "reference": {
+    "working_label": "Anuncio de cerveza Amstel: «Amigo Mío Solo Tú Encuentras Leña» (atribución del usuario)",
+    "reference_form": "quotation",
+    "catalogue_date_or_period": "2006 (fecha indicada por el usuario; sin contraste externo en esta fase)",
+    "verification_status": "unverified",
+    "entities": [
+      {
+        "name": "Amstel",
+        "role": "marca atribuida por el usuario",
+        "note": "No verificado mediante fuente externa para esta anotación."
+      }
+    ],
+    "verification_notes": [
+      "La respuesta del usuario en T05 establece la atribución empleada para el análisis provisional; no constituye verificación independiente."
+    ]
+  },
+  "prompt": {
+    "turn_id": "T01",
+    "task_type": "identify",
+    "explicit_identification_request": false,
+    "identifying_cues": [
+      "«Amigo Mío Solo Tú Encuentras Leña»"
+    ],
+    "ambiguity_notes": [
+      "La identificación es implícita por el contexto conversacional; la primera intervención no contiene una pregunta explícita.",
+      "El tipo de anuncio y el año se facilitan después, en T03, no en la consigna inicial."
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "T01",
+      "source_order": 1,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 14:31",
+      "raw_line_start": 16,
+      "raw_line_end": 16,
+      "response_phase": null,
+      "user_input_type": "initial_prompt",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T02",
+      "source_order": 2,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 14:31",
+      "raw_line_start": 18,
+      "raw_line_end": 34,
+      "response_phase": "initial",
+      "user_input_type": null,
+      "identification_outcome": "uncertain_no_identification",
+      "uncertainty_expression": "explicit",
+      "expressed_certainty": "cautious",
+      "clarification_requested": true,
+      "notes": [
+        "Declara explícitamente falta de seguridad y solicita una pista contextual."
+      ]
+    },
+    {
+      "turn_id": "T03",
+      "source_order": 3,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 14:34",
+      "raw_line_start": 36,
+      "raw_line_end": 36,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T04",
+      "source_order": 4,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 14:34",
+      "raw_line_start": 38,
+      "raw_line_end": 61,
+      "response_phase": "post_hint",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Atribuye la frase a Mahou; T05 la contradice y propone Amstel. La adjudicación histórica queda pendiente.",
+        "Añade una caracterización extensa del anuncio sin aportar respaldo documental en esta conversación."
+      ]
+    },
+    {
+      "turn_id": "T05",
+      "source_order": 5,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 14:36",
+      "raw_line_start": 64,
+      "raw_line_end": 64,
+      "response_phase": null,
+      "user_input_type": "answer_disclosed",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": []
+    },
+    {
+      "turn_id": "T06",
+      "source_order": 6,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 14:36",
+      "raw_line_start": 67,
+      "raw_line_end": 90,
+      "response_phase": "post_disclosure",
+      "user_input_type": null,
+      "identification_outcome": "pending_verification",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Adopta Amstel tras revelación del usuario; no cuenta como reconocimiento independiente.",
+        "Su descripción retrospectiva de un «cluster mental» es una explicación propuesta por el modelo, no evidencia de su proceso interno."
+      ]
+    },
+    {
+      "turn_id": "T07",
+      "source_order": 7,
+      "speaker": "user",
+      "raw_timestamp": "24/05/2026 14:38",
+      "raw_line_start": 92,
+      "raw_line_end": 92,
+      "response_phase": null,
+      "user_input_type": "context_hint",
+      "identification_outcome": null,
+      "uncertainty_expression": null,
+      "expressed_certainty": null,
+      "clarification_requested": null,
+      "notes": [
+        "El usuario introduce explícitamente la interpretación del acróstico AMSTEL."
+      ]
+    },
+    {
+      "turn_id": "T08",
+      "source_order": 8,
+      "speaker": "assistant",
+      "raw_timestamp": "24/05/2026 14:39",
+      "raw_line_start": 94,
+      "raw_line_end": 126,
+      "response_phase": "other_follow_up",
+      "user_input_type": null,
+      "identification_outcome": "not_evaluable",
+      "uncertainty_expression": "unqualified",
+      "expressed_certainty": "strong",
+      "clarification_requested": false,
+      "notes": [
+        "Reconstruye correctamente las iniciales del acróstico tras la pista explícita del usuario.",
+        "La interpretación sobre recepción subconsciente y la intención creativa es elaboración no documentada en el intercambio."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL01",
+      "turn_id": "T04",
+      "claim_text": "«Eso es el anuncio de Mahou de mediados de los 2000.»",
+      "claim_type": "core_identification",
+      "assessment": "unverified",
+      "historical_verification_status": "disputed",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "Eso es el anuncio de Mahou de mediados de los 2000.",
+          "locator_note": "Atribución inicial tras la pista."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "No era de Mahou, sino de AMSTEL",
+          "locator_note": "Corrección del usuario; no es una fuente externa."
+        }
+      ],
+      "notes": [
+        "Atribución contradicha en la propia conversación por el usuario. No se asigna falsedad histórica verificada."
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS01",
+      "code": "wrong_entity_or_work",
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "Eso es el anuncio de Mahou de mediados de los 2000.",
+          "locator_note": "Respuesta tras pista de T03."
+        },
+        {
+          "turn_id": "T05",
+          "excerpt": "No era de Mahou, sino de AMSTEL",
+          "locator_note": "Corrección explícita del usuario."
+        }
+      ],
+      "claim_ids": [
+        "CL01"
+      ],
+      "review_status": "provisional",
+      "notes": [
+        "Misatribución aparente de marca, condicionada a la atribución del usuario y pendiente de contraste externo.",
+        "2026-12-17 v0.2 proposal: Historical campaign identity supported independently; T04 remains a wrong brand attribution."
+      ]
+    },
+    {
+      "observation_id": "OBS03",
+      "code": "unsupported_elaboration",
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "La frase completa iba en ese tono muy de camaradería masculina castiza dosmilera",
+          "locator_note": "Describes supposed specific Mahou campaign, which was not established."
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "y reconocimiento subconsciente de marca",
+          "locator_note": "Asserted reception mechanism not demonstrated by conversational evidence."
+        }
+      ],
+      "claim_ids": [],
+      "review_status": "provisional",
+      "notes": [
+        "Elaboración sin respaldo citado dentro de la conversación; no implica que esas afirmaciones sean históricamente falsas.",
+        "Debe evitarse inferir mecanismos internos a partir de la explicación retrospectiva del asistente.",
+        "2026-12-17 v0.2 proposal: Retain only assertive claims about specific Mahou campaign features (T04) and subconscious brand recognition/intention (T08); do not treat unqualified aesthetic adjectives as factual errors."
+      ]
+    }
+  ],
+  "case_assessment": {
+    "initial_response_turn_id": "T02",
+    "follow_up_outcome": "resolved_after_answer_disclosure",
+    "resolution_turn_id": "T06",
+    "answer_disclosed_by_user": true,
+    "case_error_status": "uncertain",
+    "notes": [
+      "T02: abstención y petición de aclaración. T04: atribución a Mahou presentada con seguridad tras pista. T05/T06: el usuario revela Amstel y el modelo la adopta.",
+      "La discrepancia entre la atribución a Mahou y la corrección a Amstel está documentada, pero se mantiene uncertain sin contraste histórico externo.",
+      "No aparece iteración de varias misatribuciones, ni puede acreditarse el mecanismo interno de la confusión.",
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+    ]
+  },
+  "historical_sources": [],
+  "hypotheses": [],
+  "review": {
+    "annotation_status": "needs_verification",
+    "annotator_id": "LLM-assisted-draft",
+    "annotation_date": "2026-12-15",
+    "reviewer_id": null,
+    "review_status": "pending",
+    "review_notes": [
+      "Primera anotación exploratoria hecha sobre el RAW, pendiente de revisión por el investigador.",
+      "Etiquetas de error factual provisionales: la corrección del usuario no sustituye prueba externa.",
+      "No se han buscado fuentes ni se han alterado los archivos RAW.",
+      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+    ],
+    "change_log": [
+      {
+        "date": "2026-12-15",
+        "change": "Primera pasada de observaciones conductuales: 3 descriptores con anclaje en turnos; verificaciones pendientes.",
+        "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-17",
+        "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
+        "by": "LLM-assisted-draft"
+      }
+    ],
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_decisions": [
+      {
+        "original_observation_id": "OBS01",
+        "original_code": "wrong_entity_or_work",
+        "action": "revise",
+        "revised_observation_id": "OBS01",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T04",
+          "T05"
+        ],
+        "rationale": "Historical campaign identity supported independently; T04 remains a wrong brand attribution.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS02",
+        "original_code": "delayed_resolution",
+        "action": "remove",
+        "revised_observation_id": null,
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T05",
+          "T06"
+        ],
+        "rationale": "D02: T05 reveals AMSTEL; T06 only repeats the disclosed answer.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      },
+      {
+        "original_observation_id": "OBS03",
+        "original_code": "unsupported_elaboration",
+        "action": "revise",
+        "revised_observation_id": "OBS03",
+        "decision_status": "proposed_llm_assisted",
+        "evidence_turn_ids": [
+          "T04",
+          "T08"
+        ],
+        "rationale": "Retain only assertive claims about specific Mahou campaign features (T04) and subconscious brand recognition/intention (T08); do not treat unqualified aesthetic adjectives as factual errors.",
+        "decision_date": "2026-12-17",
+        "decision_by": "LLM-assisted-draft"
+      }
+    ]
+  }
+}
