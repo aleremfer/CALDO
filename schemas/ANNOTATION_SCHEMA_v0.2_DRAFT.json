@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/aleremfer/CALDO/main/schemas/ANNOTATION_SCHEMA_v0.2_DRAFT.json",
+  "title": "CALDO — Individual Case Annotation (v0.2-draft)",
+  "description": "Draft 0.2.0 schema for individual case annotations under Annotation Protocol 0.2-draft. Structural checks only: no historical truth, source authenticity, cross-array references, independence of review, or evidence sufficiency is proven by schema validation. Original 0.1.0-draft remains unchanged.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "protocol_version",
+    "case_id",
+    "domain",
+    "pilot_id",
+    "source",
+    "reference",
+    "prompt",
+    "turns",
+    "claims",
+    "observations",
+    "case_assessment",
+    "historical_sources",
+    "hypotheses",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0-draft",
+      "description": "Revision of this machine-readable schema, independent of the protocol and corpus versions."
+    },
+    "protocol_version": {
+      "const": "0.2-draft"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^CASE_(ADV|FIL|MUS|CUL)_(00[1-9]|0[1-9][0-9]|[1-9][0-9]{2})$"
+    },
+    "domain": {
+      "enum": [
+        "ADV",
+        "FIL",
+        "MUS",
+        "CUL"
+      ]
+    },
+    "pilot_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Null for a case outside the pilot; no implicit selection of non-pilot cases."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "corpus_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Archived or working dataset version; v0.1.0 for the pilot.",
+          "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "raw_path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path in the CALDO repository, not the uploaded local filename.",
+          "pattern": "^data/raw/caldo_(ADV|FIL|MUS|CUL)_raw\\.txt$"
+        },
+        "case_start_marker": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^===CASE_(ADV|FIL|MUS|CUL)_[0-9]{3}_START===$"
+        },
+        "case_end_marker": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^===CASE_(ADV|FIL|MUS|CUL)_[0-9]{3}_END===$"
+        },
+        "raw_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Hash of a specified full RAW file; null when not yet calculated.",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "model_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Use \"unknown\" unless independently documented."
+        },
+        "transcript_completeness": {
+          "enum": [
+            "not_assessed",
