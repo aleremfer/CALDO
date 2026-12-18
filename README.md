@@ -8,6 +8,40 @@ CALDO currently brings together **200 documented cases drawn from Spanish popula
 
 The project is conceived as a small-scale, independently  developed research resource combining structured observation with close  qualitative reading. It is not presented as a representative sample of  Spanish culture, a comprehensive benchmark, or evidence that all  language models behave in the same way.
 
+
+
+<!-- CALDO pilot guide -->
+## Research guide · corpus and annotation pilot
+
+The [archived v0.1.0 corpus](https://doi.org/10.5281/zenodo.25090865) contains **200 cases**. The [v0.2 draft](data/annotations/v0.2-draft/README.md) adds annotations for **20 of those same cases**, five per domain. The draft is under development. The archived DOI identifies the baseline corpus.
+
+The pilot asks how to distinguish an identification after a hint from a response that repeats an answer supplied by the user. For a worked example, follow the hints and proposed identifications in [MUS_042](data/annotations/v0.2-draft/CASE_MUS_042_ANNOTATED_v0.2_DRAFT.json).
+
+| To explore | Start here |
+| --- | --- |
+| Collection, units and limitations | [Dataset card](DATASET_CARD.md) |
+| Why these cases were chosen | [Pre-annotation selection record](docs/methodology/PILOT_SELECTION.md) |
+| How claims and observations were coded | [Draft protocol](docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md) and [decision log](docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md) |
+| How to check the files | [Validation guide](docs/tools/VALIDATE_ANNOTATIONS.md) and [manifest](data/annotations/v0.2-draft/VALIDATION_MANIFEST.json) |
+| Changes and independent review | [Changelog](CHANGELOG.md) and [contribution guide](CONTRIBUTING.md) |
+
+The pilot contains 117 turns, 76 claims and 30 active observations. All 20 LLM-assisted annotations await independent review. **Observation counts cannot establish an error rate.** Keep these counts separate from exploratory labels in the original corpus.
+
+### Reproduce the checks
+
+From the repository root in a fresh checkout with Python 3.11 on Linux or macOS, run the corpus check first, then the pilot validator and its regression tests.
+
+```sh
+python3 -m venv .venv-pilot
+.venv-pilot/bin/python -m pip install -r requirements.txt -r requirements-pilot.txt
+.venv-pilot/bin/python scripts/build_and_validate.py --check
+.venv-pilot/bin/python scripts/validate_annotations.py
+.venv-pilot/bin/python -m unittest discover -s tests -p test_validate_annotations.py -v
+```
+
+Record the output of `git rev-parse HEAD` when citing a working revision. A successful run can include review notices. Historical claims still require source checks.
+<!-- /CALDO pilot guide -->
+
 ## Why cultural anchors matter
 
 A  cultural reference can be perfectly intelligible at the level of  vocabulary and still remain obscure at the level of shared experience. A  few words from an old advertisement may evoke a particular campaign; a  line of dialogue may immediately identify a film to someone who has seen  it; an apparently ordinary expression may be inseparable from a  television personality, a public controversy, or a remembered moment.
