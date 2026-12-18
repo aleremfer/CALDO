@@ -14,6 +14,7 @@ env/
 .DS_Store
 
 # Resultados experimentales locales
-output/
-annotations/
-CALDO_pattern_pilot/
+/output/
+/annotations/
+/CALDO_pattern_pilot/
+/.venv-pilot/
