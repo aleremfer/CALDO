@@ -1,17 +1,39 @@
-# CALDO — v0.2-draft pilot annotations (8 cases)
+# CALDO — v0.2-draft pilot annotations (20 cases)
 
-**Status:** LLM-assisted proposed revision, not independently adjudicated. Date: 2026-12-17.
+**Updated 2026-12-18** · Pilot `CALDO-PILOT-2026-12-11-01`
 
-This directory contains 8 per-case annotations derived from the unmodified `CASE_*_ANNOTATED_PROVISIONAL.json` inputs. These are new outputs, not replacements of any RAW or provisional annotation. The original source corpus remains v0.1.0.
+All 20 selected cases have an LLM-assisted draft annotation. **Independent review is pending for all 20 cases** (`review.review_status` = `pending`).
 
-- 61 turn records, 24 original descriptive observations.
-- 9 proposed removals from the active observation arrays (7 `delayed_resolution`, 2 `unsupported_elaboration`).
-- 15 proposed active observations; **they are not 15 verified errors**.
-- Removed records are preserved as crosswalks in `review.adjudication_decisions`. Observation IDs are retained without renumbering.
-- `iterative_misattribution` records `persistence` for MUS_002 and `replacement` for MUS_017.
-- Some independently inspected sources are entered as evidence with explicit limitations. Remaining historical assertions are pending.
-- All cases validate against `schemas/ANNOTATION_SCHEMA_v0.2_DRAFT.json`, with additional internal reference checks and SHA-256 matches against local four-domain RAW files.
+Each `CASE_*_ANNOTATED_v0.2_DRAFT.json` file covers one conversation. The annotations preserve the original RAW transcripts and earlier provisional files. The source corpus remains at v0.1.0.
 
-**Important:** `review.review_status` remains `pending`, and all decisions are `proposed_llm_assisted`. Structural checks and self-review are not independent annotation.
+## Pilot coverage
 
-See `VALIDATION_MANIFEST.json` for per-file SHA-256 values, source correspondence and counts. Evidence URLs should be archived and revisited before a stable release.
+| Domain | Cases | Turns | Claims | Active observations |
+| --- | ---: | ---: | ---: | ---: |
+| Advertising (ADV) | 5 | 28 | 12 | 6 |
+| Popular culture (CUL) | 5 | 24 | 19 | 10 |
+| Film (FIL) | 5 | 23 | 12 | 4 |
+| Music (MUS) | 5 | 42 | 20 | 10 |
+| **Total** | **20** | **117** | **63** | **30** |
+
+Counts reflect the entries in each file’s `turns`, `claims` and `observations` arrays. Fifteen cases contain at least one active observation. Five contain none.
+
+## Interpreting the counts
+
+An observation describes a feature of the exchange. Several observations can concern the same claim, and some record wording variants or later identification. For example, in [MUS_042](CASE_MUS_042_ANNOTATED_v0.2_DRAFT.json), the model names four incorrect performers before identifying the band after several hints. The annotation records both the repeated misattribution and the later resolution.
+
+**The 30 observations cannot be counted as 30 verified errors.** The pilot uses a purposive selection of five cases per domain to test the annotation protocol. These counts do not estimate model accuracy across the 200-case corpus.
+
+## Revision history
+
+The first eight cases were revised from `CASE_*_ANNOTATED_PROVISIONAL.json` files. They contain 61 turns. Of 24 original observations, the draft retains 15 and proposes removing nine from the active arrays (seven `delayed_resolution` and two `unsupported_elaboration`). The original observation IDs and the reasons for removal remain available in `review.adjudication_decisions`. The `iterative_misattribution` records distinguish `persistence` in MUS_002 from `replacement` in MUS_017.
+
+The remaining 12 cases add 56 turns and 15 active observations. The removal counts above apply only to the first eight cases.
+
+## Validation and evidence
+
+All 20 draft files passed validation against the [draft annotation schema](../../../schemas/ANNOTATION_SCHEMA_v0.2_DRAFT.json). Their case IDs are unique and match the pilot selection, with five cases in each domain.
+
+Check the case list in [VALIDATION_MANIFEST.json](VALIDATION_MANIFEST.json) before using its hashes or validation results. The original manifest covers only the first eight cases. File-level checks apply only to the files listed in the manifest.
+
+Schema validation checks structure. Historical claims, quotations and source attributions still require independent review. Consult each case’s verification notes and source limitations, and revisit and archive evidence URLs before a stable release.
