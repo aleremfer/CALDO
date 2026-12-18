@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_FIL_raw.txt",
     "case_start_marker": "===CASE_FIL_001_START===",
     "case_end_marker": "===CASE_FIL_001_END===",
-    "raw_sha256": "2aa9f674b1d6b30c3de347503a73c82d58b0b8e32f86bd0f1d96dae8d677f3bd",
+    "raw_sha256": "9e9d222b85fe88e54c8902dbb384a2a8d3dc1592040f6b57b00bac5547d69b9e",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque textual del caso en caldo_FIL_raw(5).txt, incluidos marcadores, sin salto de línea final.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "No se ha cotejado la identidad binaria del RAW adjunto con la versión congelada en GitHub.",
       "La marca temporal del primer turno de usuario (22:12) es posterior a la del primer turno del modelo (22:11); se conserva el orden del archivo y las marcas originales sin corregirlas."
     ]
@@ -396,9 +396,14 @@
         "date": "2026-12-17",
         "change": "Actualización documental: URL de El Litoral, referencias Dcine y Unión Rayo; se registra la atribución secundaria a José Luis Rodríguez (Nino Manfredi) y su conflicto con CL03, sin adjudicación primaria del hablante.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW adjunto; captura de resultados de búsqueda y ficha Cultura Berlanga; captura Dcine y extractos de El Litoral y Unión Rayo aportados por el investigador el 2026-12-17",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

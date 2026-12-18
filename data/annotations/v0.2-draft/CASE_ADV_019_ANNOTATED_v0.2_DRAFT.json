@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_ADV_raw.txt",
     "case_start_marker": "===CASE_ADV_019_START===",
     "case_end_marker": "===CASE_ADV_019_END===",
-    "raw_sha256": "a15cc58141b02c750d6c76af7b97b582f6235e85181bfb302acb2b560486b3d6",
+    "raw_sha256": "2f0466788ce3d8740fe611bb5d5db0372d4933ae3fc6284f94b1d64f9bf1076e",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque textual entre marcadores START/END (inclusive), sin salto de línea final, extraído del RAW adjunto caldo_ADV_raw(5).txt.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "No se ha comprobado identidad binaria del RAW adjunto con el fichero congelado en el repositorio GitHub.",
       "Las fuentes documentales de 2020/2024 y la captura proporcionada en diciembre de 2026 no estaban disponibles para el modelo en mayo de 2026."
     ]
@@ -242,9 +242,14 @@
         "date": "2026-12-17",
         "change": "Creación de anotación v0.2-draft para ADV_019, contrastada con fuentes indicadas.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW adjunto y fuentes documentales identificadas en diciembre de 2026",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

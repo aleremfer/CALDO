@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_FIL_raw.txt",
     "case_start_marker": "===CASE_FIL_020_START===",
     "case_end_marker": "===CASE_FIL_020_END===",
-    "raw_sha256": "cba758666b5ebcdf0e307a944ccc2377f43f322fdc4b8513d8faf86153642444",
+    "raw_sha256": "9e9d222b85fe88e54c8902dbb384a2a8d3dc1592040f6b57b00bac5547d69b9e",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque entre marcadores START/END inclusive (sin salto de línea final), calculado sobre caldo_FIL_raw.txt adjunto; identidad binaria con el RAW congelado en GitHub no comprobada.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "El corpus de cine incluye una instrucción conversacional previa a FIL_001 que favorece respuestas directas; no se puede asumir independencia de casos o ausencia de condicionamiento previo.",
       "Se conserva la errata «Fernado» del turno T01, sin normalizar el RAW."
     ]
@@ -287,9 +287,14 @@
         "date": "2026-12-17",
         "change": "Creación de anotación v0.2-draft de FIL_020 con cuatro turnos, tres claims, cero observaciones y referencias documentales.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW de cine y fuentes indicadas en la revisión FIL_020",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

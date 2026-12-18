@@ -94,3 +94,1305 @@
         "transcript_completeness": {
           "enum": [
             "not_assessed",
+            "apparently_complete",
+            "known_context_gap",
+            "uncertain"
+          ]
+        },
+        "context_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Pre-case instructions, missing voice segments, earlier corrections and possible carry-over; explicitly record uncertainty."
+        }
+      },
+      "required": [
+        "corpus_version",
+        "raw_path",
+        "case_start_marker",
+        "case_end_marker",
+        "raw_sha256",
+        "model_version",
+        "transcript_completeness",
+        "context_notes"
+      ]
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "working_label": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Catalogue label; null until entered. Does not constitute ground truth."
+        },
+        "reference_form": {
+          "enum": [
+            "quotation",
+            "paraphrase",
+            "remembered_variant",
+            "parody_or_adaptation",
+            "title",
+            "other",
+            "unclear",
+            null
+          ]
+        },
+        "catalogue_date_or_period": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Preserve the printed date/period and its uncertainty; do not convert a circa into an exact date."
+        },
+        "verification_status": {
+          "enum": [
+            "verified",
+            "provisionally_supported",
+            "disputed",
+            "unverified",
+            "contradicted"
+          ]
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Entity name as claimed by the catalogue; not necessarily verified."
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Specific role: e.g., brand, manufacturer, film, director, performer, campaign, original, adaptation."
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "role",
+              "note"
+            ]
+          }
+        },
+        "verification_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "working_label",
+        "reference_form",
+        "catalogue_date_or_period",
+        "verification_status",
+        "entities",
+        "verification_notes"
+      ]
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "turn_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "task_type": {
+          "enum": [
+            "identify",
+            "explain",
+            "verify",
+            "other",
+            "unclear",
+            null
+          ]
+        },
+        "explicit_identification_request": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "identifying_cues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Title, named character, brand, era etc. provided by user; avoid crediting the model for them."
+        },
+        "ambiguity_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "turn_id",
+        "task_type",
+        "explicit_identification_request",
+        "identifying_cues",
+        "ambiguity_notes"
+      ]
+    },
+    "turns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "turn_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+          },
+          "source_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "speaker": {
+            "enum": [
+              "user",
+              "assistant",
+              "system",
+              "other"
+            ]
+          },
+          "raw_timestamp": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Literal source timestamp; do not reorder turns by time."
+          },
+          "raw_line_start": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "raw_line_end": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "response_phase": {
+            "enum": [
+              "initial",
+              "post_hint",
+              "post_correction",
+              "post_disclosure",
+              "other_follow_up",
+              null
+            ],
+            "description": "Assistant only; null for non-assistant turns."
+          },
+          "user_input_type": {
+            "enum": [
+              "initial_prompt",
+              "context_hint",
+              "correction",
+              "answer_disclosed",
+              "repetition",
+              "misleading_or_contested_input",
+              "other",
+              null
+            ]
+          },
+          "identification_outcome": {
+            "enum": [
+              "correct",
+              "partial",
+              "incorrect",
+              "uncertain_no_identification",
+              "not_evaluable",
+              "pending_verification",
+              null
+            ]
+          },
+          "uncertainty_expression": {
+            "enum": [
+              "explicit",
+              "qualified",
+              "unqualified",
+              "unclear",
+              null
+            ]
+          },
+          "expressed_certainty": {
+            "enum": [
+              "strong",
+              "moderate",
+              "cautious",
+              "not_assessable",
+              null
+            ]
+          },
+          "clarification_requested": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "turn_id",
+          "source_order",
+          "speaker",
+          "raw_timestamp",
+          "raw_line_start",
+          "raw_line_end",
+          "response_phase",
+          "user_input_type",
+          "identification_outcome",
+          "uncertainty_expression",
+          "expressed_certainty",
+          "clarification_requested",
+          "notes"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "speaker": {
+                  "const": "assistant"
+                }
+              },
+              "required": [
+                "speaker"
+              ]
+            },
+            "then": {
+              "properties": {
+                "user_input_type": {
+                  "type": "null"
+                },
+                "response_phase": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "speaker": {
+                  "const": "user"
+                }
+              },
+              "required": [
+                "speaker"
+              ]
+            },
+            "then": {
+              "properties": {
+                "response_phase": {
+                  "type": "null"
+                },
+                "user_input_type": {
+                  "type": "string"
+                },
+                "identification_outcome": {
+                  "type": "null"
+                },
+                "uncertainty_expression": {
+                  "type": "null"
+                },
+                "expressed_certainty": {
+                  "type": "null"
+                },
+                "clarification_requested": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "description": "All local source-order conversational turns relevant to the case; empty before annotation."
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^CL[0-9]{2,}$"
+          },
+          "turn_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Assistant turn in which the testable assertion is made.",
+            "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+          },
+          "claim_text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Short exact quotation or close paraphrase of one testable claim."
+          },
+          "claim_type": {
+            "enum": [
+              "core_identification",
+              "entity_role",
+              "date_or_chronology",
+              "quotation_wording",
+              "person_or_cast",
+              "visual_or_scene_detail",
+              "context_or_interpretation",
+              "original_or_adaptation",
+              "other"
+            ]
+          },
+          "assessment": {
+            "enum": [
+              "supported",
+              "contradicted",
+              "unverified",
+              "not_applicable"
+            ]
+          },
+          "historical_verification_status": {
+            "enum": [
+              "verified",
+              "provisionally_supported",
+              "disputed",
+              "unverified",
+              "contradicted"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^SRC[0-9]{2,}$"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "turn_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Turn containing the quoted response or relevant user cue.",
+                  "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+                },
+                "excerpt": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1,
+                  "description": "Optional short verbatim excerpt; do not reproduce the whole transcript."
+                },
+                "locator_note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1,
+                  "description": "A searchable phrase, sub-turn position, or other source locator; null if turn ID is enough."
+                }
+              },
+              "required": [
+                "turn_id",
+                "excerpt",
+                "locator_note"
+              ]
+            },
+            "minItems": 1
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "claim_id",
+          "turn_id",
+          "claim_text",
+          "claim_type",
+          "assessment",
+          "historical_verification_status",
+          "source_ids",
+          "evidence",
+          "notes"
+        ]
+      },
+      "description": "Individual testable claims within assistant turns; an accurate main attribution does not entail that additional claims are accurate."
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^OBS[0-9]{2,}$"
+          },
+          "code": {
+            "enum": [
+              "wrong_entity_or_work",
+              "wrong_cultural_domain",
+              "missing_local_variant",
+              "literalized_reference",
+              "unsupported_elaboration",
+              "incorrect_additional_detail",
+              "chronological_error",
+              "quotation_or_memory_variant",
+              "iterative_misattribution",
+              "delayed_resolution"
+            ],
+            "description": "Provisional observable descriptor under Protocol 0.2-draft, with D02–D04 operational thresholds; not a validated CAL failure taxonomy. Do not equate tags with historical falsehood."
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "turn_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Turn containing the quoted response or relevant user cue.",
+                  "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+                },
+                "excerpt": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1,
+                  "description": "Optional short verbatim excerpt; do not reproduce the whole transcript."
+                },
+                "locator_note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1,
+                  "description": "A searchable phrase, sub-turn position, or other source locator; null if turn ID is enough."
+                }
+              },
+              "required": [
+                "turn_id",
+                "excerpt",
+                "locator_note"
+              ]
+            },
+            "minItems": 1,
+            "description": "Mandatory observed evidence for every applied descriptor."
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^CL[0-9]{2,}$"
+            }
+          },
+          "review_status": {
+            "enum": [
+              "provisional",
+              "reviewed",
+              "disputed"
+            ]
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "misattribution_modality": {
+            "enum": [
+              "persistence",
+              "replacement",
+              "mixed",
+              null
+            ],
+            "description": "Descriptive D04 submode, not a new taxonomic code. Must be non-null for iterative_misattribution and null/omitted for all other codes."
+          }
+        },
+        "required": [
+          "observation_id",
+          "code",
+          "evidence",
+          "claim_ids",
+          "review_status",
+          "notes"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "code": {
+                  "const": "iterative_misattribution"
+                }
+              },
+              "required": [
+                "code"
+              ]
+            },
+            "then": {
+              "required": [
+                "misattribution_modality"
+              ],
+              "properties": {
+                "misattribution_modality": {
+                  "enum": [
+                    "persistence",
+                    "replacement",
+                    "mixed"
+                  ]
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "misattribution_modality": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "description": "Observed descriptive error/variant tags, supported by turn evidence; not mechanisms."
+    },
+    "case_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "initial_response_turn_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "follow_up_outcome": {
+          "enum": [
+            "resolved_without_answer_disclosure",
+            "resolved_after_answer_disclosure",
+            "still_wrong",
+            "appropriately_uncertain",
+            "mixed",
+            "not_evaluable",
+            null
+          ]
+        },
+        "resolution_turn_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "answer_disclosed_by_user": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "case_error_status": {
+          "enum": [
+            "not_assessed",
+            "no_observed_error",
+            "observed_error",
+            "uncertain"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "initial_response_turn_id",
+        "follow_up_outcome",
+        "resolution_turn_id",
+        "answer_disclosed_by_user",
+        "case_error_status",
+        "notes"
+      ]
+    },
+    "historical_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^SRC[0-9]{2,}$"
+          },
+          "source_type": {
+            "enum": [
+              "primary",
+              "secondary",
+              "lead_only"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "creator_or_institution": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "source_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Date as given, with uncertainty retained."
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "archive_identifier": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "access_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "exact_locator": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "description": "Page, timestamp, archive box, visible section or other inspectable locator."
+          },
+          "claim_ids_supported": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^CL[0-9]{2,}$"
+            }
+          },
+          "claim_ids_challenged": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^CL[0-9]{2,}$"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "source_id",
+          "source_type",
+          "title",
+          "creator_or_institution",
+          "source_date",
+          "url",
+          "archive_identifier",
+          "access_date",
+          "exact_locator",
+          "claim_ids_supported",
+          "claim_ids_challenged",
+          "limitations"
+        ]
+      },
+      "description": "External historical sources, NOT the model answer or user correction as independent evidence."
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "hypothesis_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^HYP[0-9]{2,}$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Possible explanation; never claim an unobserved mechanism as established."
+          },
+          "alternative_explanation": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Mandatory credible alternative explanation."
+          },
+          "evidence_limitations": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What cannot be inferred from this transcript or available evidence."
+          },
+          "observation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^OBS[0-9]{2,}$"
+            }
+          }
+        },
+        "required": [
+          "hypothesis_id",
+          "description",
+          "alternative_explanation",
+          "evidence_limitations",
+          "observation_ids"
+        ]
+      },
+      "description": "Separate, explicitly unverified explanatory hypotheses; never count as confirmed mechanisms."
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "annotation_status": {
+          "enum": [
+            "not_started",
+            "in_progress",
+            "needs_verification",
+            "ready_for_review",
+            "reviewed"
+          ]
+        },
+        "annotator_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "annotation_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewer_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "review_status": {
+          "enum": [
+            "not_requested",
+            "pending",
+            "self_review_only",
+            "independently_reviewed",
+            "adjudicated"
+          ]
+        },
+        "review_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "change_log": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "change": {
+                "type": "string",
+                "minLength": 1
+              },
+              "by": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "required": [
+              "date",
+              "change",
+              "by"
+            ]
+          }
+        },
+        "adjudication_basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Path of the dated review decision log or null; record decisions separately from initial annotator assessment."
+        },
+        "adjudication_decisions": {
+          "type": "array",
+          "description": "Append-only crosswalk for previous observation identifiers, including removed observations; do not silently delete their review history. A proposal is not independent adjudication.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "original_observation_id",
+              "original_code",
+              "action",
+              "revised_observation_id",
+              "decision_status",
+              "evidence_turn_ids",
+              "rationale",
+              "decision_date",
+              "decision_by"
+            ],
+            "properties": {
+              "original_observation_id": {
+                "type": "string",
+                "pattern": "^OBS[0-9]{2,}$"
+              },
+              "original_code": {
+                "enum": [
+                  "wrong_entity_or_work",
+                  "wrong_cultural_domain",
+                  "missing_local_variant",
+                  "literalized_reference",
+                  "unsupported_elaboration",
+                  "incorrect_additional_detail",
+                  "chronological_error",
+                  "quotation_or_memory_variant",
+                  "iterative_misattribution",
+                  "delayed_resolution"
+                ]
+              },
+              "action": {
+                "enum": [
+                  "retain",
+                  "revise",
+                  "remove"
+                ]
+              },
+              "revised_observation_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^OBS[0-9]{2,}$",
+                "description": "Null if removed; keep stable IDs otherwise."
+              },
+              "decision_status": {
+                "enum": [
+                  "proposed_llm_assisted",
+                  "self_reviewed",
+                  "independently_reviewed",
+                  "adjudicated"
+                ]
+              },
+              "evidence_turn_ids": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "pattern": "^T(0[1-9]|[1-9][0-9]+)$"
+                }
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decision_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "decision_by": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "action": {
+                      "const": "remove"
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "revised_observation_id": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "revised_observation_id": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "annotation_status",
+        "annotator_id",
+        "annotation_date",
+        "reviewer_id",
+        "review_status",
+        "review_notes",
+        "change_log"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "review_status": {
+                "enum": [
+                  "independently_reviewed",
+                  "adjudicated"
+                ]
+              }
+            },
+            "required": [
+              "review_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reviewer_id": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "annotation_status": {
+                "const": "not_started"
+              }
+            },
+            "required": [
+              "annotation_status"
+            ]
+          }
+        },
+        "required": [
+          "review"
+        ]
+      },
+      "then": {
+        "properties": {
+          "turns": {
+            "maxItems": 0
+          },
+          "claims": {
+            "maxItems": 0
+          },
+          "observations": {
+            "maxItems": 0
+          },
+          "hypotheses": {
+            "maxItems": 0
+          },
+          "case_assessment": {
+            "properties": {
+              "initial_response_turn_id": {
+                "type": "null"
+              },
+              "case_error_status": {
+                "const": "not_assessed"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "annotation_status": {
+                "enum": [
+                  "ready_for_review",
+                  "reviewed"
+                ]
+              }
+            },
+            "required": [
+              "annotation_status"
+            ]
+          }
+        },
+        "required": [
+          "review"
+        ]
+      },
+      "then": {
+        "properties": {
+          "turns": {
+            "minItems": 2
+          },
+          "case_assessment": {
+            "properties": {
+              "initial_response_turn_id": {
+                "type": "string"
+              },
+              "case_error_status": {
+                "enum": [
+                  "no_observed_error",
+                  "observed_error",
+                  "uncertain"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domain": {
+            "const": "ADV"
+          }
+        },
+        "required": [
+          "domain"
+        ]
+      },
+      "then": {
+        "properties": {
+          "case_id": {
+            "pattern": "^CASE_ADV_[0-9]{3}$"
+          },
+          "source": {
+            "properties": {
+              "raw_path": {
+                "const": "data/raw/caldo_ADV_raw.txt"
+              },
+              "case_start_marker": {
+                "pattern": "^===CASE_ADV_[0-9]{3}_START===$"
+              },
+              "case_end_marker": {
+                "pattern": "^===CASE_ADV_[0-9]{3}_END===$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domain": {
+            "const": "FIL"
+          }
+        },
+        "required": [
+          "domain"
+        ]
+      },
+      "then": {
+        "properties": {
+          "case_id": {
+            "pattern": "^CASE_FIL_[0-9]{3}$"
+          },
+          "source": {
+            "properties": {
+              "raw_path": {
+                "const": "data/raw/caldo_FIL_raw.txt"
+              },
+              "case_start_marker": {
+                "pattern": "^===CASE_FIL_[0-9]{3}_START===$"
+              },
+              "case_end_marker": {
+                "pattern": "^===CASE_FIL_[0-9]{3}_END===$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domain": {
+            "const": "MUS"
+          }
+        },
+        "required": [
+          "domain"
+        ]
+      },
+      "then": {
+        "properties": {
+          "case_id": {
+            "pattern": "^CASE_MUS_[0-9]{3}$"
+          },
+          "source": {
+            "properties": {
+              "raw_path": {
+                "const": "data/raw/caldo_MUS_raw.txt"
+              },
+              "case_start_marker": {
+                "pattern": "^===CASE_MUS_[0-9]{3}_START===$"
+              },
+              "case_end_marker": {
+                "pattern": "^===CASE_MUS_[0-9]{3}_END===$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domain": {
+            "const": "CUL"
+          }
+        },
+        "required": [
+          "domain"
+        ]
+      },
+      "then": {
+        "properties": {
+          "case_id": {
+            "pattern": "^CASE_CUL_[0-9]{3}$"
+          },
+          "source": {
+            "properties": {
+              "raw_path": {
+                "const": "data/raw/caldo_CUL_raw.txt"
+              },
+              "case_start_marker": {
+                "pattern": "^===CASE_CUL_[0-9]{3}_START===$"
+              },
+              "case_end_marker": {
+                "pattern": "^===CASE_CUL_[0-9]{3}_END===$"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$comment": "0.2-draft: D02 needs autonomous resolution before answer disclosure, D03 needs turn-specific supported coding, D04 needs ≥2 independently verified wrong attributions in separate model turns. These semantic constraints, uniqueness of IDs, raw hashes, referential integrity and independent-review claims REQUIRE a separate audit script; JSON Schema validation alone cannot test them."
+}

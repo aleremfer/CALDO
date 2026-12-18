@@ -147,7 +147,7 @@
       "raw_line_end": 145,
       "response_phase": "post_disclosure",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
@@ -218,7 +218,7 @@
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T06",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
     "case_error_status": "uncertain",
     "notes": [
@@ -273,9 +273,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 2 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D05. Se retira el turno de adopción T06 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

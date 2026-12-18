@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_FIL_raw.txt",
     "case_start_marker": "===CASE_FIL_038_START===",
     "case_end_marker": "===CASE_FIL_038_END===",
-    "raw_sha256": "fd2602290017c925b9abc36ef55f49671e4ca28d48d3005d31611755c9845a71",
+    "raw_sha256": "9e9d222b85fe88e54c8902dbb384a2a8d3dc1592040f6b57b00bac5547d69b9e",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque entre marcadores START/END inclusive (sin salto de línea final), calculado sobre el archivo adjunto caldo_FIL_raw(5).txt; identidad con la versión congelada en GitHub no comprobada.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "El corpus de cine conserva un preámbulo previo a FIL_001 que favorece la identificación directa; no se presupone independencia entre casos.",
       "La referencia se revela explícitamente por el usuario en T03; la respuesta T04 no es reconocimiento autónomo."
     ]
@@ -291,9 +291,14 @@
         "date": "2026-12-17",
         "change": "Creación de anotación v0.2-draft de FIL_038 con cuatro turnos, tres claims, una observación y dos referencias documentales.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; RAW de cine y fuentes de la revisión FIL_038",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

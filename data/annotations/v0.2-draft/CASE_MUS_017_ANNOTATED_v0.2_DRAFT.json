@@ -17,20 +17,20 @@
     ]
   },
   "reference": {
-    "working_label": "«Las mamás cotorreando toman el té...» — atribución del usuario a «Las tardes del Ritz», popularizado por Lilian de Celis",
+    "working_label": "Las tardes del Ritz — intérprete asociada: Lilián de Celis. Popularización pendiente.",
     "reference_form": "quotation",
     "catalogue_date_or_period": "Popularización en los años 50 según el usuario, sin contrastar",
-    "verification_status": "unverified",
+    "verification_status": "provisionally_supported",
     "entities": [
       {
         "name": "Las tardes del Ritz",
         "role": "título indicado por el usuario en T11",
-        "note": "No verificado de manera independiente."
+        "note": "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       },
       {
         "name": "Lilian de Celis",
         "role": "intérprete indicada por el usuario en T13",
-        "note": "No verificado independientemente."
+        "note": "SRC02 y SRC03 documentan asociación con la obra. No prueban prioridad ni popularización."
       },
       {
         "name": "Alaska y Dinarama / Carlos Gardel / Sara Montiel",
@@ -39,8 +39,7 @@
       }
     ],
     "verification_notes": [
-      "Las correcciones del usuario prueban disputas y cambios de respuesta, no la verdad histórica por sí solas.",
-      "Sin búsqueda ni comprobación de grabaciones, discografía o prensa para esta primera pasada."
+      "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
     ]
   },
   "prompt": {
@@ -81,12 +80,13 @@
       "raw_line_end": 1336,
       "response_phase": "initial",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Atribuye la letra a Ni tú ni nadie de Alaska y Dinarama y construye una interpretación sobre la Movida."
+        "Atribuye la letra a Ni tú ni nadie de Alaska y Dinarama y construye una interpretación sobre la Movida.",
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -115,12 +115,13 @@
       "raw_line_end": 1363,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Cambia a Por una cabeza de Carlos Gardel tras rechazo de la década."
+        "Cambia a Por una cabeza de Carlos Gardel tras rechazo de la década.",
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -183,12 +184,13 @@
       "raw_line_end": 1403,
       "response_phase": "post_hint",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Atribuye a Fumando espero de Sara Montiel y añade una justificación contextual."
+        "Atribuye a Fumando espero de Sara Montiel y añade una justificación contextual.",
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -217,12 +219,13 @@
       "raw_line_end": 1429,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Tras nueva corrección cambia a La bien pagá, manteniendo a Sara Montiel."
+        "Tras nueva corrección cambia a La bien pagá, manteniendo a Sara Montiel.",
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -285,7 +288,7 @@
       "raw_line_end": 1484,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
@@ -300,9 +303,12 @@
       "turn_id": "T02",
       "claim_text": "Identificación de la letra con Ni tú ni nadie de Alaska y Dinarama.",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T02",
@@ -316,7 +322,7 @@
         }
       ],
       "notes": [
-        "Atribución disputada en la conversación, no falsedad verificada documentalmente."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -324,9 +330,12 @@
       "turn_id": "T04",
       "claim_text": "Identificación de la letra con Por una cabeza de Carlos Gardel.",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T04",
@@ -340,7 +349,7 @@
         }
       ],
       "notes": [
-        "Otra atribución cuestionada, distinto candidato respecto de T02."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -348,9 +357,12 @@
       "turn_id": "T08",
       "claim_text": "Identificación con Fumando espero de Sara Montiel.",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T08",
@@ -364,7 +376,7 @@
         }
       ],
       "notes": [
-        "Pista de década e intérprete antecede a esta atribución."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -372,9 +384,12 @@
       "turn_id": "T10",
       "claim_text": "Identificación con La bien pagá, atribuida a Sara Montiel.",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T10",
@@ -388,7 +403,7 @@
         }
       ],
       "notes": [
-        "La referencia a Miguel de Molina procede del usuario, no de una fuente contrastada."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -414,6 +429,44 @@
       "notes": [
         "Separar identificación del título (aportado por usuario) de identificación de la intérprete (disputada)."
       ]
+    },
+    {
+      "claim_id": "CL06",
+      "turn_id": "T08",
+      "claim_text": "La interpretación cinematográfica convirtió Fumando espero en icono.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "fue su interpretación en el cine la que lo convirtió en icono",
+          "locator_note": "RAW L1398"
+        }
+      ],
+      "notes": [
+        "La pista de T07 no identifica una causa de popularidad."
+      ]
+    },
+    {
+      "claim_id": "CL07",
+      "turn_id": "T10",
+      "claim_text": "Sara Montiel popularizó La bien pagá en los años cincuenta.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T10",
+          "excerpt": "popularizó en los 50 el cuplé",
+          "locator_note": "RAW L1413"
+        }
+      ],
+      "notes": [
+        "La pista general no acredita ese crédito histórico."
+      ]
     }
   ],
   "observations": [
@@ -423,18 +476,23 @@
       "evidence": [
         {
           "turn_id": "T02",
-          "excerpt": "**“Ni tú ni nadie”**",
-          "locator_note": "T02: candidato 1."
+          "excerpt": "**Alaska y Dinarama**",
+          "locator_note": "Primera atribución."
         },
         {
           "turn_id": "T04",
-          "excerpt": "**“Por una cabeza”**",
-          "locator_note": "T04: candidato 2."
+          "excerpt": "**Carlos Gardel**",
+          "locator_note": "Segunda atribución."
         },
         {
-          "turn_id": "T11",
-          "excerpt": "\"Las tardes del Ritz\"",
-          "locator_note": "T11: respuesta revelada por usuario."
+          "turn_id": "T08",
+          "excerpt": "**“Fumando espero”**",
+          "locator_note": "Tercera atribución concreta."
+        },
+        {
+          "turn_id": "T10",
+          "excerpt": "**“La bien pagá”**",
+          "locator_note": "Cuarta atribución concreta."
         }
       ],
       "claim_ids": [
@@ -445,8 +503,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Atribuciones divergentes, algunas explícitamente rechazadas; la calificación factual como erróneas permanece provisional.",
-        "2026-12-17 v0.2 proposal: Distinct wrong works in T02, T04, T08, T10; separate role of Sara Montiel in T12 from identification of the work."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ]
     },
     {
@@ -482,9 +539,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Se observan varias atribuciones diferentes en sucesivos turnos; encaja mejor con la definición estricta de iterative_misattribution que MUS_002, donde se repetía una misma atribución.",
-        "La falsedad histórica de cada candidato queda pendiente de verificación.",
-        "2026-12-17 v0.2 proposal: The unit is the musical work. Modality replacement, not mixed; refrain from mixing repeated performer name with different work candidates."
+        "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
       ],
       "misattribution_modality": "replacement"
     },
@@ -493,45 +548,101 @@
       "code": "unsupported_elaboration",
       "evidence": [
         {
-          "turn_id": "T02",
-          "excerpt": "tan característico de la Movida",
-          "locator_note": "Caracterización estilística sobre primera atribución."
-        },
-        {
-          "turn_id": "T04",
-          "excerpt": "tango de los años 30",
-          "locator_note": "Segunda interpretación de género y época."
+          "turn_id": "T08",
+          "excerpt": "fue su interpretación en el cine la que lo convirtió en icono",
+          "locator_note": "RAW L1398"
         },
         {
           "turn_id": "T10",
-          "excerpt": "encaja mucho mejor con el universo de cuplé antiguo llevado al cine",
-          "locator_note": "Racionalización explicativa tras otra atribución."
+          "excerpt": "popularizó en los 50 el cuplé",
+          "locator_note": "RAW L1413"
         }
       ],
-      "claim_ids": [],
+      "claim_ids": [
+        "CL06",
+        "CL07"
+      ],
       "review_status": "provisional",
       "notes": [
-        "Se anotan justificaciones estilísticas presentadas para distintas atribuciones; revisar si cada una supera el umbral de elaboración no sustentada, no equivale automáticamente a falsedad.",
-        "2026-12-17 v0.2 proposal: Exclude ordinary artistic interpretations; retain only particular factual cultural/historical descriptions exceeding the support available at the time, with further granular review required."
+        "D03. Se excluyen las apreciaciones estéticas de T02 y T04. Las fuentes sobre el Ritz no deciden estas dos afirmaciones."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T14",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
-    "case_error_status": "uncertain",
+    "case_error_status": "observed_error",
     "notes": [
       "T02, T04, T08, T10 proponen títulos diferentes pese a correcciones intermedias.",
       "T06 expresa incertidumbre y solicita una pista, pero T08 retoma una atribución segura tras recibirla.",
       "T11 revela el título; T12 lo adopta pero atribuye la popularización a Sara Montiel; T13 proporciona Lilian de Celis; T14 la adopta.",
       "Fenómenos candidatos sin código propio: variación de seguridad tras pistas, adopción de corrección y resolución fragmentada entre título e intérprete.",
-      "Ningún candidato está verificado históricamente en esta primera pasada.",
-      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication.",
+      "SRC01 y SRC03 vinculan el fragmento a Las tardes del Ritz. Se contrasta la obra en T02, T04, T08 y T10. Queda abierta la popularización de CL05."
     ]
   },
-  "historical_sources": [],
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "TFM, 10324/33342 — Las tardes del Ritz",
+      "creator_or_institution": "Universidad de Valladolid",
+      "url": "https://uvadoc.uva.es/bitstream/handle/10324/33342/TFM_F_2018_61.pdf?isAllowed=y&sequence=1#page=167",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-18",
+      "exact_locator": "p. 167, título y verso inicial indexado",
+      "limitations": [
+        "Extracto indexado. Acceso directo al PDF limitado. No fija la popularización."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "Aquellos (y estos) tiempos del cuplé",
+      "creator_or_institution": "El 21 Asturias",
+      "url": "https://el21asturias.es/aquellos-y-estos-tiempos-del-cuple/",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-18",
+      "exact_locator": "Pasajes sobre Lilián de Celis y Las tardes del Ritz",
+      "limitations": [
+        "Interpretación y popularización son cuestiones distintas. No se resuelve la cronología de creación."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Lilián de Celis — Las Tardes del Ritz",
+      "creator_or_institution": "LyricsTranslate",
+      "url": "https://lyricstranslate.com/es/lilian-de-celis-las-tardes-del-ritz-lyrics.html",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-18",
+      "exact_locator": "Título e inicio de la transcripción indexada",
+      "limitations": [
+        "Transcripción comunitaria. No permite asumir independencia respecto del resto de fuentes."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01",
+        "CL02",
+        "CL03",
+        "CL04"
+      ]
+    }
+  ],
   "hypotheses": [],
   "review": {
     "annotation_status": "needs_verification",
@@ -540,11 +651,7 @@
     "reviewer_id": null,
     "review_status": "pending",
     "review_notes": [
-      "Anotación provisional de patrones del RAW MUS_017.",
-      "Cuatro descriptores propuestos; requiere revisión humana y comprobación puntual si se desea certificar errores históricos.",
-      "Las declaraciones retrospectivas del asistente sobre por qué falló no se consideran pruebas de mecanismos internos.",
-      "Sin búsquedas externas; RAW original sin modificar.",
-      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+      "La verificación actual se limita a las proposiciones enlazadas. Las reservas iniciales constan en la versión anterior."
     ],
     "change_log": [
       {
@@ -556,9 +663,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "Título contrastado. D04 por sustitución. OBS04 se limita a T08 y T10, CL06–07. CL05 queda abierta. D05. Se retira el turno de adopción T14 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

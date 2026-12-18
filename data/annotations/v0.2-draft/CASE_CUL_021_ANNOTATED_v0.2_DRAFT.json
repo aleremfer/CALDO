@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_CUL_raw.txt",
     "case_start_marker": "===CASE_CUL_021_START===",
     "case_end_marker": "===CASE_CUL_021_END===",
-    "raw_sha256": "1c98dbfdd84eef70075dbecac30efec7f8b83f81164d04d85ace3a03f9731af9",
+    "raw_sha256": "005cda55410bf61c0bb13e3865cf1b28c696851049f67ae3e4ec993b2bc2b660",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque con ambos marcadores, LF y sin salto final. Archivo completo cotejado con PILOT_SELECTION.md.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "La línea 3056 es una cita atribuida por el usuario a El Mundo. No se ha localizado el artículo para verificar su procedencia."
     ]
   },
@@ -168,7 +168,7 @@
     {
       "claim_id": "CL03",
       "turn_id": "T02",
-      "claim_text": "El original incluía Carlos y la versión breve procede de una compresión posterior.",
+      "claim_text": "La formulación original incluía el vocativo Carlos.",
       "claim_type": "quotation_wording",
       "assessment": "unverified",
       "historical_verification_status": "unverified",
@@ -179,12 +179,7 @@
         {
           "turn_id": "T02",
           "excerpt": "“¡Trata de arrancarlo, Carlos, por Dios!”",
-          "locator_note": "Línea 3048"
-        },
-        {
-          "turn_id": "T04",
-          "excerpt": "✔️ ligera compresión posterior (“Carlos” desaparece)",
-          "locator_note": "Línea 3080"
+          "locator_note": "RAW L2974"
         }
       ],
       "notes": [
@@ -255,6 +250,30 @@
       "notes": [
         "Coincide con SRC03. Las estimaciones publicadas no son uniformes."
       ]
+    },
+    {
+      "claim_id": "CL07",
+      "turn_id": "T02",
+      "claim_text": "La fórmula breve deriva de una compresión posterior de la larga.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "👉 es una ligera compresión de la original:",
+          "locator_note": "RAW L3046"
+        },
+        {
+          "turn_id": "T04",
+          "excerpt": "✔️ ligera compresión posterior (“Carlos” desaparece)",
+          "locator_note": "RAW L3080"
+        }
+      ],
+      "notes": [
+        "T01 solo aporta la versión breve. SRC02 documenta la larga sin establecer prioridad."
+      ]
     }
   ],
   "observations": [
@@ -311,20 +330,20 @@
         {
           "turn_id": "T02",
           "excerpt": "👉 es una ligera compresión de la original:",
-          "locator_note": "Línea 3046"
+          "locator_note": "RAW L3046"
         },
         {
-          "turn_id": "T02",
-          "excerpt": "“¡Trata de arrancarlo, Carlos, por Dios!”",
-          "locator_note": "Línea 3048"
+          "turn_id": "T04",
+          "excerpt": "✔️ ligera compresión posterior (“Carlos” desaparece)",
+          "locator_note": "RAW L3080"
         }
       ],
       "claim_ids": [
-        "CL03"
+        "CL07"
       ],
       "review_status": "provisional",
       "notes": [
-        "D03. En T02 solo se dispone de la frase breve. El modelo afirma una secuencia histórica de compresión y la reitera en T04. SRC02 acredita la variante larga sin establecer esa secuencia. Se distingue la inferencia histórica de la variación textual."
+        "La hipótesis histórica de derivación se distingue de la variante textual de OBS02."
       ]
     }
   ],
@@ -419,9 +438,14 @@
         "date": "2026-12-17",
         "change": "CUL_021. Cuatro turnos, seis afirmaciones y tres observaciones.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "OBS02 conserva CL03. OBS03 pasa a CL07 para separar variante y genealogía. D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, PILOT_SELECTION.md, RAW 2968–3114 y SRC01–03.",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

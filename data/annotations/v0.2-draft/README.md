@@ -10,11 +10,11 @@ Each `CASE_*_ANNOTATED_v0.2_DRAFT.json` file covers one conversation. The annota
 
 | Domain | Cases | Turns | Claims | Active observations |
 | --- | ---: | ---: | ---: | ---: |
-| Advertising (ADV) | 5 | 28 | 12 | 6 |
-| Popular culture (CUL) | 5 | 24 | 19 | 10 |
+| Advertising (ADV) | 5 | 28 | 19 | 6 |
+| Popular culture (CUL) | 5 | 24 | 21 | 10 |
 | Film (FIL) | 5 | 23 | 12 | 4 |
-| Music (MUS) | 5 | 42 | 20 | 10 |
-| **Total** | **20** | **117** | **63** | **30** |
+| Music (MUS) | 5 | 42 | 24 | 10 |
+| **Total** | **20** | **117** | **76** | **30** |
 
 Counts reflect the entries in each file’s `turns`, `claims` and `observations` arrays. Fifteen cases contain at least one active observation. Five contain none.
 
@@ -30,10 +30,14 @@ The first eight cases were revised from `CASE_*_ANNOTATED_PROVISIONAL.json` file
 
 The remaining 12 cases add 56 turns and 15 active observations. The removal counts above apply only to the first eight cases.
 
+## Consolidation on 2026-12-18
+
+The pilot now contains 76 claim records (previously 63). Splitting claims and linking evidence did not change the 117 turns or the 30 active observation IDs. The 49 source records include documentary leads. Each of the 20 cases is still pending independent review.
+
 ## Validation and evidence
 
 All 20 draft files passed validation against the [draft annotation schema](../../../schemas/ANNOTATION_SCHEMA_v0.2_DRAFT.json). Their case IDs are unique and match the pilot selection, with five cases in each domain.
 
-Check the case list in [VALIDATION_MANIFEST.json](VALIDATION_MANIFEST.json) before using its hashes or validation results. The original manifest covers only the first eight cases. File-level checks apply only to the files listed in the manifest.
+The [validation manifest](VALIDATION_MANIFEST.json) covers all 20 files. Each record contains the full RAW file digest and the individual case-block digest. See [D05–D08](../../../docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md) and [the decision log](../../../docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md) for the consolidation rules.
 
 Schema validation checks structure. Historical claims, quotations and source attributions still require independent review. Consult each case’s verification notes and source limitations, and revisit and archive evidence URLs before a stable release.

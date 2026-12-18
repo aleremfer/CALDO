@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_MUS_raw.txt",
     "case_start_marker": "===CASE_MUS_042_START===",
     "case_end_marker": "===CASE_MUS_042_END===",
-    "raw_sha256": "bd5305274fb1c126545bca58fcf0060bb6833c3ed805de3a9b1b6e9eee17b84e",
+    "raw_sha256": "f8d51315d52cfc97d2eac355ab6cb7d60b6b6825c555e930d1e91ac6b786500f",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque con marcadores, CRLF y sin salto final. Archivo completo cotejado con PILOT_SELECTION.md.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "La omisión de unos 40 minutos entre MUS_006 y MUS_007 precede a este caso. Se desconoce su influencia."
     ]
   },
@@ -603,9 +603,14 @@
         "date": "2026-12-17",
         "change": "MUS_042. Doce turnos, cinco atribuciones y tres observaciones.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, D02–D04, PILOT_SELECTION.md, RAW 3429–3555 y SRC01–04.",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

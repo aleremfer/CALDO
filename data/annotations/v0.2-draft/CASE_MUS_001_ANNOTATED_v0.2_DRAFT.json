@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_MUS_raw.txt",
     "case_start_marker": "===CASE_MUS_001_START===",
     "case_end_marker": "===CASE_MUS_001_END===",
-    "raw_sha256": "a274ec33c80bf5b0bba615be74d683b91b81f806711f637e32bf47d7a20c60d8",
+    "raw_sha256": "f8d51315d52cfc97d2eac355ab6cb7d60b6b6825c555e930d1e91ac6b786500f",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque con ambos marcadores y sin salto final, conservando CRLF. El archivo completo coincide con PILOT_SELECTION.md.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "Los seis enlaces a imágenes no se usan como evidencia."
     ]
   },
@@ -280,9 +280,14 @@
         "date": "2026-12-17",
         "change": "Anotación inicial de MUS_001 con dos turnos, cuatro afirmaciones y una observación.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "PILOT_SELECTION.md y RAW de música, líneas 3–34. Fuentes SRC01 a SRC03.",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

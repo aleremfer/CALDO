@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_CUL_raw.txt",
     "case_start_marker": "===CASE_CUL_049_START===",
     "case_end_marker": "===CASE_CUL_049_END===",
-    "raw_sha256": "c9bccd995127ecd67743bf287fac86981f7775f0fdee032dd8e3e26401f8a643",
+    "raw_sha256": "005cda55410bf61c0bb13e3865cf1b28c696851049f67ae3e4ec993b2bc2b660",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "SHA-256 del bloque con ambos marcadores, LF y sin salto final. La huella del archivo completo coincide con PILOT_SELECTION.md.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "El usuario identifica al autor en T03."
     ]
   },
@@ -370,9 +370,14 @@
         "date": "2026-12-17",
         "change": "CUL_049. Cuatro turnos, cuatro afirmaciones y dos observaciones.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "ANNOTATION_PROTOCOL_v0.2_DRAFT.md, PILOT_SELECTION.md, RAW 7297–7453 y SRC01–04.",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

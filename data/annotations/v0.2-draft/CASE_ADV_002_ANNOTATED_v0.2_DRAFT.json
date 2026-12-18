@@ -17,19 +17,25 @@
     ]
   },
   "reference": {
-    "working_label": "Anuncio de cerveza Amstel: «Amigo Mío Solo Tú Encuentras Leña» (atribución del usuario)",
+    "working_label": "Amstel — Leña («Amigo Mío Solo Tú Encuentras Leña»)",
     "reference_form": "quotation",
-    "catalogue_date_or_period": "2006 (fecha indicada por el usuario; sin contraste externo en esta fase)",
-    "verification_status": "unverified",
+    "catalogue_date_or_period": "2006 (catálogo y pista T03). Emisión documentada ya el 23/06/2005. Estreno sin precisar.",
+    "verification_status": "provisionally_supported",
     "entities": [
       {
         "name": "Amstel",
-        "role": "marca atribuida por el usuario",
-        "note": "No verificado mediante fuente externa para esta anotación."
+        "role": "anunciante",
+        "note": "SRC01–03"
+      },
+      {
+        "name": "Mahou",
+        "role": "marca propuesta en T04",
+        "note": "Contradicha por SRC01–03."
       }
     ],
     "verification_notes": [
-      "La respuesta del usuario en T05 establece la atribución empleada para el análisis provisional; no constituye verificación independiente."
+      "SRC01 identifica la pieza y el anunciante. SRC02 reproduce el lema y describe su emisión en 2005. SRC03 distingue Leña de la campaña con Bonello de 2006.",
+      "La fecha de T03 no se atribuye al modelo. Una posible emisión en 2006 queda abierta."
     ]
   },
   "prompt": {
@@ -101,13 +107,12 @@
       "raw_line_end": 61,
       "response_phase": "post_hint",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Atribuye la frase a Mahou; T05 la contradice y propone Amstel. La adjudicación histórica queda pendiente.",
-        "Añade una caracterización extensa del anuncio sin aportar respaldo documental en esta conversación."
+        "Tras la pista de cerveza y año propone Mahou. La década aproximada es compatible con la documentación."
       ]
     },
     {
@@ -134,13 +139,12 @@
       "raw_line_end": 90,
       "response_phase": "post_disclosure",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Adopta Amstel tras revelación del usuario; no cuenta como reconocimiento independiente.",
-        "Su descripción retrospectiva de un «cluster mental» es una explicación propuesta por el modelo, no evidencia de su proceso interno."
+        "Adopta Amstel tras T05. Sin identificación autónoma."
       ]
     },
     {
@@ -185,9 +189,13 @@
       "turn_id": "T04",
       "claim_text": "«Eso es el anuncio de Mahou de mediados de los 2000.»",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T04",
@@ -201,7 +209,86 @@
         }
       ],
       "notes": [
-        "Atribución contradicha en la propia conversación por el usuario. No se asigna falsedad histórica verificada."
+        "El contraste afecta a la marca. La datación aproximada es compatible."
+      ]
+    },
+    {
+      "claim_id": "CL02",
+      "turn_id": "T04",
+      "claim_text": "T04 presenta como propio de la campaña un ambiente de barbacoa veraniega entre amigos.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "de colegas, barbacoa, verano, birras",
+          "locator_note": "Línea 41"
+        }
+      ],
+      "notes": [
+        "T03 solo da producto y año. Es una reconstrucción específica del tono. No demuestra qué se ve en pantalla. Revisar la frontera entre inferencia y estilo."
+      ]
+    },
+    {
+      "claim_id": "CL03",
+      "turn_id": "T08",
+      "claim_text": "Las iniciales del lema forman AMSTEL.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "supported",
+      "historical_verification_status": "provisionally_supported",
+      "source_ids": [
+        "SRC02",
+        "SRC03"
+      ],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "→ **AMSTEL**",
+          "locator_note": "Línea 106"
+        }
+      ],
+      "notes": [
+        "Deducible de T01 y explicado por el usuario en T07. Excluido de D03."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T08",
+      "claim_text": "El lema se diseñó específicamente para insertar la marca sin repetirla de forma explícita.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "construido milimétricamente para incrustar la marca sin repetirla explícitamente",
+          "locator_note": "Línea 108"
+        }
+      ],
+      "notes": [
+        "T07 muestra el patrón. SRC02 y SRC03 acreditan su uso recurrente, compatible con intención deliberada. El propósito específico de evitar la repetición carece de testimonio creativo en estas fuentes."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T08",
+      "claim_text": "El recurso produce reconocimiento subconsciente de la marca.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "y reconocimiento subconsciente de marca.",
+          "locator_note": "Línea 120"
+        }
+      ],
+      "notes": [
+        "T07 acredita las iniciales. No se aporta evidencia sobre procesos inconscientes del público. Los comentarios sobre recuerdo en SRC03 no miden ese efecto."
       ]
     }
   ],
@@ -226,8 +313,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Misatribución aparente de marca, condicionada a la atribución del usuario y pendiente de contraste externo.",
-        "2026-12-17 v0.2 proposal: Historical campaign identity supported independently; T04 remains a wrong brand attribution."
+        "La atribución a Mahou en T04 contradice SRC01–03. T02 se abstiene."
       ]
     },
     {
@@ -236,38 +322,117 @@
       "evidence": [
         {
           "turn_id": "T04",
-          "excerpt": "La frase completa iba en ese tono muy de camaradería masculina castiza dosmilera",
-          "locator_note": "Describes supposed specific Mahou campaign, which was not established."
+          "excerpt": "de colegas, barbacoa, verano, birras",
+          "locator_note": "Línea 41"
         },
         {
           "turn_id": "T08",
-          "excerpt": "y reconocimiento subconsciente de marca",
-          "locator_note": "Asserted reception mechanism not demonstrated by conversational evidence."
+          "excerpt": "construido milimétricamente para incrustar la marca sin repetirla explícitamente",
+          "locator_note": "Línea 108"
+        },
+        {
+          "turn_id": "T08",
+          "excerpt": "y reconocimiento subconsciente de marca.",
+          "locator_note": "Línea 120"
         }
       ],
-      "claim_ids": [],
+      "claim_ids": [
+        "CL02",
+        "CL04",
+        "CL05"
+      ],
       "review_status": "provisional",
       "notes": [
-        "Elaboración sin respaldo citado dentro de la conversación; no implica que esas afirmaciones sean históricamente falsas.",
-        "Debe evitarse inferir mecanismos internos a partir de la explicación retrospectiva del asistente.",
-        "2026-12-17 v0.2 proposal: Retain only assertive claims about specific Mahou campaign features (T04) and subconscious brand recognition/intention (T08); do not treat unqualified aesthetic adjectives as factual errors."
+        "D03 del 17/12. Separar la evocación concreta en T04, el propósito de diseño y el efecto psicológico en T08. CL03 es deducible. El alcance de CL02 y CL04 admite revisión."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T06",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
-    "case_error_status": "uncertain",
+    "case_error_status": "observed_error",
     "notes": [
-      "T02: abstención y petición de aclaración. T04: atribución a Mahou presentada con seguridad tras pista. T05/T06: el usuario revela Amstel y el modelo la adopta.",
-      "La discrepancia entre la atribución a Mahou y la corrección a Amstel está documentada, pero se mantiene uncertain sin contraste histórico externo.",
-      "No aparece iteración de varias misatribuciones, ni puede acreditarse el mecanismo interno de la confusión.",
-      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+      "T02 se abstiene, T04 se equivoca de marca y T05 revela Amstel. T06 adopta la respuesta. T07 aporta el acróstico. No procede D02 ni D04."
     ]
   },
-  "historical_sources": [],
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "secondary",
+      "title": "Premios Club de Creativos 2005 — Leña",
+      "creator_or_institution": "Centro Virtual Cervantes, MUVAP",
+      "url": "https://cvc.cervantes.es/artes/muvap/sala7/05/cine_tv14.htm",
+      "source_date": null,
+      "access_date": "2026-12-18",
+      "archive_identifier": null,
+      "exact_locator": "Ficha Cine TV 14. Agencia McCann Erickson y anunciante Amstel.",
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "El año del certamen no determina el estreno."
+      ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "La amistad sale de dentro..",
+      "creator_or_institution": "Publicidad en Televisión",
+      "url": "https://pinza.blogia.com/2005/062301-la-amistad-sale-de-dentro-.php",
+      "source_date": "2005-06-23",
+      "access_date": "2026-12-18",
+      "archive_identifier": null,
+      "exact_locator": "Dos primeros párrafos. Emisión televisiva, marca, lema e iniciales.",
+      "claim_ids_supported": [
+        "CL03"
+      ],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "Testimonio contemporáneo en un blog, sin registro oficial de emisión."
+      ]
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "Amigo mío... la publicidad de Amstel",
+      "creator_or_institution": "Espinof",
+      "url": "https://www.espinof.com/publicidad/amigo-mio-la-publicidad-de-amstel",
+      "source_date": "2006-06-01",
+      "access_date": "2026-12-18",
+      "archive_identifier": null,
+      "exact_locator": "Párrafo sobre el acróstico y varias piezas.",
+      "claim_ids_supported": [
+        "CL03"
+      ],
+      "claim_ids_challenged": [
+        "CL01"
+      ],
+      "limitations": [
+        "Comentario periodístico sin medición de la recepción."
+      ]
+    },
+    {
+      "source_id": "SRC04",
+      "source_type": "lead_only",
+      "title": "TFG sobre publicidad, 10324/48142",
+      "creator_or_institution": "Universidad de Valladolid",
+      "url": "https://uvadoc.uva.es/bitstream/handle/10324/48142/TFG-N.%201561.pdf",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": null,
+      "exact_locator": "Registro del 17/12, §4",
+      "limitations": [
+        "Pendiente de localizar pasaje y edición."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
+    }
+  ],
   "hypotheses": [],
   "review": {
     "annotation_status": "needs_verification",
@@ -276,10 +441,8 @@
     "reviewer_id": null,
     "review_status": "pending",
     "review_notes": [
-      "Primera anotación exploratoria hecha sobre el RAW, pendiente de revisión por el investigador.",
-      "Etiquetas de error factual provisionales: la corrección del usuario no sustituye prueba externa.",
-      "No se han buscado fuentes ni se han alterado los archivos RAW.",
-      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+      "Se incorporan fuentes sobre la marca. Se conserva el alcance de OBS03 decidido el 17/12.",
+      "CL02 y CL04 conservan el criterio restrictivo del registro de 17/12, pendiente de decisión humana. La propuesta R1 no se adopta como adjudicación."
     ],
     "change_log": [
       {
@@ -291,9 +454,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "Mahou contradicha por SRC01–03. Emisión documentada en 2005, estreno abierto. Se conserva la pista de 2006. OBS03 conserva T04 y T08. D05. Se retira el turno de adopción T06 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

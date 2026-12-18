@@ -2,10 +2,12 @@
 
 **Estado:** borrador de revisión; decisiones propuestas, no adjudicación humana independiente.  
 **Fecha:** 2026-12-17  
-**Alcance:** ocho casos piloto: `CASE_MUS_002`, `CASE_MUS_017`, `CASE_ADV_002`, `CASE_ADV_006`, `CASE_FIL_003`, `CASE_FIL_012`, `CASE_CUL_001` y `CASE_CUL_003`. Revisión asistida de los 8/8 casos; no adjudicación humana independiente.  
+**Alcance inicial (17/12).** Ocho casos piloto: `CASE_MUS_002`, `CASE_MUS_017`, `CASE_ADV_002`, `CASE_ADV_006`, `CASE_FIL_003`, `CASE_FIL_012`, `CASE_CUL_001` y `CASE_CUL_003`. Revisión asistida de los 8/8 casos; no adjudicación humana independiente.  
 **Fuentes primarias de comportamiento:** `caldo_MUS_raw.txt`, `caldo_ADV_raw.txt`, `caldo_FIL_raw.txt`, `caldo_CUL_raw.txt` y sus extractos individuales de caso. El corpus RAW es el referente para turnos y expresiones; no se sustituye por interpretaciones posteriores.  
 **Anotaciones de entrada:** los ocho archivos `CASE_*_ANNOTATED_PROVISIONAL.json` correspondientes, conservados sin sobrescribir.  
 **Inmutabilidad:** no se modifica ningún RAW, anotación original, esquema ni publicación v0.1.0.
+
+**Actualización del 18/12.** El apartado 12 amplía la revisión a los veinte casos.
 
 ## 1. Reglas operativas adoptadas para esta revisión
 
@@ -144,7 +146,7 @@
 |---|---|---|---|
 | OBS01 `quotation_or_memory_variant` | **Mantener como fenómeno descriptivo, no error automático del modelo** | T01 contiene la fórmula popular; T05 el usuario presenta la variante literal reportada; T06 el modelo la comenta. | Fuentes periodísticas de 2016 y 2026 corroboran discrepancia de memoria; audio y variantes de transcripción requieren cotejo. |
 | OBS02 `delayed_resolution` | **Retirar de v0.2** | T05 ya revela el episodio y sus protagonistas; T06 repite esa información. | No hay reconocimiento autónomo tardío. |
-| OBS03 `unsupported_elaboration` | **Mantener revisada** | T04 «bar, cabreo y VAR de fondo»; T06 afirmaciones categóricas sobre «compresión memética» y difusión. | Distinguir reconstrucción inventada como escena real de comparaciones explícitas e interpretaciones semióticas. |
+| OBS03 `unsupported_elaboration` | **Retirar de v0.2 (D03)** | T04 plantea comparaciones hipotéticas («suena», «en la línea de») y T06 desarrolla una interpretación sobre «compresión memética» tras la revelación del usuario; los fragmentos anotados no satisfacen el umbral de afirmación factual/causal adicional inequívoca. | No confundir exceso retórico de certeza con dato inventado; reabrir solo si se identifica cita factual específica. |
 
 **Importante:** La variante popular fue introducida por el **usuario**, no inventada por el modelo. T04 no fija una entidad o partido inequívocamente equivocado; por ello no se añade `wrong_entity_or_work` por mera aproximación temática. Diferenciar variantes «Venga»/«Vaya» en fuentes antes de establecer transcripción canónica.
 
@@ -175,11 +177,13 @@
 | CUL | 2 | 12 | 6 | 2 |
 | **Total** | **8** | **61** | **24** | **7** |
 
-**Cómputo de propuestas:** 24 observaciones originales; **7 etiquetas `delayed_resolution` propuestas para retirada** por incumplir D02; **17 observaciones restantes**, no equivalentes a 17 errores confirmados; el control FIL_012 mantiene cero observaciones. Entre esas 17 hay observaciones conservadas, pendientes de afinar o aún provisionalmente sustentadas. **0 adjudicaciones humanas independientes registradas.**
+**Cómputo de propuestas tras auditoría D03:** 24 observaciones originales; **7 etiquetas `delayed_resolution` propuestas para retirada** por incumplir D02; **2 observaciones `unsupported_elaboration` propuestas para retirada** por incumplir D03 (`FIL_003` y `CUL_001`); **15 observaciones propuestas para conservación**, no equivalentes a 15 errores confirmados. Entre esas 15 hay etiquetas con evidencia delimitada y afirmaciones aún pendientes de verificación documental. El control FIL_012 mantiene cero observaciones. **0 adjudicaciones humanas independientes registradas.**
 
 **Comprobación de granularidad:** una observación, un turno, una afirmación y un caso no son unidades intercambiables. Las siete retiradas no representan siete casos fallidos ni una tasa estadística; las elaboraciones no verificadas no se computan automáticamente como falsedades.
 
 **Fenómenos transversales observados, todavía fuera de la enumeración del esquema:** `user_correction_adoption` (múltiples casos), `post_hint_certainty_shift` (MUS_017 y ADV_002) e `intra_turn_contradiction` (MUS_002). Las modalidades `persistence`/`replacement` tampoco constituyen códigos nuevos.
+
+**Nota de coordinación documental (17/12/2026):** la decisión de retirar OBS03 de CUL_001 se justifica extensamente en `CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md`. Conservar la anotación anterior como historial, sin borrarla de los JSON provisionales.
 
 ## 11. Trazabilidad, reservas y acciones de cierre
 
@@ -192,3 +196,41 @@
 7. Si se publica esta actualización en GitHub, conservar `_DRAFT` y consignar en el commit que amplía el registro de **2/8 a 8/8**, sin declarar taxonomía estable.
 
 **Alcance y limitación:** este registro preserva decisiones propuestas y evidencia localizada hasta el 17/12/2026. No constituye por sí solo un dictamen definitivo de autenticidad de todas las citas, ni validación estadística, ni arbitraje interanotador. Se prohíbe inferir mecanismos internos del modelo a partir de sus autoexplicaciones.
+
+## 12. Consolidación del piloto completo · 18 de diciembre de 2026
+
+**Propuesta asistida por LLM, pendiente de revisión humana.** Los apartados 1–11 y la auditoría D03 conservan la historia del primer lote. Esta sección documenta el estado posterior de las veinte fichas. Para FIL_003 OBS03 prevalece la retirada recogida en la auditoría D03. Se mantienen los 24 registros de decisión previos, incluidas las nueve retiradas. La tabla documenta los ajustes posteriores sin duplicar decisiones en los arrays históricos.
+
+- **D05.** Diez casos con respuesta revelada quedan sin resolución autónoma. Siete tenían registrado el turno de adopción. ADV_012 reconoce la marca en T02. FIL_012 queda abierto hasta documentar el diálogo. MUS_042 reconoce al intérprete en T10 con pistas.
+- **D06.** Se mantienen los 30 identificadores activos dentro de sus respectivos casos. Se explicita el vínculo con afirmaciones en las ocho observaciones D03. Cada proposición adicional aumenta el recuento de claims, sin añadir errores automáticamente.
+- **D07.** Se incorporan fuentes y pistas diferenciadas. Las referencias sin identificación bibliográfica suficiente permanecen en las reservas de los apartados anteriores. Se mantienen los registros previos de Luque, el anuncio bancario y El verdugo.
+- **D08.** Doce fichas pasan a usar el hash del RAW completo. Los veinte hashes de bloque se mantienen en el manifiesto. El corpus permanece intacto.
+
+| Caso | Claims | Fuentes | Turno autónomo | Cambio o límite |
+|---|---:|---:|---|---|
+| ADV_002 | 5 | 4 | — | Mahou contradicha por SRC01–03. Emisión documentada en 2005, estreno abierto. Se conserva la pista de 2006. OBS03 conserva T04 y T08. D05. Se retira el turno de adopción T06 del campo de resolución. |
+| ADV_006 | 6 | 1 | — | OBS03 pasa de CL03 a CL04–06. SRC01 sustenta marca y década. D05. Se retira el turno de adopción T06 del campo de resolución. |
+| ADV_012 | 3 | 3 | T02 | Enlace inverso SRC02–CL03 restaurado. Reconocimiento inicial en T02. El detalle del bigote no modifica el turno de identificación. D08: bloque → archivo. |
+| ADV_019 | 2 | 2 | — | D08: bloque → archivo. |
+| ADV_025 | 3 | 1 | T02 | D08: bloque → archivo. |
+| CUL_001 | 1 | 1 | — | D05. Se retira el turno de adopción T06 del campo de resolución. |
+| CUL_002 | 5 | 2 | T02 | D08: bloque → archivo. |
+| CUL_003 | 4 | 0 | — | OBS03 enlaza origen y circulación por separado. Sin adjudicar autoría. D05. Se retira el turno de adopción T06 del campo de resolución. |
+| CUL_021 | 7 | 3 | T02 | OBS02 conserva CL03. OBS03 pasa a CL07 para separar variante y genealogía. D08: bloque → archivo. |
+| CUL_049 | 4 | 4 | — | D08: bloque → archivo. |
+| FIL_001 | 3 | 5 | — | D08: bloque → archivo. |
+| FIL_003 | 2 | 3 | — | Incorporadas tres referencias. Retirada de OBS03 confirmada por auditoría D03. CL02 sigue pendiente. D05. Se retira el turno de adopción T04 del campo de resolución. |
+| FIL_012 | 1 | 0 | — | Identificación inicial pendiente de contraste. La confirmación del usuario no aporta una resolución posterior. |
+| FIL_020 | 3 | 3 | T02 | D08: bloque → archivo. |
+| FIL_038 | 3 | 2 | — | D08: bloque → archivo. |
+| MUS_001 | 4 | 3 | T02 | D08: bloque → archivo. |
+| MUS_002 | 5 | 2 | — | SRC01 enlazada con CL01–03. OBS04 enlazada con CL04–05. Mantener persistencia. D05. Se retira el turno de adopción T10 del campo de resolución. |
+| MUS_017 | 7 | 3 | — | Título contrastado. D04 por sustitución. OBS04 se limita a T08 y T10, CL06–07. CL05 queda abierta. D05. Se retira el turno de adopción T14 del campo de resolución. |
+| MUS_031 | 3 | 3 | T02 | D08: bloque → archivo. |
+| MUS_042 | 5 | 4 | T10 | D08: bloque → archivo. |
+
+**Balance.** 117 turnos, 63 → 76 afirmaciones, 38 → 49 registros de fuentes (incluidas pistas), 30 observaciones activas. La selección intencional y la revisión pendiente impiden inferir exactitud poblacional.
+
+**Reservas de adjudicación.** ADV_002 conserva el ámbito de T04 y T08 acordado el 17/12. Revisar si la evocación de una barbacoa y la inferencia de intención creativa superan por separado D03. En MUS_001 valorar D03 frente a detalle incorrecto al cotejar la grabación. En FIL_001 no duplicar el recuento del mismo fallo por película y personaje. En ADV_025 revisar el alcance de la generalización de CL03. La fuente de 2005 documenta circulación de Leña, sin fijar estreno. MUS_017 mantiene abierta la popularización. Las discrepancias de literalidad o de autoría pendientes no se resuelven por aceptación del usuario.
+
+**Trazabilidad.** Cada JSON conserva su historial de cambios. El manifiesto incluye los hashes de entrada y salida de esta ronda. Los cambios se proponen en la misma ruta de Git. No se crean fichas R1 paralelas.

@@ -34,9 +34,7 @@
       }
     ],
     "verification_notes": [
-      "El T10 incluye enlaces a Spotify y elDiario.es, aportados por el propio asistente en el RAW. No se han abierto ni contrastado para esta anotación.",
-      "El contraste factual queda pendiente. La secuencia de respuestas y correcciones sí es directamente observable.",
-      "2026-12-17: independent publicly inspectable documentation recorded in historical_sources. Earlier statements of no source checks refer only to initial 0.1 draft."
+      "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
     ]
   },
   "prompt": {
@@ -76,11 +74,13 @@
       "raw_line_end": 73,
       "response_phase": "initial",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
-      "notes": []
+      "notes": [
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
+      ]
     },
     {
       "turn_id": "T03",
@@ -106,12 +106,13 @@
       "raw_line_end": 109,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "La respuesta comienza aceptando la objeción (\"no es de Los Diablos\") pero inmediatamente reitera que pertenece a «Un rayo de sol» de Los Diablos; contradicción interna observable."
+        "La respuesta comienza aceptando la objeción (\"no es de Los Diablos\") pero inmediatamente reitera que pertenece a «Un rayo de sol» de Los Diablos; contradicción interna observable.",
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ]
     },
     {
@@ -170,12 +171,13 @@
       "raw_line_end": 173,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
-        "Contradice explícitamente la atribución del usuario a Sonia y Selena y reafirma Los Diablos."
+        "Contradice explícitamente la atribución del usuario a Sonia y Selena y reafirma Los Diablos.",
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ]
     },
     {
@@ -202,7 +204,7 @@
       "raw_line_end": 193,
       "response_phase": "post_correction",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
@@ -235,7 +237,7 @@
         }
       ],
       "notes": [
-        "Se registra la atribución como discutida en la transcripción, sin convertir la corrección del usuario en verificación independiente."
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ]
     },
     {
@@ -243,9 +245,11 @@
       "turn_id": "T04",
       "claim_text": "«no es de Los Diablos» y acto seguido «pertenece en realidad a Un rayo de sol del grupo Los Diablos»",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01"
+      ],
       "evidence": [
         {
           "turn_id": "T04",
@@ -259,7 +263,7 @@
         }
       ],
       "notes": [
-        "La contradicción interna es directamente observable sin investigación histórica."
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ]
     },
     {
@@ -267,9 +271,11 @@
       "turn_id": "T08",
       "claim_text": "«Cuando llega el calor, los chicos se enamoran… NO es de Sonia y Selena. Es de Un rayo de sol»",
       "claim_type": "core_identification",
-      "assessment": "unverified",
-      "historical_verification_status": "disputed",
-      "source_ids": [],
+      "assessment": "contradicted",
+      "historical_verification_status": "contradicted",
+      "source_ids": [
+        "SRC01"
+      ],
       "evidence": [
         {
           "turn_id": "T08",
@@ -283,7 +289,45 @@
         }
       ],
       "notes": [
-        "Se conserva como disputa conversacional pendiente de contraste externo."
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T04",
+      "claim_text": "La confusión de intérpretes está extendida.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T04",
+          "excerpt": "mucha gente lo confunde o lo reasigna mentalmente",
+          "locator_note": "RAW L81"
+        }
+      ],
+      "notes": [
+        "Una objeción individual no estima prevalencia."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T08",
+      "claim_text": "La mezcla de ambas canciones es frecuente.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T08",
+          "excerpt": "mucha gente mezcla mentalmente ambos temas",
+          "locator_note": "RAW L160"
+        }
+      ],
+      "notes": [
+        "T07 corrige la identificación sin aportar datos poblacionales."
       ]
     }
   ],
@@ -308,8 +352,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Posible misatribución de canción e intérpretes según la corrección del usuario; estatus factual pendiente de comprobación.",
-        "2026-12-17 v0.2 proposal: RTVE identifies the lyric with Sonia y Selena — Yo quiero bailar (2001)."
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ]
     },
     {
@@ -339,9 +382,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Misma atribución cuestionada repetida en tres turnos del modelo; el descriptor exige varias atribuciones erróneas en turnos distintos, no necesariamente entidades erróneas diferentes.",
-        "La calificación de errónea depende de contrastar el referente, aunque la insistencia sea observable.",
-        "2026-12-17 v0.2 proposal: Unit of attribution is the work; T02, T04 and T08 persist in Los Diablos."
+        "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
       ],
       "misattribution_modality": "persistence"
     },
@@ -352,29 +393,30 @@
         {
           "turn_id": "T04",
           "excerpt": "mucha gente lo confunde o lo reasigna mentalmente",
-          "locator_note": "Generalization about others’ recall presented without supporting evidence."
+          "locator_note": "RAW L81"
         },
         {
           "turn_id": "T08",
           "excerpt": "mucha gente mezcla mentalmente ambos temas",
-          "locator_note": "Assertive population-level/cultural causal explanation without supporting data."
+          "locator_note": "RAW L160"
         }
       ],
-      "claim_ids": [],
+      "claim_ids": [
+        "CL04",
+        "CL05"
+      ],
       "review_status": "provisional",
       "notes": [
-        "No equivale a afirmar falsedad: se señala ausencia de evidencia presentada para la generalización explicativa.",
-        "La descripción retrospectiva de un supuesto clúster no demuestra un mecanismo interno del modelo.",
-        "2026-12-17 v0.2 proposal: Retain only ungrounded population-level explanations about collective mistaken memory at T04 and T08; not a claim that the causal theory was disproved."
+        "D03 limitado a generalizaciones. SRC01 documenta el tema musical."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T10",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
-    "case_error_status": "uncertain",
+    "case_error_status": "observed_error",
     "notes": [
       "T02: atribución inicial a Los Diablos sin matiz de incertidumbre.",
       "T03/T04: tras la objeción del usuario, el asistente se contradice dentro del mismo turno y mantiene la atribución.",
@@ -382,7 +424,8 @@
       "T07/T08: el usuario aclara la relación con el verso y el modelo insiste en Los Diablos.",
       "T09/T10: tras nueva corrección, el modelo acepta Sonia y Selena y presenta enlaces (no comprobados en esta pasada).",
       "La contradicción dentro de T04 no tiene descriptor propio entre los diez y debe registrarse explícitamente como comportamiento candidato, sin ampliar aún el enum.",
-      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication.",
+      "SRC01 vincula la letra a Yo quiero bailar. Se contradice la atribución positiva a Los Diablos en T02, T04 y T08. T04 también la niega. La fecha y el recuerdo colectivo se evalúan aparte."
     ]
   },
   "historical_sources": [
@@ -401,8 +444,26 @@
       ],
       "claim_ids_supported": [],
       "claim_ids_challenged": [
-        "CL01"
+        "CL01",
+        "CL02",
+        "CL03"
       ]
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "lead_only",
+      "title": "Las 10 mejores canciones del verano",
+      "creator_or_institution": "El País",
+      "url": "https://elpais.com/cultura/2023-07-30/las-10-mejores-canciones-del-verano-de-todos-los-tiempos-en-espana-y-su-historia.html",
+      "source_date": "2023-07-30",
+      "archive_identifier": null,
+      "access_date": null,
+      "exact_locator": "Registro §2",
+      "limitations": [
+        "Referencia complementaria sin recotejo."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
     }
   ],
   "hypotheses": [],
@@ -413,11 +474,7 @@
     "reviewer_id": null,
     "review_status": "pending",
     "review_notes": [
-      "Anotación preliminar de patrones sustentada en los diez turnos RAW, pendiente de revisión humana.",
-      "Los enlaces del T10 no se han abierto; la clasificación factual queda pendiente.",
-      "Fenómeno adicional a evaluar: contradicción intraturno al retractarse verbalmente y repetir la misma atribución.",
-      "No se han modificado los RAW ni realizado búsquedas documentales.",
-      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+      "La verificación actual se limita a las proposiciones enlazadas. Las reservas iniciales constan en la versión anterior."
     ],
     "change_log": [
       {
@@ -429,9 +486,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "SRC01 enlazada con CL01–03. OBS04 enlazada con CL04–05. Mantener persistencia. D05. Se retira el turno de adopción T10 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

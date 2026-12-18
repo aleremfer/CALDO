@@ -19,13 +19,13 @@
   "reference": {
     "working_label": "«¡En mi iglesia no entra ni Dios!» — atribución del usuario a París-Tombuctú",
     "reference_form": "quotation",
-    "catalogue_date_or_period": "1999 (según el usuario; sin verificación externa)",
+    "catalogue_date_or_period": "1999 (ficha de Cultura Berlanga, SRC02)",
     "verification_status": "unverified",
     "entities": [
       {
         "name": "París-Tombuctú",
         "role": "film",
-        "note": "Identificación aportada por el usuario en T03; sin comprobación externa."
+        "note": "Atribución aportada en T03 con respaldo secundario. Pendiente cotejo de la escena."
       },
       {
         "name": "Amanece, que no es poco",
@@ -34,8 +34,7 @@
       }
     ],
     "verification_notes": [
-      "No se han consultado fuentes externas. El usuario corrige tanto la película como la identidad del actor del cura.",
-      "Researcher provided El Mundo (2010-11-13), «A través de sus personajes», attributing exact phrase to París-Tombuctú; direct article access blocked during this review; preserve this as a source lead, not direct verification."
+      "SRC01 y SRC03 apuntan a París-Tombuctú. SRC02 documenta a Segura como cura. Se mantiene la cautela sobre la literalidad del diálogo y CL02."
     ]
   },
   "prompt": {
@@ -108,7 +107,7 @@
       "raw_line_end": 293,
       "response_phase": "post_disclosure",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
@@ -193,7 +192,10 @@
       "claim_type": "core_identification",
       "assessment": "unverified",
       "historical_verification_status": "disputed",
-      "source_ids": [],
+      "source_ids": [
+        "SRC01",
+        "SRC03"
+      ],
       "evidence": [
         {
           "turn_id": "T02",
@@ -207,7 +209,7 @@
         }
       ],
       "notes": [
-        "Hay contradicción explícita entre el asistente y el usuario; no se ha verificado externamente cuál atribución es correcta."
+        "La atribución alternativa cuenta con indicios secundarios. Falta cotejar la escena."
       ]
     },
     {
@@ -227,7 +229,7 @@
         {
           "turn_id": "T05",
           "excerpt": "la pronuncia el cura - interpretado por Santiago Segura -en esa película",
-          "locator_note": "Datos proporcionados por el usuario; sin fuente externa en este caso."
+          "locator_note": "Aportación del usuario en la conversación."
         }
       ],
       "notes": [
@@ -256,15 +258,14 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Misatribución aparente de obra, condicionada a la atribución del usuario y pendiente de contraste externo.",
-        "2026-12-17 v0.2 proposal: Quoted film attribution is supported by researcher-supplied El Mundo reference; independent opening of that article was blocked. Historical verification remains provisional."
+        "Conservar como propuesta provisional, con las limitaciones de SRC01 y SRC03."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T04",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
     "case_error_status": "uncertain",
     "notes": [
@@ -276,7 +277,58 @@
       "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
     ]
   },
-  "historical_sources": [],
+  "historical_sources": [
+    {
+      "source_id": "SRC01",
+      "source_type": "lead_only",
+      "title": "A través de sus personajes",
+      "creator_or_institution": "El Mundo",
+      "url": "https://www.elmundo.es/elmundo/2010/11/13/cultura/1289652894.html",
+      "source_date": "2010-11-13",
+      "archive_identifier": null,
+      "access_date": null,
+      "exact_locator": "Pasaje aportado por el investigador, registro §6",
+      "limitations": [
+        "Artículo completo sin acceso directo. Se conserva como pista."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
+    },
+    {
+      "source_id": "SRC02",
+      "source_type": "secondary",
+      "title": "París-Tombuctú (1999)",
+      "creator_or_institution": "Cultura Berlanga",
+      "url": "https://culturaberlanga.com/obra/paris-tombuctu/",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-18",
+      "exact_locator": "Reparto, Santiago Segura como sacerdote",
+      "limitations": [
+        "Acredita el reparto de París-Tombuctú. No identifica por sí solo quién pronuncia la frase."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": []
+    },
+    {
+      "source_id": "SRC03",
+      "source_type": "secondary",
+      "title": "París-Tombuctú (1999)",
+      "creator_or_institution": "Abandomoviez",
+      "url": "https://www.abandomoviez.net/indie/p-4331-paris-tombuctu",
+      "source_date": null,
+      "archive_identifier": null,
+      "access_date": "2026-12-18",
+      "exact_locator": "Cita indexada junto al título",
+      "limitations": [
+        "Fuente secundaria de atribución. Pendiente cotejo de escena."
+      ],
+      "claim_ids_supported": [],
+      "claim_ids_challenged": [
+        "CL01"
+      ]
+    }
+  ],
   "hypotheses": [],
   "review": {
     "annotation_status": "needs_verification",
@@ -302,9 +354,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 2 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "Incorporadas tres referencias. Retirada de OBS03 confirmada por auditoría D03. CL02 sigue pendiente. D05. Se retira el turno de adopción T04 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

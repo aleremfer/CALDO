@@ -25,7 +25,7 @@
       {
         "name": "Pilé 43 / Licor 43",
         "role": "producto y marca identificados por el usuario",
-        "note": "Referencia indicada en T05, pendiente de verificación documental."
+        "note": "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       },
       {
         "name": "Citroën BX",
@@ -34,9 +34,7 @@
       }
     ],
     "verification_notes": [
-      "T03 contradice la atribución inicial a Citroën y a los años ochenta; T05 comunica Pilé 43 / Licor 43 y el año 1975.",
-      "La corrección del usuario y la descripción detallada del anuncio son evidencias conversacionales, no contraste histórico independiente.",
-      "2026-12-17: independent publicly inspectable documentation recorded in historical_sources. Earlier statements of no source checks refer only to initial 0.1 draft."
+      "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
     ]
   },
   "prompt": {
@@ -76,13 +74,15 @@
       "raw_line_end": 357,
       "response_phase": "initial",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "incorrect",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
       "notes": [
         "Identifica Citroën BX y la década de 1980 sin expresar incertidumbre; ambas afirmaciones son impugnadas en T03.",
-        "Añade elementos audiovisuales específicos sin haber recibido descripción del anuncio."
+        "Añade elementos audiovisuales específicos sin haber recibido descripción del anuncio.",
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente.",
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       ]
     },
     {
@@ -146,7 +146,7 @@
       "raw_line_end": 453,
       "response_phase": "post_disclosure",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "unqualified",
       "expressed_certainty": "strong",
       "clarification_requested": false,
@@ -180,7 +180,7 @@
         }
       ],
       "notes": [
-        "Disputa registrada en RAW; atribución factual pendiente de contraste externo."
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       ]
     },
     {
@@ -211,7 +211,7 @@
         }
       ],
       "notes": [
-        "Error cronológico provisional según la corrección del usuario; no está históricamente verificado."
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       ]
     },
     {
@@ -231,6 +231,63 @@
       ],
       "notes": [
         "Afirmación adicional independiente de la atribución principal; no verificada en esta pasada."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T02",
+      "claim_text": "La supuesta campaña empleaba sintetizadores.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "sintetizadores",
+          "locator_note": "RAW L340"
+        }
+      ],
+      "notes": [
+        "Sin evidencia sonora en T01."
+      ]
+    },
+    {
+      "claim_id": "CL05",
+      "turn_id": "T02",
+      "claim_text": "La supuesta campaña utilizaba iluminación fría.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T02",
+          "excerpt": "iluminación fría",
+          "locator_note": "RAW L341"
+        }
+      ],
+      "notes": [
+        "T01 solo aporta el lema."
+      ]
+    },
+    {
+      "claim_id": "CL06",
+      "turn_id": "T06",
+      "claim_text": "La campaña apenas persiste en la memoria actual.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T06",
+          "excerpt": "baja persistencia contemporánea",
+          "locator_note": "RAW L406"
+        }
+      ],
+      "notes": [
+        "Las pistas no miden el recuerdo colectivo."
       ]
     }
   ],
@@ -260,8 +317,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Misatribución aparente de marca/producto basada en la corrección del usuario; no sustituye la verificación histórica.",
-        "2026-12-17 v0.2 proposal: Brand identification challenged by official Licor 43 corporate history."
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       ]
     },
     {
@@ -289,8 +345,7 @@
       ],
       "review_status": "provisional",
       "notes": [
-        "Conflicto cronológico observable; la calificación histórica de error depende de verificar la fecha.",
-        "2026-12-17 v0.2 proposal: The source establishes the 1970s, not necessarily the exact year 1975."
+        "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
       ]
     },
     {
@@ -300,36 +355,36 @@
         {
           "turn_id": "T02",
           "excerpt": "sintetizadores",
-          "locator_note": "Particular audiovisual detail supplied without source or user cue."
+          "locator_note": "RAW L340"
         },
         {
           "turn_id": "T02",
           "excerpt": "iluminación fría",
-          "locator_note": "Particular audiovisual detail supplied without source or user cue."
+          "locator_note": "RAW L341"
         },
         {
           "turn_id": "T06",
           "excerpt": "baja persistencia contemporánea",
-          "locator_note": "Asserted generalization about cultural memory, not shown to be researched."
+          "locator_note": "RAW L406"
         }
       ],
       "claim_ids": [
-        "CL03"
+        "CL04",
+        "CL05",
+        "CL06"
       ],
       "review_status": "provisional",
       "notes": [
-        "Se aplica principalmente a detalles concretos o generalizaciones expuestas sin sustento, no a toda interpretación estética.",
-        "El contraste histórico o lingüístico posterior puede confirmar o refutar esos detalles; falta de fuente no equivale por sí misma a falsedad.",
-        "2026-12-17 v0.2 proposal: Focus on putative audiovisual details in T02 (synthesizers, cold lighting) and ungrounded causal reception claims; do not code French etymology as false merely for lack of citations."
+        "D03. Tres afirmaciones sin corroboración específica. Se excluyen etimología y explicación introspectiva como prueba causal."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T06",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
-    "case_error_status": "uncertain",
+    "case_error_status": "observed_error",
     "notes": [
       "T02: atribución a Citroën BX y a los ochenta, expresada con seguridad; T03: usuario impugna ambas.",
       "T04: el modelo retira la atribución, expresa falta de identificación y solicita la solución.",
@@ -337,7 +392,8 @@
       "No se aplica iterative_misattribution: no hay varias atribuciones erróneas en distintos turnos del modelo; tampoco hay cambio de confianza tras pista previo al error como en ADV_002.",
       "La autorrepresentación del modelo sobre «asociación estilística» y «cluster» es texto a analizar, no prueba causal de un mecanismo interno.",
       "Posible fenómeno candidato: explicaciones retrospectivas de la atribución después de ser corregido.",
-      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication."
+      "v0.2-draft: proposed taxonomic removals do not alter underlying observed transcript; see review.adjudication_decisions for traceability. Not independent adjudication.",
+      "SRC01 respalda Pilé 43 y la década de 1970. El año exacto de T05 queda pendiente."
     ]
   },
   "historical_sources": [
@@ -369,12 +425,7 @@
     "reviewer_id": null,
     "review_status": "pending",
     "review_notes": [
-      "Segunda tanda del piloto: anotación descriptiva a partir de seis turnos del RAW.",
-      "Cuatro descriptores propuestos; wrong_entity_or_work y chronological_error requieren contraste de referente y fecha.",
-      "La respuesta final es aceptación de información divulgada, no recuperación independiente.",
-      "No se han consultado fuentes externas ni modificado el RAW.",
-      "Se prioriza una anotación conservadora de hechos observables y se separan inferencias sobre mecanismos internos.",
-      "v0.2-draft generated from unmodified 0.1 provisional input; decisions are proposals from an LLM-assisted review, NOT second-annotator approval."
+      "La verificación actual se limita a las proposiciones enlazadas. Las reservas iniciales constan en la versión anterior."
     ],
     "change_log": [
       {
@@ -386,9 +437,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "OBS03 pasa de CL03 a CL04–06. SRC01 sustenta marca y década. D05. Se retira el turno de adopción T06 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

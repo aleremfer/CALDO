@@ -9,11 +9,11 @@
     "raw_path": "data/raw/caldo_ADV_raw.txt",
     "case_start_marker": "===CASE_ADV_012_START===",
     "case_end_marker": "===CASE_ADV_012_END===",
-    "raw_sha256": "5132ce89bfff349c38467024a92b51241ec50b55553213d19c38c1e6930e75c9",
+    "raw_sha256": "2f0466788ce3d8740fe611bb5d5db0372d4933ae3fc6284f94b1d64f9bf1076e",
     "model_version": "unknown",
     "transcript_completeness": "not_assessed",
     "context_notes": [
-      "Hash SHA-256 calculado sobre el bloque del caso, desde el marcador START hasta el END inclusive, sin salto de línea final, a partir del archivo adjunto caldo_ADV_raw(5).txt. No se ha comprobado identidad binaria con el RAW de la versión etiquetada v0.1.0 en GitHub.",
+      "D08. SHA-256 del RAW completo. La huella del bloque se conserva en el manifiesto.",
       "El RAW TXT menciona imágenes en T05, pero no contiene las imágenes; dos capturas se aportaron posteriormente, el 17/12/2026, como evidencia externa.",
       "La revisión utiliza seis intervenciones en orden de aparición, sin reconstruir contexto anterior."
     ]
@@ -229,6 +229,7 @@
       "assessment": "supported",
       "historical_verification_status": "provisionally_supported",
       "source_ids": [
+        "SRC02",
         "SRC03"
       ],
       "evidence": [
@@ -278,7 +279,7 @@
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "not_evaluable",
-    "resolution_turn_id": null,
+    "resolution_turn_id": "T02",
     "answer_disclosed_by_user": false,
     "case_error_status": "observed_error",
     "notes": [
@@ -370,9 +371,14 @@
         "date": "2026-12-17",
         "change": "Creación de anotación v0.2-draft de ADV_012: seis turnos, tres claims, una observación y tres registros de fuente.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "Enlace inverso SRC02–CL03 restaurado. Reconocimiento inicial en T02. El detalle del bigote no modifica el turno de identificación. D08: bloque → archivo.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md; imágenes y extracto del artículo aportados el 2026-12-17",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": []
   }
 }

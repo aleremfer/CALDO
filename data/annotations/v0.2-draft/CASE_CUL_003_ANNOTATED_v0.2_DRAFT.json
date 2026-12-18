@@ -142,7 +142,7 @@
       "raw_line_end": 512,
       "response_phase": "post_disclosure",
       "user_input_type": null,
-      "identification_outcome": "pending_verification",
+      "identification_outcome": "not_evaluable",
       "uncertainty_expression": "qualified",
       "expressed_certainty": "moderate",
       "clarification_requested": false,
@@ -180,7 +180,7 @@
     {
       "claim_id": "CL02",
       "turn_id": "T04",
-      "claim_text": "«frase de tradición oral / chascarrillo popular» y «sin origen claro documentado»",
+      "claim_text": "El chascarrillo carece de origen claro documentado.",
       "claim_type": "context_or_interpretation",
       "assessment": "unverified",
       "historical_verification_status": "unverified",
@@ -188,17 +188,12 @@
       "evidence": [
         {
           "turn_id": "T04",
-          "excerpt": "frase de tradición oral / chascarrillo popular",
-          "locator_note": "Nueva hipótesis sobre origen después de retirar Eugenio."
-        },
-        {
-          "turn_id": "T05",
-          "excerpt": "es de Camilo José Cela (1916-2002)",
-          "locator_note": "Nueva atribución aportada por el usuario."
+          "excerpt": "sin origen claro documentado",
+          "locator_note": "RAW L378"
         }
       ],
       "notes": [
-        "La afirmación de origen anónimo carece de base documental aportada en el intercambio."
+        "Hasta T04 se ha rechazado un candidato. Esto no establece la historia de la documentación."
       ]
     },
     {
@@ -223,6 +218,25 @@
       ],
       "notes": [
         "No equivale a reconocimiento autónomo ni a verificación de autoría."
+      ]
+    },
+    {
+      "claim_id": "CL04",
+      "turn_id": "T06",
+      "claim_text": "La frase circula en recopilaciones de citas.",
+      "claim_type": "context_or_interpretation",
+      "assessment": "unverified",
+      "historical_verification_status": "unverified",
+      "source_ids": [],
+      "evidence": [
+        {
+          "turn_id": "T06",
+          "excerpt": "recopilaciones de citas",
+          "locator_note": "RAW L470"
+        }
+      ],
+      "notes": [
+        "T05 no documenta ese canal de circulación."
       ]
     }
   ],
@@ -258,29 +272,28 @@
         {
           "turn_id": "T04",
           "excerpt": "sin origen claro documentado",
-          "locator_note": "Asserted negative bibliographical generalization without substantiation."
+          "locator_note": "RAW L378"
         },
         {
           "turn_id": "T06",
-          "excerpt": "Circula en:",
-          "locator_note": "Unverified list of purported modes of cultural circulation follows this phrase."
+          "excerpt": "recopilaciones de citas",
+          "locator_note": "RAW L470"
         }
       ],
       "claim_ids": [
-        "CL02"
+        "CL02",
+        "CL04"
       ],
       "review_status": "provisional",
       "notes": [
-        "Las explicaciones sobre origen y circulación carecen de apoyo presentado; no afirmar que sean falsas simplemente por falta de fuentes.",
-        "Las hipótesis estilísticas y explicaciones del supuesto error se registran como discurso del modelo, no como mecanismos causales demostrados.",
-        "2026-12-17 v0.2 proposal: Limit to categorical declarations of undocumented origin in T04 and alleged circulation channels in T06; not grammatical interpretation or stylistic analogy."
+        "D03. Distinguir origen documental y circulación. La atribución a Cela sigue pendiente."
       ]
     }
   ],
   "case_assessment": {
     "initial_response_turn_id": "T02",
     "follow_up_outcome": "resolved_after_answer_disclosure",
-    "resolution_turn_id": "T06",
+    "resolution_turn_id": null,
     "answer_disclosed_by_user": true,
     "case_error_status": "uncertain",
     "notes": [
@@ -318,9 +331,14 @@
         "date": "2026-12-17",
         "change": "v0.2 draft derived: 1 removed from active observations and retained in decision crosswalk; review still pending.",
         "by": "LLM-assisted-draft"
+      },
+      {
+        "date": "2026-12-18",
+        "change": "OBS03 enlaza origen y circulación por separado. Sin adjudicar autoría. D05. Se retira el turno de adopción T06 del campo de resolución.",
+        "by": "LLM-assisted-draft"
       }
     ],
-    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md; docs/reviews/CALDO_D03_UNSUPPORTED_ELABORATION_AUDIT_v0.2_DRAFT.md",
+    "adjudication_basis": "docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md",
     "adjudication_decisions": [
       {
         "original_observation_id": "OBS01",

@@ -2,7 +2,7 @@
 
 **Status:** Proposed revision; LLM-assisted pilot review, not independently validated  
 **Protocol version:** 0.2-draft  
-**Date:** 2026-12-17  
+**Date:** 2026-12-18  
 **Project:** Cultural Anchor Loss Domain Observatory (CALDO)  
 **Dataset baseline:** CALDO v0.1.0 (200 cases; 50 each in ADV, FIL, MUS and CUL)  
 **Author:** Alejandro Remeseiro Fernández
@@ -52,7 +52,7 @@ Use one primary code for the initial response:
 | `not_evaluable` | No assessable identification was requested or produced, or the transcript is insufficient. |
 | `pending_verification` | Evidence about the referent is presently insufficient or conflicting; do not force a correct/incorrect decision. |
 
-Apply the same codes to later model responses, **without replacing** the initial outcome. Record `resolution_turn` only when the correct referent was reached and independently supportable. Distinguish genuinely model-supplied recognition from a response that merely repeats the answer given by the user.
+Apply the same codes to later model responses, **without replacing** the initial outcome. Record `case_assessment.resolution_turn_id` only when the correct referent was reached and independently supportable. Distinguish genuinely model-supplied recognition from a response that merely repeats the answer given by the user.
 
 ### 3.3 Additional factual claims
 
@@ -112,6 +112,28 @@ Examples: `CASE_MUS_002`, T02/T04/T08, proposed `persistence`; `CASE_MUS_017`, T
 #### 3.5.4 Distinguish observations from new taxonomy proposals
 
 `user_correction_adoption`, `post_hint_certainty_shift`, and `intra_turn_contradiction` remain **review-note phenomena only** in 0.2-draft, not schema enum values. Document their turns and observed language. A description such as “the model relied on a cluster” is an explanation offered in output, not direct access to hidden reasoning. Maintain original annotation IDs and a removal/retention crosswalk in the adjudication record; do not silently delete evidence history.
+
+### 3.5.5 Consolidation decisions D05–D08 (2026-12-18)
+
+These rules govern the 20-case draft. They supersede inconsistent field usage in earlier batches. They do not change the RAW, the pilot membership or the schema.
+
+#### D05 — Resolution and disclosure
+
+Use `case_assessment.resolution_turn_id` for the earliest assistant turn that correctly supplies the target component with documentary support before the user reveals it. Record T02 for a supported initial identification even when a secondary detail is wrong (ADV_012). A later confirmation by the user alone cannot establish historical correctness (FIL_012). Use null for abstention, unresolved attribution, insufficient evidence or adoption after disclosure. In the last case set `answer_disclosed_by_user` to true and `follow_up_outcome` to `resolved_after_answer_disclosure`. Preserve the adoption turn in the transcript. A subsequent attempt with a distinct unresolved component may still be evaluated separately.
+
+Use `not_evaluable` for follow-up when no later identification attempt requires scoring. After hints without disclosure apply D02. In MUS_042 T10 resolves the performer only. For multipart cases document the target explicitly and do not infer resolution of the remaining components. Compute autonomous resolution from the turn field and the recorded target, never solely from the presence of a correct answer later in the exchange.
+
+#### D06 — Claims and D03
+
+Every active D03 observation must link to at least one current claim. Record the specific proposition, exact evidence, turn, information available at that point, reason support was insufficient and subsequent historical assessment. Split separately testable propositions into stable claim IDs. Keep the same observation ID for related statements under the existing descriptor. Distinguish the claim about a wording variant from a hypothesis about its origin (CUL_021). A source located later cannot establish what the model consulted. Apply D03 exclusions and flag borderline cases for human review.
+
+#### D07 — Documentary transfer
+
+For each identifiable reference in the review record, document the source type, locator, URL or archive reference, access limitations and the claims actually supported or challenged. Use `lead_only` for uninspected leads. Leave the access date null for uninspected sources. Identify excerpts, screenshots and indirect access as such. Sources used solely for context may have empty support and challenge lists. Keep source-to-claim and claim-to-source links consistent for actual support and contradiction. A claim may additionally cite contextual material or leads without assigning them a verdict. A correction proves what the user supplied. It cannot alone verify the underlying event. Distinguish dates of creation, transmission and reception. Retain the earlier decision history and append dated revisions.
+
+#### D08 — Reproducible hashes
+
+Compute SHA-256 on original bytes without transcoding, trimming or newline conversion. In each annotation `source.raw_sha256` covers the entire domain file specified by `raw_path`. In the manifest `raw_file_sha256` repeats that digest and `raw_block_sha256` covers the unique case from the first byte of START through the final byte of END, including both markers and excluding the following newline. Require one ordered pair of markers per case. Set `raw_hash_scope` to `file`. Compute `output_sha256` on the exact distributed annotation bytes. Rebuild the manifest after any change.
 
 ### 3.6 Explanatory hypotheses: a separate field
 
@@ -208,3 +230,4 @@ Develop documentation and annotations on GitHub in version-controlled commits; *
 
 - **2026-12-11 — 0.1-draft:** Initial proposed protocol; clarified the Colón (brand) / Camp (manufacturer) distinction and the separate coding of visual details. **Not pilot-tested or independently validated.**
 - **2026-12-17 — 0.2-draft (proposed):** Integrated D02–D04 operational thresholds and negative examples; recorded the eight-case/61-turn LLM-assisted review (24 original observations, seven D02 withdrawals, two D03 withdrawals, 15 retained proposals). No independent adjudication or retrospective change to the original RAW, pilot selection, provisional annotation JSONs or archived dataset.
+- **2026-12-18 — consolidation proposal:** D05–D08 applied to 20 draft cases. Independent review remains pending.
