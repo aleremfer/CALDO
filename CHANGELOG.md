@@ -4,6 +4,12 @@ This record distinguishes archived releases from changes on the working branch.
 
 ## Unreleased · v0.2 draft
 
+### 2026-12-19
+
+- Added [descriptive results](docs/results/PILOT_RESULTS_v0.2.md), [limitations](docs/results/PILOT_LIMITATIONS.md) and a reproducible analysis script (`afa0012`).
+- Added report comparison to pilot CI and updated the workflow actions.
+- Corrected the dataset card to match the existing CC BY 4.0 materials license.
+
 ### 2026-12-18
 
 - Added separate pilot validation in GitHub Actions and 15 regression tests. The [validator](docs/tools/VALIDATE_ANNOTATIONS.md) checks the selected cases, schema, excerpts, relationships and file digests (`b5e6f98`).

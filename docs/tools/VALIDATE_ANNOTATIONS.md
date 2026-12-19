@@ -24,3 +24,7 @@ The validator reads the v0.2 draft schema, the selection table in docs/methodolo
 REVIEW messages are nonblocking. ADV_019 records disclosure and appropriate uncertainty. FIL_001 records disclosure in the assessment and a correction in the turn. Preserve the transcript and review those choices before changing labels. Passing does not establish historical truth, independence of sources, intent or independent adjudication.
 
 A digest mismatch requires inspecting the diff and line endings before approving any new manifest. This command never rewrites data or updates hashes.
+
+## Reproduce the report
+
+Run `.venv-pilot/bin/python scripts/analyze_pilot.py --check` to validate inputs and compare the generated [report](../results/PILOT_RESULTS_v0.2.md) byte for byte. Pilot CI runs this combined check before regression tests. With no flags the command prints Markdown. Use `--write` only after reviewing changes. Check the [limitations](../results/PILOT_LIMITATIONS.md) manually because this commentary is not generated. Preserve source line endings when extracting files.

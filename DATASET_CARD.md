@@ -38,8 +38,10 @@ Fifteen cases have active observations. Five have none. An observation can descr
 - ADV_012 refers to images absent from the case text. The recorded retraction alone cannot establish what those images show.
 - Sessions may carry information across cases. Treating every case as an independent trial would require evidence of a reset. Model explanations cannot establish internal reasoning.
 
+See the [pilot results](docs/results/PILOT_RESULTS_v0.2.md) and [limitations](docs/results/PILOT_LIMITATIONS.md).
+
 ## Reuse and citation
 
 The [validation guide](docs/tools/VALIDATE_ANNOTATIONS.md) explains how to check structure, references, excerpts and file integrity. These checks cannot reproduce the original generation or establish cultural accuracy. Preserve case IDs, record the commit and specify whether an analysis uses original labels or draft observations.
 
-Cite Alejandro Remeseiro Fernández, *Cultural Anchor Loss Domain Observatory (CALDO)*, v0.1.0, Zenodo, [doi:10.5281/zenodo.25090865](https://doi.org/10.5281/zenodo.25090865). For the pilot, also cite the repository revision and draft protocol. See [citation metadata](CITATION.cff) and [license](LICENSE) (CC BY-NC 4.0). Check permissions separately for third-party media and linked sources. Avoid redistributing unnecessary personal information.
+Cite Alejandro Remeseiro Fernández, *Cultural Anchor Loss Domain Observatory (CALDO)*, v0.1.0, Zenodo, [doi:10.5281/zenodo.25090865](https://doi.org/10.5281/zenodo.25090865). For the pilot, also cite the repository revision and draft protocol. See [citation metadata](CITATION.cff) and [license](LICENSE) (CC BY 4.0). Check permissions separately for third-party media and linked sources. Avoid redistributing unnecessary personal information.

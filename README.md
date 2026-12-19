@@ -23,6 +23,7 @@ The pilot asks how to distinguish an identification after a hint from a response
 | Why these cases were chosen | [Pre-annotation selection record](docs/methodology/PILOT_SELECTION.md) |
 | How claims and observations were coded | [Draft protocol](docs/methodology/ANNOTATION_PROTOCOL_v0.2_DRAFT.md) and [decision log](docs/reviews/CALDO_ADJUDICATION_LOG_v0.2_DRAFT.md) |
 | How to check the files | [Validation guide](docs/tools/VALIDATE_ANNOTATIONS.md) and [manifest](data/annotations/v0.2-draft/VALIDATION_MANIFEST.json) |
+| Pilot findings | [Results](docs/results/PILOT_RESULTS_v0.2.md) and [limitations](docs/results/PILOT_LIMITATIONS.md) |
 | Changes and independent review | [Changelog](CHANGELOG.md) and [contribution guide](CONTRIBUTING.md) |
 
 The pilot contains 117 turns, 76 claims and 30 active observations. All 20 LLM-assisted annotations await independent review. **Observation counts cannot establish an error rate.** Keep these counts separate from exploratory labels in the original corpus.
@@ -35,7 +36,7 @@ From the repository root in a fresh checkout with Python 3.11 on Linux or macOS,
 python3 -m venv .venv-pilot
 .venv-pilot/bin/python -m pip install -r requirements.txt -r requirements-pilot.txt
 .venv-pilot/bin/python scripts/build_and_validate.py --check
-.venv-pilot/bin/python scripts/validate_annotations.py
+.venv-pilot/bin/python scripts/analyze_pilot.py --check
 .venv-pilot/bin/python -m unittest discover -s tests -p test_validate_annotations.py -v
 ```
 
@@ -137,41 +138,15 @@ Chronological uncertainty also requires particular care.  The year of an origina
 
 ## Repository structure
 
-The  repository contains the original conversation records, reference  metadata, structured datasets, and tools used to reconstruct and  validate the data.
-
-```text
-CALDO/
-├── .github/
-│   └── workflows/
-│       └── validate.yml
-├── .gitattributes
-├── CITATION.cff
-├── LICENSE
-├── README.md
-├── data/
-│   ├── raw/
-│   │   ├── README.md
-│   │   ├── caldo_ADV_raw.txt
-│   │   ├── caldo_FIL_raw.txt
-│   │   ├── caldo_MUS_raw.txt
-│   │   └── caldo_CUL_raw.txt
-│   └── structured/
-│       ├── README.md
-│       ├── caldo_ADV.json
-│       ├── caldo_FIL.json
-│       ├── caldo_MUS.json
-│       ├── caldo_CUL.json
-│       └── caldo_all_cases.json
-├── metadata/
-│   ├── README.md
-│   ├── caldo_ADV_metadata.txt
-│   ├── caldo_FIL_metadata.txt
-│   ├── caldo_MUS_metadata.txt
-│   └── caldo_CUL_metadata.txt
-└── scripts/
-    ├── README.md
-    └── build_and_validate.py
-```
+| Location | Contents |
+| --- | --- |
+| [data/raw](data/raw/) and [metadata](metadata/) | Transcripts and working catalogues |
+| [data/structured](data/structured/) | Four domain indexes and the combined 200-case JSON |
+| [data/annotations/v0.2-draft](data/annotations/v0.2-draft/) | 20 draft annotations, overview and validation manifest |
+| [docs/methodology](docs/methodology/) and [docs/reviews](docs/reviews/) | Selection, protocols and proposed decisions |
+| [docs/results](docs/results/) and [docs/tools](docs/tools/) | Descriptive tables, limits and reproduction instructions |
+| [schemas](schemas/) and [templates](templates/) | Both schema generations and the original v0.1 template |
+| [scripts](scripts/), [tests](tests/) and [workflows](.github/workflows/) | Reconstruction, validation, analysis and regression checks |
 
 The four raw transcript files preserve the documented  conversational material. The metadata files provide case identifiers,  intended references, contextual information, and provisional  annotations.
 
@@ -210,11 +185,7 @@ These figures describe the current corpus and its  annotations. The 48 recogniti
 
 ### Automated validation
 
-CALDO uses **GitHub Actions**  to run its structural validator automatically on repository pushes and  pull requests. The workflow can also be launched manually.
-
-The workflow is defined in `.github/workflows/validate.yml`.
-
-The validator has been executed successfully both in a local Linux environment and through GitHub Actions.
+[Corpus CI](.github/workflows/validate.yml) checks the 200 cases. [Pilot CI](.github/workflows/validate-annotations.yml) validates annotations, reproduces the results and runs regression tests. Both run on pushes, pull requests and manual dispatch. The report check calls the pilot validator first. See the [validation guide](docs/tools/VALIDATE_ANNOTATIONS.md).
 
 **Important:** structural validation confirms  that the generated datasets match the source material according to the  script's rules. It does not independently establish the historical  accuracy of references, the correctness of model responses, or the  scientific validity of provisional annotations.
 
